@@ -22,6 +22,7 @@ Caveat: the models generate warnings of various kinds.
 | ieee8500 glm | Will your algorithm scale up to large problems? Try it on this test feeder. 2500 primary (MV) buses, 4800 total buses including secondaries (LV) and loads. 1-, 2-, 3-phase and split-phase circuits yielding over 8500 total node points. |
 | eastern-interconnection/eastern.glm | Reduced 1000-bus `module pypower` model of the US Eastern Interconnection built from public EIA, Census and HIFLD data, with generator costs, storage, balancing authorities and bus geodata (see `models/eastern-interconnection/README.md`). |
 | ercot/ercot.glm | Reduced 500-bus `module pypower` model of the ERCOT (Texas) Interconnection built from public EIA, Census and HIFLD data with the method of the Eastern Interconnection model, with generator costs, storage and bus geodata (see `models/ercot/README.md`). |
+| wecc/wecc.glm | Reduced 749-bus `module pypower` model of the US Western Interconnection built from public EIA, Census and HIFLD data, with buses allocated partly by land area for coverage outside California, HVDC lines, generator costs, storage, balancing authorities and bus geodata (see `models/wecc/README.md`). |
 
 References:
 
