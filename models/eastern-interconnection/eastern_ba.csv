@@ -1,0 +1,1001 @@
+BUS_I,NAME,BA,NOTE
+1001,UNIONVILLE CITY OF,AECI,at plant Unionville City Of; 3 plants (56 MW) and 5 counties (61 MW load); AECI has 71% of that
+1002,NODAWAY MO,AECI,at population center of Nodaway County MO; 5 plants (812 MW) and 4 counties (53 MW load); AECI has 86% of that
+1003,LOST CREEK WIND ENERGY FACILITY,AECI,at plant Lost Creek Wind Energy Facility; 4 plants (430 MW) and 3 counties (38 MW load); AECI has 54% of that
+1004,THOMAS HILL,AECI,at plant Thomas Hill; 7 plants (1212 MW) and 3 counties (70 MW load); AECI has 94% of that
+1005,CLARENCE CANNON,AECI,at plant Clarence Cannon; 4 plants (73 MW) and 3 counties (37 MW load); AECI has 86% of that
+1006,HOLDEN,AECI,at plant Holden; 1 plant (261 MW) and 1 county (80 MW load); AECI has 76% of that
+1007,WAYNE MO,AECI,at population center of Wayne County MO; 0 plants (0 MW) and 2 counties (24 MW load); AECI has 68% of that
+1008,ST FRANCIS ENERGY FACILITY,AECI,at plant St Francis Energy Facility; 5 plants (531 MW) and 3 counties (114 MW load); AECI has 81% of that
+1009,NEW MADRID,AECI,at plant New Madrid; 3 plants (1577 MW) and 5 counties (127 MW load); AECI has 72% of that
+2001,ROXBORO,CPLE,at plant Roxboro; 23 plants (3378 MW) and 3 counties (178 MW load); CPLE has 89% of that
+2002,CIRRUS SOLAR LLC,CPLE,at plant Cirrus Solar Llc; 37 plants (468 MW) and 2 counties (199 MW load); CPLE has 81% of that
+2003,WAKE NC,CPLE,at population center of Wake County NC; 12 plants (143 MW) and 2 counties (2233 MW load); CPLE has 78% of that
+2004,UPCHURCH SOLAR CENTER LLC,CPLE,at plant Upchurch Solar Center Llc; 20 plants (170 MW) and 2 counties (267 MW load); CPLE has 65% of that
+2005,RANDOLPH NC,CPLE,at population center of Randolph County NC; 21 plants (86 MW) and 1 county (221 MW load); CPLE has 93% of that
+2006,WALTERS,CPLE,at plant Walters; 3 plants (120 MW) and 2 counties (128 MW load); CPLE has 97% of that
+2007,HARRIS (NC),CPLE,at plant Harris (Nc); 24 plants (1091 MW) and 3 counties (419 MW load); CPLE has 96% of that
+2008,PITT NC,CPLE,at population center of Pitt County NC; 8 plants (87 MW) and 1 county (261 MW load); CPLE has 98% of that
+2009,JOHNSTON NC,CPLE,at population center of Johnston County NC; 35 plants (117 MW) and 1 county (332 MW load); CPLE has 94% of that
+2010,PAMLICO PARTNERS SOLAR,CPLE,at plant Pamlico Partners Solar; 12 plants (200 MW) and 2 counties (76 MW load); CPLE has 63% of that
+2011,ASHEVILLE,CPLE,at plant Asheville; 11 plants (850 MW) and 2 counties (592 MW load); CPLE has 70% of that
+2012,LEE COMBINED CYCLE PLANT,CPLE,at plant Lee Combined Cycle Plant; 43 plants (1884 MW) and 1 county (180 MW load); CPLE has 54% of that
+2013,LENOIR NC,CPLE,at population center of Lenoir County NC; 26 plants (164 MW) and 2 counties (116 MW load); CPLE has 80% of that
+2014,MOORE NC,CPLE,at population center of Moore County NC; 17 plants (199 MW) and 1 county (153 MW load); CPLE has 78% of that
+2015,CRAVEN NC,CPLE,at population center of Craven County NC; 18 plants (229 MW) and 4 counties (292 MW load); CPLE has 96% of that
+2016,CUMBERLAND NC,CPLE,at population center of Cumberland County NC; 24 plants (501 MW) and 2 counties (594 MW load); CPLE has 95% of that
+2017,ANSON COUNTY GENERATION FACILITY,CPLE,at plant Anson County Generation Facility; 16 plants (647 MW) and 1 county (34 MW load); CPLE has 73% of that
+2018,SAMPSON SOLAR,CPLE,at plant Sampson Solar; 16 plants (174 MW) and 1 county (91 MW load); CPLE has 91% of that
+2019,SHOE CREEK SOLAR LLC,CPLE,"at plant Shoe Creek Solar, Llc; 35 plants (269 MW) and 1 county (52 MW load); CPLE has 59% of that"
+2020,SHERWOOD H SMITH JR ENERGY COMPL,CPLE,at plant Sherwood H Smith Jr Energy Complex; 13 plants (2300 MW) and 2 counties (116 MW load); CPLE has 98% of that
+2021,BUTTERCUP SOLAR LLC,CPLE,"at plant Buttercup Solar, Llc; 37 plants (298 MW) and 1 county (75 MW load); CPLE has 65% of that"
+2022,PANDA SOLAR NC 3 LLC,CPLE,"at plant Panda Solar Nc 3, Llc; 32 plants (317 MW) and 2 counties (233 MW load); CPLE has 91% of that"
+2023,H B ROBINSON,CPLE,at plant H B Robinson; 19 plants (1104 MW) and 3 counties (233 MW load); CPLE has 100% of that
+2024,CATHCART SOLAR LLC,CPLE,"at plant Cathcart Solar, Llc; 26 plants (140 MW) and 2 counties (123 MW load); CPLE has 94% of that"
+2025,L V SUTTON COMBINED CYCLE,CPLE,at plant L V Sutton Combined Cycle; 14 plants (879 MW) and 2 counties (439 MW load); CPLE has 100% of that
+2026,FLORENCE SC,CPLE,at population center of Florence County SC; 21 plants (154 MW) and 2 counties (315 MW load); CPLE has 95% of that
+2027,BRUNSWICK NUCLEAR,CPLE,at plant Brunswick Nuclear; 3 plants (1920 MW) and 1 county (210 MW load); CPLE has 100% of that
+3001,ROCKINGHAM NC,DUK,at population center of Rockingham County NC; 13 plants (1537 MW) and 1 county (140 MW load); DUK has 100% of that
+3002,BELEWS CREEK,DUK,at plant Belews Creek; 10 plants (2302 MW) and 2 counties (656 MW load); DUK has 100% of that
+3003,PARTIN SOLAR,DUK,at plant Partin Solar; 15 plants (173 MW) and 3 counties (268 MW load); DUK has 100% of that
+3004,ALAMANCE NC,DUK,at population center of Alamance County NC; 17 plants (69 MW) and 2 counties (492 MW load); DUK has 98% of that
+3005,GUILFORD NC,DUK,at population center of Guilford County NC; 9 plants (26 MW) and 1 county (831 MW load); DUK has 100% of that
+3006,ROWAN,DUK,at plant Rowan; 17 plants (1054 MW) and 2 counties (291 MW load); DUK has 99% of that
+3007,BURKE NC,DUK,at population center of Burke County NC; 9 plants (78 MW) and 3 counties (327 MW load); DUK has 99% of that
+3008,BUCK,DUK,at plant Buck; 18 plants (767 MW) and 1 county (259 MW load); DUK has 96% of that
+3009,CATAWBA NC,DUK,at population center of Catawba County NC; 25 plants (262 MW) and 2 counties (303 MW load); DUK has 100% of that
+3010,MARSHALL (NC),DUK,at plant Marshall (Nc); 2 plants (2060 MW) and 1 county (287 MW load); DUK has 100% of that
+3011,MCGUIRE,DUK,at plant Mcguire; 17 plants (4274 MW) and 2 counties (483 MW load); DUK has 100% of that
+3012,ESA ALBEMARLE NC SOLAR,DUK,at plant Esa Albemarle Nc Solar; 19 plants (455 MW) and 2 counties (136 MW load); DUK has 42% of that
+3013,MECKLENBURG NC,DUK,at population center of Mecklenburg County NC; 12 plants (212 MW) and 3 counties (2426 MW load); DUK has 98% of that
+3014,JAMES E. ROGERS ENERGY COMPLEX,DUK,at plant James E. Rogers Energy Complex; 26 plants (1615 MW) and 2 counties (129 MW load); DUK has 100% of that
+3015,CLEVELAND CNTY GENERATING FACILI,DUK,at plant Cleveland Cnty Generating Facility; 21 plants (1853 MW) and 1 county (153 MW load); DUK has 100% of that
+3016,BROAD RIVER ENERGY CENTER,DUK,at plant Broad River Energy Center; 12 plants (1012 MW) and 2 counties (158 MW load); DUK has 93% of that
+3017,CATAWBA,DUK,at plant Catawba; 6 plants (2427 MW) and 1 county (534 MW load); DUK has 100% of that
+3018,BAD CREEK,DUK,at plant Bad Creek; 8 plants (2471 MW) and 3 counties (174 MW load); DUK has 100% of that
+3019,GREENVILLE SC,DUK,at population center of Greenville County SC; 12 plants (54 MW) and 2 counties (1617 MW load); DUK has 100% of that
+3020,OCONEE,DUK,at plant Oconee; 7 plants (2784 MW) and 2 counties (398 MW load); DUK has 100% of that
+3021,ONSLOW NC,DUK,at population center of Onslow County NC; 12 plants (60 MW) and 1 county (314 MW load); DUK has 90% of that
+3022,W S LEE,DUK,at plant W S Lee; 13 plants (873 MW) and 2 counties (514 MW load); DUK has 100% of that
+3023,DEARBORN,DUK,at plant Dearborn; 6 plants (227 MW) and 3 counties (367 MW load); DUK has 100% of that
+4001,STOCK ISLAND,FMPP,at plant Stock Island; 1 plant (114 MW) and 1 county (114 MW load); FMPP has 50% of that
+5001,SUWANNEE RIVER,FPC,at plant Suwannee River; 11 plants (546 MW) and 5 counties (91 MW load); FPC has 87% of that
+5002,ECHO RIVER SOLAR,FPC,at plant Echo River Solar; 5 plants (377 MW) and 2 counties (155 MW load); FPC has 61% of that
+5003,CRYSTAL RIVER,FPC,at plant Crystal River; 2 plants (3114 MW) and 1 county (211 MW load); FPC has 100% of that
+5004,SUMTER FL,FPC,at population center of Sumter County FL; 5 plants (96 MW) and 3 counties (1222 MW load); FPC has 100% of that
+5005,ORANGE FL,FPC,at population center of Orange County FL; 8 plants (2012 MW) and 1 county (1963 MW load); FPC has 69% of that
+5006,MOUNTAIN VIEW SOLAR (FL),FPC,at plant Mountain View Solar (Fl); 3 plants (200 MW) and 1 county (267 MW load); FPC has 73% of that
+5007,CANE ISLAND,FPC,at plant Cane Island; 4 plants (1676 MW) and 1 county (534 MW load); FPC has 69% of that
+5008,PASCO FL,FPC,at population center of Pasco County FL; 2 plants (489 MW) and 1 county (772 MW load); FPC has 100% of that
+5009,ANCLOTE,FPC,at plant Anclote; 2 plants (1007 MW) and 0 counties (0 MW load); FPC has 100% of that
+5010,OSCEOLA GENERATING STATION (FL),FPC,at plant Osceola Generating Station (Fl); 6 plants (707 MW) and 0 counties (0 MW load); FPC has 89% of that
+5011,HINES ENERGY COMPLEX,FPC,at plant Hines Energy Complex; 15 plants (3247 MW) and 0 counties (0 MW load); FPC has 81% of that
+6001,SWALLOWTAIL,FPL,at plant Swallowtail; 5 plants (378 MW) and 1 county (27 MW load); FPL has 80% of that
+6002,FIRST CITY SOLAR ENERGY CENTER,FPL,at plant First City Solar Energy Center; 6 plants (458 MW) and 1 county (74 MW load); FPL has 70% of that
+6003,BLUE SPRINGS,FPL,at plant Blue Springs; 5 plants (303 MW) and 2 counties (80 MW load); FPL has 95% of that
+6004,GULF CLEAN ENERGY CENTER,FPL,at plant Gulf Clean Energy Center; 10 plants (2570 MW) and 2 counties (700 MW load); FPL has 80% of that
+6005,OKALOOSA FL,FPL,at population center of Okaloosa County FL; 4 plants (368 MW) and 2 counties (394 MW load); FPL has 91% of that
+6006,FOURMILE CREEK,FPL,at plant Fourmile Creek; 6 plants (745 MW) and 3 counties (64 MW load); FPL has 100% of that
+6007,LANSING SMITH,FPL,at plant Lansing Smith; 5 plants (1329 MW) and 2 counties (260 MW load); FPL has 69% of that
+6008,GEORGES LAKE,FPL,at plant Georges Lake; 9 plants (671 MW) and 1 county (39 MW load); FPL has 95% of that
+6009,SANFORD,FPL,at plant Sanford; 8 plants (3055 MW) and 2 counties (1407 MW load); FPL has 72% of that
+6010,CAPE CANAVERAL,FPL,at plant Cape Canaveral; 7 plants (2547 MW) and 1 county (833 MW load); FPL has 90% of that
+6011,FOX TRAIL,FPL,at plant Fox Trail; 4 plants (298 MW) and 1 county (219 MW load); FPL has 100% of that
+6012,OKEECHOBEE CLEAN ENERGY CENTER,FPL,at plant Okeechobee Clean Energy Center; 14 plants (2692 MW) and 0 counties (0 MW load); FPL has 100% of that
+6013,MANATEE,FPL,at plant Manatee; 13 plants (4018 MW) and 1 county (549 MW load); FPL has 88% of that
+6014,ST LUCIE,FPL,at plant St Lucie; 3 plants (2360 MW) and 2 counties (670 MW load); FPL has 90% of that
+6015,DESOTO NEXT GENERATION SOLAR ENE,FPL,at plant Desoto Next Generation Solar Energy; 6 plants (389 MW) and 1 county (139 MW load); FPL has 88% of that
+6016,PINEAPPLE,FPL,at plant Pineapple; 7 plants (522 MW) and 1 county (54 MW load); FPL has 100% of that
+6017,SARASOTA FL,FPL,at population center of Sarasota County FL; 1 plant (6 MW) and 1 county (596 MW load); FPL has 100% of that
+6018,HOG BAY,FPL,at plant Hog Bay; 4 plants (298 MW) and 2 counties (303 MW load); FPL has 100% of that
+6019,MARTIN,FPL,at plant Martin; 5 plants (2507 MW) and 0 counties (0 MW load); FPL has 100% of that
+6020,HENDRY ISLES,FPL,at plant Hendry Isles; 5 plants (343 MW) and 2 counties (71 MW load); FPL has 89% of that
+6021,WEST COUNTY ENERGY CENTER,FPL,at plant West County Energy Center; 5 plants (4075 MW) and 0 counties (0 MW load); FPL has 100% of that
+6022,FORT MYERS,FPL,at plant Fort Myers; 5 plants (2952 MW) and 1 county (1045 MW load); FPL has 100% of that
+6023,PALM BEACH FL,FPL,at population center of Palm Beach County FL; 4 plants (1518 MW) and 1 county (2049 MW load); FPL has 97% of that
+6024,GHOST ORCHID SOLAR ENERGY CENTER,FPL,at plant Ghost Orchid Solar Energy Center; 6 plants (477 MW) and 0 counties (0 MW load); FPL has 100% of that
+6025,COLLIER FL,FPL,at population center of Collier County FL; 1 plant (4 MW) and 1 county (516 MW load); FPL has 100% of that
+6026,LAUDERDALE,FPL,at plant Lauderdale; 6 plants (3773 MW) and 1 county (2670 MW load); FPL has 100% of that
+6027,MIAMI-DADE FL,FPL,at population center of Miami-Dade County FL; 4 plants (90 MW) and 1 county (3710 MW load); FPL has 100% of that
+6028,TURKEY POINT,FPL,at plant Turkey Point; 5 plants (3125 MW) and 0 counties (0 MW load); FPL has 99% of that
+7001,ALACHUA FL,GVL,at population center of Alachua County FL; 23 plants (1608 MW) and 5 counties (511 MW load); GVL has 49% of that
+8001,AROOSTOOK ME,ISNE,at population center of Aroostook County ME; 20 plants (104 MW) and 1 county (63 MW load); ISNE has 72% of that
+8002,OAKFIELD WIND PROJECT,ISNE,at plant Oakfield Wind Project; 2 plants (151 MW) and 0 counties (0 MW load); ISNE has 100% of that
+8003,GREAT LAKES HYDRO AMERICA - ME,ISNE,at plant Great Lakes Hydro America - Me; 11 plants (225 MW) and 0 counties (0 MW load); ISNE has 100% of that
+8004,STETSON WIND I,ISNE,at plant Stetson Wind I; 3 plants (142 MW) and 0 counties (0 MW load); ISNE has 100% of that
+8005,KIBBY WIND FACILITY,ISNE,at plant Kibby Wind Facility; 3 plants (183 MW) and 0 counties (0 MW load); ISNE has 100% of that
+8006,BINGHAM WIND,ISNE,at plant Bingham Wind; 13 plants (470 MW) and 1 county (16 MW load); ISNE has 100% of that
+8007,MAINE INDEPENDENCE STATION,ISNE,at plant Maine Independence Station; 26 plants (807 MW) and 1 county (143 MW load); ISNE has 100% of that
+8008,WEAVER WIND,ISNE,at plant Weaver Wind; 11 plants (362 MW) and 1 county (52 MW load); ISNE has 99% of that
+8009,SOMERSET PLANT,ISNE,at plant Somerset Plant; 35 plants (393 MW) and 1 county (47 MW load); ISNE has 100% of that
+8010,PLEASANT STREET,ISNE,at plant Pleasant Street; 12 plants (183 MW) and 1 county (28 MW load); ISNE has 100% of that
+8011,RUMFORD POWER LLC,ISNE,at plant Rumford Power Llc; 15 plants (544 MW) and 1 county (54 MW load); ISNE has 100% of that
+8012,CHITTENDEN VT,ISNE,at population center of Chittenden County VT; 26 plants (180 MW) and 2 counties (213 MW load); ISNE has 100% of that
+8013,BURGESS BIOPOWER,ISNE,at plant Burgess Biopower; 12 plants (291 MW) and 1 county (29 MW load); ISNE has 100% of that
+8014,KENNEBEC ME,ISNE,at population center of Kennebec County ME; 25 plants (87 MW) and 2 counties (149 MW load); ISNE has 100% of that
+8015,COMERFORD,ISNE,at plant Comerford; 19 plants (480 MW) and 3 counties (62 MW load); ISNE has 100% of that
+8016,SEARSMONT ROAD LINCOLNVILLE SOLA,ISNE,"at plant Searsmont Road Lincolnville Solar, Llc; 15 plants (60 MW) and 2 counties (75 MW load); ISNE has 97% of that"
+8017,WASHINGTON VT,ISNE,at population center of Washington County VT; 18 plants (143 MW) and 3 counties (112 MW load); ISNE has 100% of that
+8018,ANDROSCOGGIN ME,ISNE,at population center of Androscoggin County ME; 33 plants (215 MW) and 2 counties (139 MW load); ISNE has 100% of that
+8019,GRAFTON NH,ISNE,at population center of Grafton County NH; 8 plants (90 MW) and 1 county (84 MW load); ISNE has 100% of that
+8020,CARROLL NH,ISNE,at population center of Carroll County NH; 5 plants (59 MW) and 1 county (46 MW load); ISNE has 100% of that
+8021,CUMBERLAND ME,ISNE,at population center of Cumberland County ME; 18 plants (1630 MW) and 1 county (285 MW load); ISNE has 100% of that
+8022,RUTLAND VT,ISNE,at population center of Rutland County VT; 15 plants (38 MW) and 1 county (59 MW load); ISNE has 96% of that
+8023,YORK ME,ISNE,at population center of York County ME; 15 plants (145 MW) and 1 county (199 MW load); ISNE has 100% of that
+8024,ASCUTNEY,ISNE,at plant Ascutney; 17 plants (180 MW) and 2 counties (96 MW load); ISNE has 100% of that
+8025,MERRIMACK NH,ISNE,at population center of Merrimack County NH; 18 plants (229 MW) and 2 counties (200 MW load); ISNE has 100% of that
+8026,NEWINGTON ENERGY CENTER,ISNE,at plant Newington Energy Center; 10 plants (1004 MW) and 1 county (121 MW load); ISNE has 100% of that
+8027,GRANITE RIDGE,ISNE,at plant Granite Ridge; 17 plants (754 MW) and 1 county (389 MW load); ISNE has 100% of that
+8028,SEABROOK,ISNE,at plant Seabrook; 15 plants (1360 MW) and 1 county (289 MW load); ISNE has 100% of that
+8029,BEAR SWAMP,ISNE,at plant Bear Swamp; 21 plants (856 MW) and 1 county (36 MW load); ISNE has 100% of that
+8030,NORTHFIELD MOUNTAIN,ISNE,at plant Northfield Mountain; 28 plants (1352 MW) and 3 counties (175 MW load); ISNE has 100% of that
+8031,FITCHBURG GAS RECOVERY,ISNE,at plant Fitchburg Gas Recovery; 61 plants (215 MW) and 0 counties (0 MW load); ISNE has 100% of that
+8032,SALEM HARBOR POWER DEVELOPMENT L,ISNE,at plant Salem Harbor Power Development Lp; 24 plants (1387 MW) and 1 county (679 MW load); ISNE has 100% of that
+8033,PITTSFIELD GENERATING LP,ISNE,at plant Pittsfield Generating Lp; 37 plants (292 MW) and 1 county (108 MW load); ISNE has 95% of that
+8034,SUFFOLK MA,ISNE,at population center of Suffolk County MA; 38 plants (1380 MW) and 3 counties (2646 MW load); ISNE has 100% of that
+8035,HAMPSHIRE MA,ISNE,at population center of Hampshire County MA; 45 plants (181 MW) and 1 county (136 MW load); ISNE has 100% of that
+8036,WORCESTER MA,ISNE,at population center of Worcester County MA; 86 plants (660 MW) and 1 county (723 MW load); ISNE has 100% of that
+8037,HAMPDEN MA,ISNE,at population center of Hampden County MA; 106 plants (1500 MW) and 2 counties (522 MW load); ISNE has 100% of that
+8038,BELLINGHAM COGENERATION FACILITY,ISNE,at plant Bellingham Cogeneration Facility; 74 plants (2546 MW) and 0 counties (0 MW load); ISNE has 100% of that
+8039,PLYMOUTH MA,ISNE,at population center of Plymouth County MA; 41 plants (250 MW) and 1 county (445 MW load); ISNE has 100% of that
+8040,LAKE ROAD GENERATING PLANT,ISNE,at plant Lake Road Generating Plant; 48 plants (1086 MW) and 1 county (102 MW load); ISNE has 100% of that
+8041,GD JOHNSON SCITUATE I LLC,ISNE,"at plant Gd Johnson Scituate I, Llc; 45 plants (1216 MW) and 2 counties (643 MW load); ISNE has 100% of that"
+8042,BRISTOL MA,ISNE,at population center of Bristol County MA; 79 plants (900 MW) and 3 counties (591 MW load); ISNE has 100% of that
+8043,CANAL,ISNE,at plant Canal; 57 plants (1770 MW) and 3 counties (221 MW load); ISNE has 100% of that
+8044,LITCHFIELD CT,ISNE,at population center of Litchfield County CT; 18 plants (111 MW) and 1 county (163 MW load); ISNE has 100% of that
+8045,KLEEN ENERGY SYSTEMS,ISNE,at plant Kleen Energy Systems; 27 plants (935 MW) and 2 counties (933 MW load); ISNE has 100% of that
+8046,WED KINGSTOWN SOLAR I - EAST ARR,ISNE,at plant Wed Kingstown Solar I - East Array; 42 plants (306 MW) and 1 county (100 MW load); ISNE has 100% of that
+8047,NEW HAVEN CT,ISNE,at population center of New Haven County CT; 26 plants (1947 MW) and 1 county (759 MW load); ISNE has 100% of that
+8048,MILLSTONE,ISNE,at plant Millstone; 38 plants (2916 MW) and 1 county (236 MW load); ISNE has 97% of that
+8049,BRIDGEPORT STATION,ISNE,at plant Bridgeport Station; 15 plants (1981 MW) and 1 county (840 MW load); ISNE has 100% of that
+9001,FERNANDINA PLANT,JEA,at plant Fernandina Plant; 7 plants (216 MW) and 3 counties (234 MW load); JEA has 82% of that
+9002,BRANDY BRANCH,JEA,at plant Brandy Branch; 11 plants (1219 MW) and 1 county (39 MW load); JEA has 61% of that
+9003,DUVAL FL,JEA,at population center of Duval County FL; 9 plants (2097 MW) and 2 counties (1667 MW load); JEA has 92% of that
+10001,GHENT,LGEE,at plant Ghent; 3 plants (1975 MW) and 5 counties (124 MW load); LGEE has 92% of that
+10002,TRIMBLE COUNTY,LGEE,at plant Trimble County; 5 plants (3365 MW) and 4 counties (165 MW load); LGEE has 64% of that
+10003,JEFFERSON KY,LGEE,at population center of Jefferson County KY; 2 plants (271 MW) and 4 counties (2020 MW load); LGEE has 91% of that
+10004,MILL CREEK (KY),LGEE,at plant Mill Creek (Ky); 4 plants (2057 MW) and 3 counties (341 MW load); LGEE has 92% of that
+10005,FAYETTE KY,LGEE,at population center of Fayette County KY; 3 plants (135 MW) and 6 counties (959 MW load); LGEE has 100% of that
+10006,E W BROWN,LGEE,at plant E W Brown; 4 plants (1415 MW) and 6 counties (331 MW load); LGEE has 94% of that
+11001,ROLETTE ND,MISO,at population center of Rolette County ND; 2 plants (299 MW) and 4 counties (110 MW load); MISO has 100% of that
+11002,ROSEAU MN,MISO,at population center of Roseau County MN; 1 plant (11 MW) and 2 counties (25 MW load); MISO has 100% of that
+11003,LANGDON RENEWABLES LLC,MISO,"at plant Langdon Renewables, Llc; 3 plants (200 MW) and 1 county (16 MW load); MISO has 100% of that"
+11004,BOISE CASCADE INTERNATIONAL FALL,MISO,at plant Boise Cascade International Falls; 2 plants (54 MW) and 1 county (16 MW load); MISO has 100% of that
+11005,WALSH ND,MISO,at population center of Walsh County ND; 2 plants (10 MW) and 3 counties (83 MW load); MISO has 100% of that
+11006,RAMSEY ND,MISO,at population center of Ramsey County ND; 0 plants (0 MW) and 3 counties (88 MW load); MISO has 100% of that
+11007,GRAND FORKS ND,MISO,at population center of Grand Forks County ND; 1 plant (8 MW) and 1 county (325 MW load); MISO has 100% of that
+11008,ARROWHEAD EMERGENCY GENERATING S,MISO,at plant Arrowhead Emergency Generating Station; 2 plants (20 MW) and 1 county (7 MW load); MISO has 100% of that
+11009,POLK MN,MISO,at population center of Polk County MN; 3 plants (18 MW) and 6 counties (91 MW load); MISO has 100% of that
+11010,WELLS ND,MISO,at population center of Wells County ND; 0 plants (0 MW) and 2 counties (23 MW load); MISO has 100% of that
+11011,BELTRAMI MN,MISO,at population center of Beltrami County MN; 1 plant (41 MW) and 2 counties (71 MW load); MISO has 100% of that
+11012,TRAILL ND,MISO,at population center of Traill County ND; 3 plants (21 MW) and 1 county (35 MW load); MISO has 100% of that
+11013,GRIGGS ND,MISO,at population center of Griggs County ND; 0 plants (0 MW) and 3 counties (32 MW load); MISO has 100% of that
+11014,COAL CREEK,MISO,at plant Coal Creek; 5 plants (2417 MW) and 1 county (43 MW load); MISO has 52% of that
+11015,CLAY BOSWELL,MISO,at plant Clay Boswell; 5 plants (1000 MW) and 1 county (59 MW load); MISO has 100% of that
+11016,COURTENAY WIND FARM,MISO,at plant Courtenay Wind Farm; 3 plants (335 MW) and 2 counties (111 MW load); MISO has 100% of that
+11017,FPL ENERGY ASHTABULA WIND LLC,MISO,at plant Fpl Energy Ashtabula Wind Llc; 5 plants (428 MW) and 1 county (48 MW load); MISO has 100% of that
+11018,HOUGHTON MI,MISO,at population center of Houghton County MI; 0 plants (0 MW) and 2 counties (45 MW load); MISO has 100% of that
+11019,ST. LOUIS MN,MISO,at population center of St. Louis County MN; 5 plants (134 MW) and 2 counties (275 MW load); MISO has 100% of that
+11020,GLENDIVE GT,MISO,at plant Glendive Gt; 1 plant (75 MW) and 2 counties (29 MW load); MISO has 100% of that
+11021,BISON I WIND ENERGY CENTER,MISO,at plant Bison I Wind Energy Center; 9 plants (1591 MW) and 2 counties (19 MW load); MISO has 88% of that
+11022,BURLEIGH ND,MISO,at population center of Burleigh County ND; 5 plants (388 MW) and 2 counties (584 MW load); MISO has 99% of that
+11023,CASS MN,MISO,at population center of Cass County MN; 0 plants (0 MW) and 3 counties (85 MW load); MISO has 100% of that
+11024,A.J. MIHM GENERATING STATION,MISO,at plant A.J. Mihm Generating Station; 4 plants (87 MW) and 2 counties (16 MW load); MISO has 100% of that
+11025,THOMSON,MISO,at plant Thomson; 11 plants (251 MW) and 2 counties (107 MW load); MISO has 100% of that
+11026,BAY FRONT,MISO,at plant Bay Front; 2 plants (41 MW) and 2 counties (44 MW load); MISO has 100% of that
+11027,F.D. KUESTER GENERATING STATION,MISO,at plant F.D. Kuester Generating Station; 8 plants (219 MW) and 2 counties (85 MW load); MISO has 100% of that
+11028,RANSOM ND,MISO,at population center of Ransom County ND; 1 plant (10 MW) and 2 counties (42 MW load); MISO has 100% of that
+11029,GOGEBIC MI,MISO,at population center of Gogebic County MI; 2 plants (2 MW) and 2 counties (25 MW load); MISO has 100% of that
+11030,OTTER TAIL MN,MISO,at population center of Otter Tail County MN; 5 plants (115 MW) and 2 counties (124 MW load); MISO has 100% of that
+11031,BRAINERD PUBLIC UTILITIES,MISO,at plant Brainerd Public Utilities; 7 plants (37 MW) and 3 counties (151 MW load); MISO has 100% of that
+11032,EMMONS-LOGAN WIND LLC,MISO,"at plant Emmons-Logan Wind, Llc; 1 plant (200 MW) and 3 counties (34 MW load); MISO has 100% of that"
+11033,CHIPPEWA MI,MISO,at population center of Chippewa County MI; 5 plants (71 MW) and 3 counties (60 MW load); MISO has 100% of that
+11034,DIAMOND WILLOW WIND FACILITY,MISO,at plant Diamond Willow Wind Facility; 1 plant (30 MW) and 3 counties (21 MW load); MISO has 100% of that
+11035,RICHLAND ND,MISO,at population center of Richland County ND; 1 plant (2 MW) and 2 counties (82 MW load); MISO has 100% of that
+11036,FOXTAIL WIND LLC,MISO,"at plant Foxtail Wind, Llc; 4 plants (542 MW) and 5 counties (63 MW load); MISO has 100% of that"
+11037,THUNDER SPIRIT WIND LLC,MISO,"at plant Thunder Spirit Wind, Llc; 1 plant (156 MW) and 2 counties (15 MW load); MISO has 91% of that"
+11038,KANABEC MN,MISO,at population center of Kanabec County MN; 4 plants (39 MW) and 3 counties (93 MW load); MISO has 100% of that
+11039,DICKINSON MI,MISO,at population center of Dickinson County MI; 17 plants (166 MW) and 3 counties (49 MW load); MISO has 100% of that
+11040,ESCANABA MILL,MISO,at plant Escanaba Mill; 2 plants (117 MW) and 1 county (42 MW load); MISO has 100% of that
+11041,PRICE WI,MISO,at population center of Price County WI; 4 plants (7 MW) and 1 county (19 MW load); MISO has 100% of that
+11042,ONEIDA WI,MISO,at population center of Oneida County WI; 3 plants (10 MW) and 3 counties (95 MW load); MISO has 100% of that
+11043,FAIRBANKS WIND PARK,MISO,at plant Fairbanks Wind Park; 6 plants (113 MW) and 1 county (9 MW load); MISO has 100% of that
+11044,BLACK OAK WIND FARM,MISO,at plant Black Oak Wind Farm; 26 plants (128 MW) and 3 counties (98 MW load); MISO has 100% of that
+11045,CAMBRIDGE CT HYBRID,MISO,at plant Cambridge Ct Hybrid; 8 plants (215 MW) and 1 county (54 MW load); MISO has 99% of that
+11046,WCROC WIND FARM,MISO,at plant Wcroc Wind Farm; 12 plants (45 MW) and 3 counties (33 MW load); MISO has 100% of that
+11047,STEARNS MN,MISO,at population center of Stearns County MN; 38 plants (115 MW) and 2 counties (260 MW load); MISO has 100% of that
+11048,USS KOST TRAIL SOLAR CSG,MISO,at plant Uss Kost Trail Solar Csg; 55 plants (248 MW) and 3 counties (157 MW load); MISO has 100% of that
+11049,RUSK WI,MISO,at population center of Rusk County WI; 12 plants (83 MW) and 2 counties (44 MW load); MISO has 100% of that
+11050,BARRON WI,MISO,at population center of Barron County WI; 11 plants (141 MW) and 2 counties (86 MW load); MISO has 100% of that
+11051,USS MILKWEED SOLAR LLC CSG,MISO,at plant Uss Milkweed Solar Llc Csg; 17 plants (46 MW) and 0 counties (0 MW load); MISO has 100% of that
+11052,EMMET MI,MISO,at population center of Emmet County MI; 5 plants (24 MW) and 3 counties (98 MW load); MISO has 100% of that
+11053,SHERBURNE COUNTY,MISO,at plant Sherburne County; 49 plants (2972 MW) and 2 counties (310 MW load); MISO has 100% of that
+11054,BIG STONE,MISO,at plant Big Stone; 3 plants (482 MW) and 3 counties (20 MW load); MISO has 100% of that
+11055,LINCOLN WI,MISO,at population center of Lincoln County WI; 7 plants (53 MW) and 2 counties (65 MW load); MISO has 100% of that
+11056,CROWNED RIDGE WIND ENERGY CENTER,MISO,at plant Crowned Ridge Wind Energy Center; 6 plants (1203 MW) and 3 counties (82 MW load); MISO has 85% of that
+11057,WEST MARINETTE 34,MISO,at plant West Marinette 34; 12 plants (251 MW) and 3 counties (136 MW load); MISO has 100% of that
+11058,DANIELSON WIND FARMS LLC,MISO,at plant Danielson Wind Farms Llc; 18 plants (93 MW) and 2 counties (87 MW load); MISO has 100% of that
+11059,ALPINE POWER PLANT,MISO,at plant Alpine Power Plant; 4 plants (634 MW) and 3 counties (70 MW load); MISO has 100% of that
+11060,CROCKER WIND FARM,MISO,at plant Crocker Wind Farm; 4 plants (321 MW) and 3 counties (28 MW load); MISO has 57% of that
+11061,ALPENA MI,MISO,at population center of Alpena County MI; 4 plants (54 MW) and 3 counties (58 MW load); MISO has 100% of that
+11062,ALLEN S KING,MISO,at plant Allen S King; 12 plants (534 MW) and 2 counties (475 MW load); MISO has 100% of that
+11063,COVANTA HENNEPIN ENERGY,MISO,at plant Covanta Hennepin Energy; 14 plants (1119 MW) and 3 counties (2860 MW load); MISO has 100% of that
+11064,DOOR WI,MISO,at population center of Door County WI; 1 plant (11 MW) and 1 county (41 MW load); MISO has 100% of that
+11065,USS WATER FOWL SOLAR LLC CSG,MISO,at plant Uss Water Fowl Solar Llc Csg; 43 plants (308 MW) and 2 counties (67 MW load); MISO has 100% of that
+11066,WHEATON,MISO,at plant Wheaton; 16 plants (197 MW) and 3 counties (295 MW load); MISO has 100% of that
+11067,WESTON,MISO,at plant Weston; 7 plants (1102 MW) and 1 county (187 MW load); MISO has 100% of that
+11068,PALMER'S CREEK WIND FARM LLC,MISO,"at plant Palmer'S Creek Wind Farm, Llc; 28 plants (87 MW) and 2 counties (29 MW load); MISO has 61% of that"
+11069,CLARK WI,MISO,at population center of Clark County WI; 4 plants (59 MW) and 2 counties (74 MW load); MISO has 100% of that
+11070,BLUE LAKE,MISO,at plant Blue Lake; 17 plants (468 MW) and 2 counties (336 MW load); MISO has 100% of that
+11071,DAKOTA MN,MISO,at population center of Dakota County MN; 26 plants (1097 MW) and 1 county (573 MW load); MISO has 100% of that
+11072,GRAND TRAVERSE MI,MISO,at population center of Grand Traverse County MI; 5 plants (56 MW) and 4 counties (175 MW load); MISO has 100% of that
+11073,PRAIRIE ISLAND,MISO,at plant Prairie Island; 19 plants (1415 MW) and 2 counties (119 MW load); MISO has 100% of that
+11074,SOUTH GENERATION,MISO,at plant South Generation; 29 plants (59 MW) and 2 counties (39 MW load); MISO has 100% of that
+11075,FIVE CHANNELS,MISO,at plant Five Channels; 7 plants (36 MW) and 4 counties (73 MW load); MISO has 100% of that
+11076,DE PERE ENERGY CENTER,MISO,at plant De Pere Energy Center; 7 plants (924 MW) and 1 county (364 MW load); MISO has 100% of that
+11077,MARSHALL (MN),MISO,at plant Marshall (Mn); 15 plants (118 MW) and 1 county (33 MW load); MISO has 100% of that
+11078,WAUPACA WI,MISO,at population center of Waupaca County WI; 0 plants (0 MW) and 3 counties (131 MW load); MISO has 100% of that
+11079,SUN RIVER LLC,MISO,at plant Sun River Llc; 23 plants (1990 MW) and 3 counties (76 MW load); MISO has 86% of that
+11080,LAKE PRESTON,MISO,at plant Lake Preston; 1 plant (19 MW) and 4 counties (44 MW load); MISO has 79% of that
+11081,FARIBAULT ENERGY PARK,MISO,at plant Faribault Energy Park; 62 plants (545 MW) and 3 counties (161 MW load); MISO has 100% of that
+11082,NEW ULM,MISO,at plant New Ulm; 15 plants (107 MW) and 1 county (34 MW load); MISO has 100% of that
+11083,JOHN P MADGETT,MISO,at plant John P Madgett; 20 plants (442 MW) and 4 counties (120 MW load); MISO has 100% of that
+11084,POINT BEACH NUCLEAR PLANT,MISO,at plant Point Beach Nuclear Plant; 6 plants (1584 MW) and 2 counties (138 MW load); MISO has 100% of that
+11085,WOOD COUNTY,MISO,at plant Wood County; 9 plants (308 MW) and 2 counties (196 MW load); MISO has 100% of that
+11086,MANKATO ENERGY CENTER,MISO,at plant Mankato Energy Center; 32 plants (752 MW) and 3 counties (172 MW load); MISO has 100% of that
+11087,ALLIANT ENERGY NEENAH,MISO,at plant Alliant Energy Neenah; 11 plants (502 MW) and 3 counties (562 MW load); MISO has 100% of that
+11088,STONEY CORNERS WIND FARM,MISO,at plant Stoney Corners Wind Farm; 7 plants (128 MW) and 3 counties (81 MW load); MISO has 99% of that
+11089,SHAMROCK SOLAR LLC,MISO,at plant Shamrock Solar Llc; 3 plants (7 MW) and 3 counties (133 MW load); MISO has 100% of that
+11090,WAUTOMA SOLAR,MISO,at plant Wautoma Solar; 2 plants (101 MW) and 3 counties (80 MW load); MISO has 100% of that
+11091,DODGE MN,MISO,at population center of Dodge County MN; 37 plants (152 MW) and 1 county (27 MW load); MISO has 100% of that
+11092,OLMSTED MN,MISO,at population center of Olmsted County MN; 22 plants (230 MW) and 2 counties (240 MW load); MISO has 100% of that
+11093,KAS BROTHERS WINDFARM,MISO,at plant Kas Brothers Windfarm; 49 plants (956 MW) and 1 county (12 MW load); MISO has 100% of that
+11094,WILLFORD SOLAR LLC,MISO,"at plant Willford Solar, Llc; 3 plants (24 MW) and 3 counties (91 MW load); MISO has 100% of that"
+11095,LUDINGTON,MISO,at plant Ludington; 5 plants (2488 MW) and 2 counties (62 MW load); MISO has 100% of that
+11096,CASTLE ROCK,MISO,at plant Castle Rock; 12 plants (85 MW) and 2 counties (64 MW load); MISO has 100% of that
+11097,LA CROSSE WI,MISO,at population center of La Crosse County WI; 14 plants (158 MW) and 3 counties (230 MW load); MISO has 100% of that
+11098,HURON MI,MISO,at population center of Huron County MI; 21 plants (1162 MW) and 1 county (36 MW load); MISO has 100% of that
+11099,PLEASANT VALLEY (MN),MISO,at plant Pleasant Valley (Mn); 7 plants (936 MW) and 1 county (52 MW load); MISO has 100% of that
+11100,TRIMONT AREA WIND FARM,MISO,at plant Trimont Area Wind Farm; 17 plants (1429 MW) and 4 counties (69 MW load); MISO has 99% of that
+11101,SOUTH FOND DU LAC,MISO,at plant South Fond Du Lac; 10 plants (782 MW) and 1 county (141 MW load); MISO has 100% of that
+11102,SHEBOYGAN WI,MISO,at population center of Sheboygan County WI; 5 plants (901 MW) and 1 county (160 MW load); MISO has 100% of that
+11103,BENT TREE WIND FARM PHASE 1,MISO,at plant Bent Tree Wind Farm Phase 1; 18 plants (448 MW) and 1 county (40 MW load); MISO has 100% of that
+11104,NOBLES WIND PROJECT,MISO,at plant Nobles Wind Project; 20 plants (569 MW) and 2 counties (40 MW load); MISO has 100% of that
+11105,DAN E KARN,MISO,at plant Dan E Karn; 11 plants (1871 MW) and 3 counties (196 MW load); MISO has 100% of that
+11106,OCEANA MI,MISO,at population center of Oceana County MI; 2 plants (25 MW) and 1 county (30 MW load); MISO has 100% of that
+11107,ROGERS,MISO,at plant Rogers; 6 plants (97 MW) and 3 counties (116 MW load); MISO has 100% of that
+11108,ANGUS ANSON,MISO,at plant Angus Anson; 7 plants (479 MW) and 5 counties (517 MW load); MISO has 99% of that
+11109,MIDLAND COGENERATION VENTURE,MISO,at plant Midland Cogeneration Venture; 4 plants (2094 MW) and 2 counties (311 MW load); MISO has 100% of that
+11110,PINE RIVER WIND PARK,MISO,at plant Pine River Wind Park; 8 plants (865 MW) and 2 counties (121 MW load); MISO has 100% of that
+11111,COLUMBIA (WI),MISO,at plant Columbia (Wi); 5 plants (1366 MW) and 2 counties (168 MW load); MISO has 100% of that
+11112,PIONEER PRAIRIE WIND FARM,MISO,at plant Pioneer Prairie Wind Farm; 13 plants (908 MW) and 2 counties (42 MW load); MISO has 100% of that
+11113,DODGE WI,MISO,at population center of Dodge County WI; 3 plants (108 MW) and 1 county (121 MW load); MISO has 100% of that
+11114,LEDYARD WINDPOWER LLC,MISO,"at plant Ledyard Windpower, Llc; 9 plants (476 MW) and 1 county (18 MW load); MISO has 98% of that"
+11115,PORT WASHINGTON GENERATING STATI,MISO,at plant Port Washington Generating Station; 7 plants (1560 MW) and 2 counties (309 MW load); MISO has 100% of that
+11116,WINNESHIEK IA,MISO,at population center of Winneshiek County IA; 7 plants (16 MW) and 2 counties (72 MW load); MISO has 100% of that
+11117,FPL ENERGY CRYSTAL LAKE WIND II ,MISO,at plant Fpl Energy Crystal Lake Wind Ii Llc; 9 plants (580 MW) and 2 counties (45 MW load); MISO has 100% of that
+11118,MUSKEGON MI,MISO,at population center of Muskegon County MI; 2 plants (9 MW) and 1 county (200 MW load); MISO has 100% of that
+11119,UPLAND PRAIRIE,MISO,at plant Upland Prairie; 9 plants (732 MW) and 2 counties (72 MW load); MISO has 69% of that
+11120,PALO ALTO WIND FARM,MISO,at plant Palo Alto Wind Farm; 6 plants (382 MW) and 2 counties (39 MW load); MISO has 92% of that
+11121,BEAR CREEK (WI),MISO,at plant Bear Creek (Wi); 5 plants (55 MW) and 1 county (23 MW load); MISO has 100% of that
+11122,RENAISSANCE POWER PLANT,MISO,at plant Renaissance Power Plant; 5 plants (1006 MW) and 2 counties (152 MW load); MISO has 100% of that
+11123,REG MASON CITY SOLAR,MISO,at plant Reg Mason City Solar; 14 plants (1062 MW) and 2 counties (107 MW load); MISO has 100% of that
+11124,GREENWOOD (MI),MISO,at plant Greenwood (Mi); 3 plants (1016 MW) and 1 county (46 MW load); MISO has 100% of that
+11125,HIGHLAND WIND PROJECT (IA),MISO,at plant Highland Wind Project (Ia); 6 plants (1174 MW) and 3 counties (119 MW load); MISO has 100% of that
+11126,DANE WI,MISO,at population center of Dane County WI; 19 plants (509 MW) and 1 county (761 MW load); MISO has 100% of that
+11127,CHICKASAW IA,MISO,at population center of Chickasaw County IA; 6 plants (379 MW) and 4 counties (152 MW load); MISO has 95% of that
+11128,BINGHAM SOLAR LLC,MISO,"at plant Bingham Solar, Llc; 7 plants (461 MW) and 2 counties (168 MW load); MISO has 100% of that"
+11129,GENESEE MI,MISO,at population center of Genesee County MI; 18 plants (409 MW) and 2 counties (563 MW load); MISO has 100% of that
+11130,CRAWFISH RIVER,MISO,at plant Crawfish River; 12 plants (1230 MW) and 1 county (115 MW load); MISO has 100% of that
+11131,KOSSUTH,MISO,at plant Kossuth; 5 plants (247 MW) and 2 counties (52 MW load); MISO has 94% of that
+11132,KENT MI,MISO,at population center of Kent County MI; 10 plants (89 MW) and 1 county (749 MW load); MISO has 100% of that
+11133,BADGER HOLLOW I,MISO,at plant Badger Hollow I; 7 plants (530 MW) and 1 county (32 MW load); MISO has 100% of that
+11134,CITY OF MILWAUKEE LANDFILL,MISO,at plant City Of Milwaukee Landfill; 10 plants (2202 MW) and 2 counties (1824 MW load); MISO has 100% of that
+11135,J H CAMPBELL,MISO,at plant J H Campbell; 9 plants (2489 MW) and 2 counties (474 MW load); MISO has 100% of that
+11136,BELLE RIVER,MISO,at plant Belle River; 8 plants (3014 MW) and 1 county (183 MW load); MISO has 100% of that
+11137,GRANT COUNTY,MISO,at plant Grant County; 8 plants (372 MW) and 3 counties (302 MW load); MISO has 100% of that
+11138,INGHAM MI,MISO,at population center of Ingham County MI; 10 plants (516 MW) and 2 counties (448 MW load); MISO has 100% of that
+11139,STORM LAKE 1,MISO,at plant Storm Lake 1; 4 plants (374 MW) and 2 counties (69 MW load); MISO has 99% of that
+11140,PARIS (WI),MISO,at plant Paris (Wi); 12 plants (730 MW) and 2 counties (497 MW load); MISO has 100% of that
+11141,FRANKLIN COUNTY WIND FARM,MISO,at plant Franklin County Wind Farm; 7 plants (713 MW) and 3 counties (84 MW load); MISO has 100% of that
+11142,MACOMB MI,MISO,at population center of Macomb County MI; 1 plant (101 MW) and 1 county (1003 MW load); MISO has 100% of that
+11143,OAKLAND MI,MISO,at population center of Oakland County MI; 4 plants (124 MW) and 1 county (1450 MW load); MISO has 100% of that
+11144,POMEROY WIND FARM,MISO,at plant Pomeroy Wind Farm; 5 plants (457 MW) and 2 counties (36 MW load); MISO has 99% of that
+11145,RIVERSIDE ENERGY CENTER,MISO,at plant Riverside Energy Center; 13 plants (1652 MW) and 2 counties (366 MW load); MISO has 100% of that
+11146,CED MANCHESTER WIND,MISO,at plant Ced Manchester Wind; 10 plants (124 MW) and 3 counties (116 MW load); MISO has 100% of that
+11147,ELECTRIFARM,MISO,at plant Electrifarm; 19 plants (554 MW) and 3 counties (333 MW load); MISO has 100% of that
+11148,IDA GROVE WIND,MISO,at plant Ida Grove Wind; 7 plants (999 MW) and 3 counties (70 MW load); MISO has 100% of that
+11149,LUNDGREN WIND PROJECT,MISO,at plant Lundgren Wind Project; 6 plants (401 MW) and 2 counties (110 MW load); MISO has 100% of that
+11150,WAYNE MI,MISO,at population center of Wayne County MI; 10 plants (996 MW) and 1 county (2041 MW load); MISO has 100% of that
+11151,GEORGE NEAL NORTH,MISO,at plant George Neal North; 6 plants (1166 MW) and 5 counties (359 MW load); MISO has 100% of that
+11152,CEREAL CITY SOLAR LLC,MISO,"at plant Cereal City Solar, Llc; 9 plants (615 MW) and 2 counties (224 MW load); MISO has 100% of that"
+11153,KALAMAZOO MI,MISO,at population center of Kalamazoo County MI; 6 plants (109 MW) and 1 county (298 MW load); MISO has 99% of that
+11154,WASHTENAW MI,MISO,at population center of Washtenaw County MI; 9 plants (592 MW) and 2 counties (644 MW load); MISO has 100% of that
+11155,JACKSON GENERATING STATION,MISO,at plant Jackson Generating Station; 4 plants (709 MW) and 1 county (182 MW load); MISO has 100% of that
+11156,GARDEN WIND LLC,MISO,at plant Garden Wind Llc; 4 plants (302 MW) and 0 counties (0 MW load); MISO has 100% of that
+11157,BEAVER CREEK WIND,MISO,at plant Beaver Creek Wind; 8 plants (644 MW) and 1 county (19 MW load); MISO has 100% of that
+11158,MARSHALLTOWN GENERATING STATION,MISO,at plant Marshalltown Generating Station; 8 plants (1348 MW) and 2 counties (121 MW load); MISO has 100% of that
+11159,STORY IA,MISO,at population center of Story County IA; 16 plants (246 MW) and 2 counties (264 MW load); MISO has 100% of that
+11160,LINN IA,MISO,at population center of Linn County IA; 13 plants (702 MW) and 3 counties (583 MW load); MISO has 100% of that
+11161,BRANCH MI,MISO,at population center of Branch County MI; 9 plants (450 MW) and 3 counties (163 MW load); MISO has 100% of that
+11162,LENAWEE MI,MISO,at population center of Lenawee County MI; 6 plants (171 MW) and 1 county (113 MW load); MISO has 62% of that
+11163,MONROE (MI),MISO,at plant Monroe (Mi); 2 plants (4272 MW) and 1 county (176 MW load); MISO has 100% of that
+11164,MICHIGAN CITY,MISO,at plant Michigan City; 5 plants (691 MW) and 2 counties (497 MW load); MISO has 84% of that
+11165,JOHNSON IA,MISO,at population center of Johnson County IA; 8 plants (158 MW) and 3 counties (409 MW load); MISO has 100% of that
+11166,NORTH ENGLISH,MISO,at plant North English; 9 plants (790 MW) and 2 counties (75 MW load); MISO has 100% of that
+11167,EAST CHICAGO,MISO,at plant East Chicago; 18 plants (1334 MW) and 1 county (868 MW load); MISO has 84% of that
+11168,POLK IA,MISO,at population center of Polk County IA; 10 plants (980 MW) and 3 counties (1359 MW load); MISO has 100% of that
+11169,ECLIPSE WIND FARM,MISO,at plant Eclipse Wind Farm; 11 plants (977 MW) and 3 counties (78 MW load); MISO has 85% of that
+11170,WALNUT WIND FARM,MISO,at plant Walnut Wind Farm; 3 plants (178 MW) and 2 counties (52 MW load); MISO has 100% of that
+11171,PELLA PEAKING,MISO,at plant Pella Peaking; 6 plants (268 MW) and 3 counties (168 MW load); MISO has 100% of that
+11172,ARBOR HILL WIND FARM,MISO,at plant Arbor Hill Wind Farm; 9 plants (484 MW) and 2 counties (55 MW load); MISO has 100% of that
+11173,LOUISA,MISO,at plant Louisa; 8 plants (1116 MW) and 3 counties (133 MW load); MISO has 100% of that
+11174,KOSCIUSKO IN,MISO,at population center of Kosciusko County IN; 4 plants (20 MW) and 1 county (140 MW load); MISO has 100% of that
+11175,R M SCHAHFER,MISO,at plant R M Schahfer; 9 plants (2102 MW) and 4 counties (144 MW load); MISO has 82% of that
+11176,ORIENT WIND FARM,MISO,at plant Orient Wind Farm; 16 plants (958 MW) and 4 counties (67 MW load); MISO has 100% of that
+11177,ROLLING HILLS WIND FARM,MISO,at plant Rolling Hills Wind Farm; 9 plants (698 MW) and 2 counties (30 MW load); MISO has 100% of that
+11178,OTTUMWA,MISO,at plant Ottumwa; 3 plants (753 MW) and 6 counties (211 MW load); MISO has 100% of that
+11179,ILLINOIS PV KNOX 3A,MISO,at plant Illinois Pv Knox 3A; 8 plants (52 MW) and 2 counties (81 MW load); MISO has 98% of that
+11180,WEVER SOLAR (150MW),MISO,at plant Wever Solar (150Mw); 9 plants (622 MW) and 7 counties (250 MW load); MISO has 96% of that
+11181,INDIANA CROSSROADS SOLAR PARK,MISO,at plant Indiana Crossroads Solar Park; 9 plants (1028 MW) and 2 counties (78 MW load); MISO has 100% of that
+11182,APPLESEED SOLAR,MISO,at plant Appleseed Solar; 8 plants (242 MW) and 5 counties (364 MW load); MISO has 100% of that
+11183,MONTPELIER ELECTRIC GENERATING S,MISO,at plant Montpelier Electric Generating Station; 5 plants (244 MW) and 4 counties (170 MW load); MISO has 72% of that
+11184,FORD COUNTY WIND FARM LLC,MISO,at plant Ford County Wind Farm Llc; 4 plants (608 MW) and 1 county (16 MW load); MISO has 60% of that
+11185,SULLIVAN B COMMUNITY SOLAR LLC,MISO,at plant Sullivan B Community Solar Llc; 6 plants (317 MW) and 1 county (33 MW load); MISO has 100% of that
+11186,TIPPECANOE IN,MISO,at population center of Tippecanoe County IN; 13 plants (351 MW) and 3 counties (448 MW load); MISO has 100% of that
+11187,HIGH PRAIRIE WIND FARM,MISO,at plant High Prairie Wind Farm; 6 plants (671 MW) and 4 counties (56 MW load); MISO has 92% of that
+11188,JORDAN CREEK WIND FARM LLC,MISO,"at plant Jordan Creek Wind Farm, Llc; 1 plant (399 MW) and 2 counties (43 MW load); MISO has 100% of that"
+11189,GLACIER SANDS WIND POWER LLC,MISO,"at plant Glacier Sands Wind Power, Llc; 8 plants (514 MW) and 2 counties (31 MW load); MISO has 99% of that"
+11190,CALIFORNIA RIDGE WIND ENERGY LLC,MISO,at plant California Ridge Wind Energy Llc; 10 plants (662 MW) and 1 county (90 MW load); MISO has 99% of that
+11191,CLINTON POWER STATION,MISO,at plant Clinton Power Station; 9 plants (2289 MW) and 2 counties (39 MW load); MISO has 91% of that
+11192,CHAMPAIGN IL,MISO,at population center of Champaign County IL; 13 plants (127 MW) and 1 county (250 MW load); MISO has 99% of that
+11193,HAMILTON IN,MISO,at population center of Hamilton County IN; 9 plants (426 MW) and 2 counties (728 MW load); MISO has 87% of that
+11194,CASS COUNTY RENEWABLE ENERGY CEN,MISO,at plant Cass County Renewable Energy Center; 6 plants (327 MW) and 3 counties (32 MW load); MISO has 99% of that
+11195,ADAMS IL,MISO,at population center of Adams County IL; 5 plants (10 MW) and 3 counties (137 MW load); MISO has 100% of that
+11196,CAYUGA,MISO,at plant Cayuga; 5 plants (1868 MW) and 2 counties (55 MW load); MISO has 100% of that
+11197,ARCHER DANIELS MIDLAND DECATUR,MISO,at plant Archer Daniels Midland Decatur; 8 plants (716 MW) and 2 counties (144 MW load); MISO has 68% of that
+11198,HARVEST RIDGE WIND FARM,MISO,at plant Harvest Ridge Wind Farm; 4 plants (406 MW) and 2 counties (81 MW load); MISO has 100% of that
+11199,COVANTA INDIANAPOLIS ENERGY,MISO,at plant Covanta Indianapolis Energy; 26 plants (2080 MW) and 4 counties (2413 MW load); MISO has 100% of that
+11200,SPEEDWAY SOLAR LLC,MISO,"at plant Speedway Solar, Llc; 7 plants (369 MW) and 5 counties (436 MW load); MISO has 81% of that"
+11201,KINCAID GENERATION LLC,MISO,at plant Kincaid Generation Llc; 12 plants (2369 MW) and 2 counties (280 MW load); MISO has 58% of that
+11202,ALSEY,MISO,at plant Alsey; 6 plants (245 MW) and 4 counties (78 MW load); MISO has 100% of that
+11203,VIGO IN,MISO,at population center of Vigo County IN; 4 plants (168 MW) and 3 counties (295 MW load); MISO has 100% of that
+11204,SUGAR CREEK POWER,MISO,at plant Sugar Creek Power; 8 plants (1042 MW) and 2 counties (39 MW load); MISO has 85% of that
+11205,AUDRAIN GENERATING STATION,MISO,at plant Audrain Generating Station; 8 plants (1183 MW) and 2 counties (63 MW load); MISO has 99% of that
+11206,HOLLAND ENERGY FACILITY,MISO,at plant Holland Energy Facility; 6 plants (1048 MW) and 2 counties (68 MW load); MISO has 100% of that
+11207,MONROE IN,MISO,at population center of Monroe County IN; 1 plant (1 MW) and 3 counties (307 MW load); MISO has 100% of that
+11208,MEROM,MISO,at plant Merom; 5 plants (1240 MW) and 2 counties (59 MW load); MISO has 100% of that
+11209,COFFEEN SOLAR BESS,MISO,at plant Coffeen Solar Bess; 2 plants (51 MW) and 3 counties (109 MW load); MISO has 100% of that
+11210,BOONE MO,MISO,at population center of Boone County MO; 7 plants (369 MW) and 4 counties (336 MW load); MISO has 100% of that
+11211,NEWTON,MISO,at plant Newton; 8 plants (1167 MW) and 4 counties (59 MW load); MISO has 100% of that
+11212,SIOUX,MISO,at plant Sioux; 3 plants (1089 MW) and 1 county (26 MW load); MISO has 100% of that
+11213,EDWARDSPORT,MISO,at plant Edwardsport; 9 plants (1691 MW) and 3 counties (175 MW load); MISO has 100% of that
+11214,MADISON IL,MISO,at population center of Madison County IL; 15 plants (136 MW) and 2 counties (636 MW load); MISO has 98% of that
+11215,LAWRENCE COUNTY STATION,MISO,at plant Lawrence County Station; 3 plants (239 MW) and 5 counties (260 MW load); MISO has 100% of that
+11216,ST. CHARLES MO,MISO,at population center of St. Charles County MO; 3 plants (294 MW) and 3 counties (695 MW load); MISO has 100% of that
+11217,KINMUNDY,MISO,at plant Kinmundy; 9 plants (233 MW) and 2 counties (72 MW load); MISO has 100% of that
+11218,CALLAWAY,MISO,at plant Callaway; 5 plants (1278 MW) and 5 counties (239 MW load); MISO has 98% of that
+11219,ST. LOUIS MO,MISO,at population center of St. Louis County MO; 7 plants (589 MW) and 4 counties (2317 MW load); MISO has 99% of that
+11220,LABADIE,MISO,at plant Labadie; 1 plant (2372 MW) and 2 counties (208 MW load); MISO has 100% of that
+11221,AES PETERSBURG,MISO,at plant Aes Petersburg; 7 plants (1484 MW) and 2 counties (97 MW load); MISO has 100% of that
+11222,GIBSON,MISO,at plant Gibson; 4 plants (3336 MW) and 4 counties (97 MW load); MISO has 100% of that
+11223,PRAIRIE STATE GENERATING STATION,MISO,at plant Prairie State Generating Station; 20 plants (3172 MW) and 3 counties (98 MW load); MISO has 100% of that
+11224,OSAGE DAM,MISO,at plant Osage Dam; 2 plants (237 MW) and 3 counties (131 MW load); MISO has 82% of that
+11225,PINCKNEYVILLE,MISO,at plant Pinckneyville; 3 plants (368 MW) and 2 counties (71 MW load); MISO has 100% of that
+11226,BIG RIVER SOLAR,MISO,at plant Big River Solar; 7 plants (589 MW) and 5 counties (81 MW load); MISO has 100% of that
+11227,PHELPS MO,MISO,at population center of Phelps County MO; 2 plants (6 MW) and 5 counties (215 MW load); MISO has 61% of that
+11228,A B BROWN,MISO,at plant A B Brown; 5 plants (872 MW) and 4 counties (470 MW load); MISO has 100% of that
+11229,CANNELTON HYDROELECTRIC PLANT,MISO,at plant Cannelton Hydroelectric Plant; 5 plants (192 MW) and 4 counties (109 MW load); MISO has 100% of that
+11230,ST. FRANCOIS MO,MISO,at population center of St. Francois County MO; 5 plants (40 MW) and 5 counties (209 MW load); MISO has 89% of that
+11231,R D GREEN,MISO,at plant R D Green; 4 plants (922 MW) and 3 counties (130 MW load); MISO has 100% of that
+11232,MARION,MISO,at plant Marion; 11 plants (284 MW) and 5 counties (229 MW load); MISO has 99% of that
+11233,TAUM SAUK,MISO,at plant Taum Sauk; 1 plant (440 MW) and 2 counties (23 MW load); MISO has 100% of that
+11234,SCOTT MO,MISO,at population center of Scott County MO; 5 plants (570 MW) and 5 counties (219 MW load); MISO has 54% of that
+11235,CRAIGHEAD AR,MISO,at population center of Craighead County AR; 6 plants (222 MW) and 5 counties (431 MW load); MISO has 75% of that
+11236,OSCEOLA (AR),MISO,at plant Osceola (Ar); 8 plants (1739 MW) and 2 counties (189 MW load); MISO has 72% of that
+11237,INDEPENDENCE STEAM ELECTRIC STAT,MISO,at plant Independence Steam Electric Station; 2 plants (1670 MW) and 2 counties (111 MW load); MISO has 94% of that
+11238,NEWPORT SOLAR PROJECT,MISO,at plant Newport Solar Project; 3 plants (184 MW) and 1 county (34 MW load); MISO has 100% of that
+11239,ARKANSAS NUCLEAR ONE,MISO,at plant Arkansas Nuclear One; 4 plants (1966 MW) and 4 counties (261 MW load); MISO has 89% of that
+11240,SEARCY SOLAR HYBRID,MISO,at plant Searcy Solar Hybrid; 5 plants (331 MW) and 3 counties (183 MW load); MISO has 100% of that
+11241,WEST MEMPHIS SOLAR STATION,MISO,at plant West Memphis Solar Station; 2 plants (360 MW) and 1 county (97 MW load); MISO has 100% of that
+11242,WOODRUFF ELECTRIC COOPERATIVE,MISO,at plant Woodruff Electric Cooperative; 7 plants (582 MW) and 4 counties (111 MW load); MISO has 100% of that
+11243,PULASKI AR,MISO,at population center of Pulaski County AR; 7 plants (61 MW) and 5 counties (1465 MW load); MISO has 100% of that
+11244,GARLAND AR,MISO,at population center of Garland County AR; 3 plants (136 MW) and 3 counties (238 MW load); MISO has 90% of that
+11245,WHITE BLUFF,MISO,at plant White Bluff; 2 plants (1801 MW) and 1 county (36 MW load); MISO has 100% of that
+11246,HOT SPRING AR,MISO,at population center of Hot Spring County AR; 7 plants (2208 MW) and 2 counties (109 MW load); MISO has 100% of that
+11247,COAHOMA MS,MISO,at population center of Coahoma County MS; 4 plants (742 MW) and 3 counties (86 MW load); MISO has 100% of that
+11248,PINE BLUFF ENERGY CENTER,MISO,at plant Pine Bluff Energy Center; 7 plants (363 MW) and 4 counties (210 MW load); MISO has 100% of that
+11249,SUNFLOWER COUNTY,MISO,at plant Sunflower County; 3 plants (299 MW) and 3 counties (133 MW load); MISO has 100% of that
+11250,DELTA'S EDGE SOLAR,MISO,at plant Delta'S Edge Solar; 1 plant (100 MW) and 5 counties (148 MW load); MISO has 68% of that
+11251,GERALD ANDRUS,MISO,at plant Gerald Andrus; 3 plants (829 MW) and 3 counties (129 MW load); MISO has 100% of that
+11252,UNION POWER STATION,MISO,at plant Union Power Station; 6 plants (3612 MW) and 4 counties (146 MW load); MISO has 100% of that
+11253,COLUMBIA AR,MISO,at population center of Columbia County AR; 0 plants (0 MW) and 3 counties (92 MW load); MISO has 86% of that
+11254,ASHLEY AR,MISO,at population center of Ashley County AR; 5 plants (239 MW) and 3 counties (94 MW load); MISO has 100% of that
+11255,ATTALA,MISO,at plant Attala; 1 plant (812 MW) and 2 counties (67 MW load); MISO has 96% of that
+11256,PERRYVILLE POWER STATION,MISO,at plant Perryville Power Station; 5 plants (2726 MW) and 3 counties (135 MW load); MISO has 100% of that
+11257,PEARL RIVER SOLAR PARK LLC,MISO,at plant Pearl River Solar Park Llc; 3 plants (278 MW) and 2 counties (94 MW load); MISO has 99% of that
+11258,INTERNATIONAL PAPER VICKSBURG MI,MISO,at plant International Paper Vicksburg Mill; 4 plants (66 MW) and 6 counties (188 MW load); MISO has 100% of that
+11259,OUACHITA LA,MISO,at population center of Ouachita County LA; 2 plants (177 MW) and 4 counties (500 MW load); MISO has 100% of that
+11260,HINDS ENERGY FACILITY,MISO,at plant Hinds Energy Facility; 3 plants (843 MW) and 3 counties (942 MW load); MISO has 100% of that
+11261,WESTROCK HODGE (LA),MISO,at plant Westrock Hodge (La); 2 plants (73 MW) and 4 counties (215 MW load); MISO has 100% of that
+11262,GRAND GULF,MISO,at plant Grand Gulf; 1 plant (1397 MW) and 3 counties (41 MW load); MISO has 100% of that
+11263,ARQ SOLUTIONS RED RIVER,MISO,at plant Arq Solutions Red River; 3 plants (193 MW) and 3 counties (172 MW load); MISO has 100% of that
+11264,SYLVARENA,MISO,at plant Sylvarena; 2 plants (135 MW) and 2 counties (155 MW load); MISO has 98% of that
+11265,SILVER CREEK,MISO,at plant Silver Creek; 2 plants (306 MW) and 5 counties (183 MW load); MISO has 100% of that
+11266,CONCORDIA LA,MISO,at population center of Concordia County LA; 0 plants (0 MW) and 4 counties (157 MW load); MISO has 100% of that
+11267,BRAME ENERGY CENTER,MISO,at plant Brame Energy Center; 2 plants (1611 MW) and 2 counties (363 MW load); MISO has 100% of that
+11268,PIKE MS,MISO,at population center of Pike County MS; 0 plants (0 MW) and 5 counties (209 MW load); MISO has 100% of that
+11269,R D MORROW,MISO,at plant R D Morrow; 6 plants (1214 MW) and 4 counties (340 MW load); MISO has 80% of that
+11270,TOLEDO BEND,MISO,at plant Toledo Bend; 2 plants (132 MW) and 2 counties (90 MW load); MISO has 100% of that
+11271,DERIDDER MILL,MISO,at plant Deridder Mill; 4 plants (214 MW) and 3 counties (250 MW load); MISO has 100% of that
+11272,COUGHLIN POWER STATION,MISO,at plant Coughlin Power Station; 2 plants (862 MW) and 2 counties (172 MW load); MISO has 100% of that
+11273,IRIS SOLAR LLC,MISO,at plant Iris Solar Llc; 5 plants (662 MW) and 3 counties (452 MW load); MISO has 100% of that
+11274,POLK TX,MISO,at population center of Polk County TX; 3 plants (320 MW) and 3 counties (345 MW load); MISO has 100% of that
+11275,BIG CAJUN 2,MISO,at plant Big Cajun 2; 7 plants (2955 MW) and 4 counties (149 MW load); MISO has 100% of that
+11276,EAST BATON ROUGE LA,MISO,at population center of East Baton Rouge County LA; 7 plants (760 MW) and 3 counties (1493 MW load); MISO has 100% of that
+11277,MONTGOMERY COUNTY,MISO,at plant Montgomery County; 2 plants (1499 MW) and 0 counties (0 MW load); MISO has 100% of that
+11278,ACADIA ENERGY CENTER,MISO,at plant Acadia Energy Center; 2 plants (1077 MW) and 3 counties (388 MW load); MISO has 100% of that
+11279,ST. TAMMANY LA,MISO,at population center of St. Tammany County LA; 1 plant (78 MW) and 2 counties (738 MW load); MISO has 90% of that
+11280,HARDIN COUNTY PEAKING FACILITY,MISO,at plant Hardin County Peaking Facility; 3 plants (310 MW) and 3 counties (412 MW load); MISO has 100% of that
+11281,BAYOU COVE PEAKING POWER,MISO,at plant Bayou Cove Peaking Power; 1 plant (290 MW) and 1 county (77 MW load); MISO has 100% of that
+11282,LAKE CHARLES POWER,MISO,at plant Lake Charles Power; 11 plants (3323 MW) and 2 counties (530 MW load); MISO has 100% of that
+11283,MAGNOLIA POWER,MISO,at plant Magnolia Power; 8 plants (2541 MW) and 2 counties (374 MW load); MISO has 100% of that
+11284,LAFAYETTE LA,MISO,at population center of Lafayette County LA; 2 plants (191 MW) and 4 counties (1003 MW load); MISO has 100% of that
+11285,SABINE,MISO,at plant Sabine; 7 plants (2984 MW) and 1 county (321 MW load); MISO has 100% of that
+11286,ST. JAMES LA,MISO,at population center of St. James County LA; 4 plants (127 MW) and 2 counties (98 MW load); MISO has 100% of that
+11287,JEFFERSON TX,MISO,at population center of Jefferson County TX; 4 plants (803 MW) and 1 county (970 MW load); MISO has 100% of that
+11288,LITTLE GYPSY,MISO,at plant Little Gypsy; 6 plants (4462 MW) and 2 counties (227 MW load); MISO has 100% of that
+11289,NINE MILE POINT,MISO,at plant Nine Mile Point; 9 plants (2553 MW) and 4 counties (2127 MW load); MISO has 100% of that
+11290,ST. MARY LA,MISO,at population center of St. Mary County LA; 6 plants (170 MW) and 1 county (118 MW load); MISO has 100% of that
+11291,TERREBONNE LA,MISO,at population center of Terrebonne County LA; 1 plant (9 MW) and 2 counties (494 MW load); MISO has 100% of that
+11292,JACK FUSCO ENERGY CENTER,MISO,at plant Jack Fusco Energy Center; 1 plant (602 MW) and 0 counties (0 MW load); MISO has 100% of that
+12001,TWIN RIVERS PAPER CO LLC,NBSO,at plant Twin Rivers Paper Co Llc; 6 plants (41 MW) and 0 counties (0 MW load); NBSO has 76% of that
+12002,WOODLAND PULP LLC,NBSO,"at plant Woodland Pulp, Llc; 4 plants (91 MW) and 1 county (29 MW load); NBSO has 53% of that"
+13001,ROBERT MOSES POWER DAM,NYIS,at plant Robert Moses Power Dam; 5 plants (894 MW) and 0 counties (0 MW load); NYIS has 99% of that
+13002,CLINTON,NYIS,at plant Clinton; 22 plants (623 MW) and 1 county (39 MW load); NYIS has 100% of that
+13003,SARANAC FACILITY,NYIS,at plant Saranac Facility; 18 plants (457 MW) and 2 counties (72 MW load); NYIS has 83% of that
+13004,COLTON,NYIS,at plant Colton; 29 plants (220 MW) and 1 county (88 MW load); NYIS has 98% of that
+13005,ASA DEKALB NY SOLAR III LLC,NYIS,at plant Asa Dekalb Ny Solar Iii Llc; 32 plants (103 MW) and 0 counties (0 MW load); NYIS has 90% of that
+13006,BLANCHARD ROAD 1 COMMUNITY SOLAR,NYIS,at plant Blanchard Road 1 Community Solar; 7 plants (48 MW) and 0 counties (0 MW load); NYIS has 100% of that
+13007,BLACK RIVER,NYIS,at plant Black River; 27 plants (277 MW) and 1 county (95 MW load); NYIS has 100% of that
+13008,TICONDEROGA MILL,NYIS,at plant Ticonderoga Mill; 23 plants (122 MW) and 2 counties (67 MW load); NYIS has 57% of that
+13009,MAPLE RIDGE WIND FARM,NYIS,at plant Maple Ridge Wind Farm; 29 plants (677 MW) and 1 county (22 MW load); NYIS has 99% of that
+13010,NINE MILE POINT NUCLEAR STATION,NYIS,at plant Nine Mile Point Nuclear Station; 30 plants (5556 MW) and 1 county (95 MW load); NYIS has 100% of that
+13011,SHERMAN ISLAND,NYIS,at plant Sherman Island; 25 plants (486 MW) and 3 counties (107 MW load); NYIS has 100% of that
+13012,MONROE NY,NYIS,at population center of Monroe County NY; 41 plants (872 MW) and 2 counties (691 MW load); NYIS has 100% of that
+13013,ONEIDA NY,NYIS,at population center of Oneida County NY; 39 plants (254 MW) and 2 counties (237 MW load); NYIS has 98% of that
+13014,ROBERT MOSES NIAGARA,NYIS,at plant Robert Moses Niagara; 21 plants (2992 MW) and 1 county (173 MW load); NYIS has 100% of that
+13015,ONONDAGA NY,NYIS,at population center of Onondaga County NY; 32 plants (297 MW) and 1 county (387 MW load); NYIS has 100% of that
+13016,MADISON COUNTY,NYIS,at plant Madison County; 20 plants (197 MW) and 1 county (55 MW load); NYIS has 97% of that
+13017,LICHTENTHAL,NYIS,at plant Lichtenthal; 42 plants (209 MW) and 2 counties (80 MW load); NYIS has 87% of that
+13018,SARATOGA NY,NYIS,at population center of Saratoga County NY; 26 plants (154 MW) and 1 county (191 MW load); NYIS has 96% of that
+13019,NY8 - GRISSOM SOLAR,NYIS,at plant Ny8 - Grissom Solar; 38 plants (273 MW) and 2 counties (84 MW load); NYIS has 97% of that
+13020,NSF AURELIUS SITE 4 LLC,NYIS,at plant Nsf Aurelius Site 4 Llc; 23 plants (98 MW) and 2 counties (89 MW load); NYIS has 97% of that
+13021,ERIE NY,NYIS,at population center of Erie County NY; 28 plants (256 MW) and 1 county (775 MW load); NYIS has 99% of that
+13022,SCHENECTADY NY,NYIS,at population center of Schenectady County NY; 36 plants (198 MW) and 1 county (128 MW load); NYIS has 96% of that
+13023,STATE ROUTE 14A SOLAR,NYIS,at plant State Route 14A Solar; 28 plants (206 MW) and 2 counties (111 MW load); NYIS has 100% of that
+13024,WETHERSFIELD,NYIS,at plant Wethersfield; 21 plants (797 MW) and 2 counties (83 MW load); NYIS has 100% of that
+13025,BETHLEHEM ENERGY CENTER,NYIS,at plant Bethlehem Energy Center; 29 plants (2302 MW) and 2 counties (387 MW load); NYIS has 100% of that
+13026,TOMPKINS NY,NYIS,at population center of Tompkins County NY; 27 plants (161 MW) and 2 counties (124 MW load); NYIS has 100% of that
+13027,BLENHEIM GILBOA,NYIS,at plant Blenheim Gilboa; 4 plants (1228 MW) and 1 county (24 MW load); NYIS has 100% of that
+13028,BARON WINDS FARM,NYIS,at plant Baron Winds Farm; 10 plants (334 MW) and 1 county (76 MW load); NYIS has 100% of that
+13029,CASSADAGA WIND FARM,NYIS,at plant Cassadaga Wind Farm; 18 plants (366 MW) and 2 counties (166 MW load); NYIS has 100% of that
+13030,ATHENS GENERATING PLANT,NYIS,at plant Athens Generating Plant; 24 plants (1084 MW) and 2 counties (89 MW load); NYIS has 99% of that
+13031,COVENTRY SOLAR SITE 3,NYIS,at plant Coventry Solar Site 3; 9 plants (149 MW) and 3 counties (122 MW load); NYIS has 100% of that
+13032,BROOME NY,NYIS,at population center of Broome County NY; 19 plants (129 MW) and 3 counties (249 MW load); NYIS has 87% of that
+13033,CHEMUNG NY,NYIS,at population center of Chemung County NY; 15 plants (64 MW) and 2 counties (83 MW load); NYIS has 100% of that
+13034,EIGHT POINT WIND,NYIS,at plant Eight Point Wind; 17 plants (273 MW) and 2 counties (58 MW load); NYIS has 71% of that
+13035,S A CARLSON,NYIS,at plant S A Carlson; 7 plants (116 MW) and 0 counties (0 MW load); NYIS has 100% of that
+13036,ULSTER NY,NYIS,at population center of Ulster County NY; 21 plants (81 MW) and 1 county (148 MW load); NYIS has 100% of that
+13037,SULLIVAN NY,NYIS,at population center of Sullivan County NY; 24 plants (121 MW) and 1 county (64 MW load); NYIS has 100% of that
+13038,CRICKET VALLEY ENERGY,NYIS,at plant Cricket Valley Energy; 15 plants (1119 MW) and 0 counties (0 MW load); NYIS has 93% of that
+13039,ROSETON GENERATING FACILITY,NYIS,at plant Roseton Generating Facility; 24 plants (1796 MW) and 2 counties (320 MW load); NYIS has 100% of that
+13040,CPV VALLEY ENERGY CENTER,NYIS,at plant Cpv Valley Energy Center; 52 plants (875 MW) and 2 counties (400 MW load); NYIS has 90% of that
+13041,BOWLINE POINT,NYIS,at plant Bowline Point; 29 plants (1362 MW) and 2 counties (1091 MW load); NYIS has 100% of that
+13042,SOUTH FORK WIND,NYIS,at plant South Fork Wind; 2 plants (160 MW) and 0 counties (0 MW load); NYIS has 81% of that
+13043,SHOREHAM SOLAR COMMONS,NYIS,at plant Shoreham Solar Commons; 17 plants (850 MW) and 0 counties (0 MW load); NYIS has 99% of that
+13044,SUFFOLK NY,NYIS,at population center of Suffolk County NY; 26 plants (3068 MW) and 1 county (1240 MW load); NYIS has 100% of that
+13045,ASTORIA ENERGY,NYIS,at plant Astoria Energy; 33 plants (3001 MW) and 2 counties (3151 MW load); NYIS has 100% of that
+13046,NYU LANGONE HEALTH,NYIS,at plant Nyu Langone Health; 58 plants (4355 MW) and 3 counties (4258 MW load); NYIS has 86% of that
+13047,NASSAU NY,NYIS,at population center of Nassau County NY; 25 plants (1853 MW) and 1 county (1134 MW load); NYIS has 94% of that
+14001,ECOGROVE WIND LLC,PJM,at plant Ecogrove Wind Llc; 21 plants (250 MW) and 3 counties (100 MW load); PJM has 80% of that
+14002,STEPHENSON IL,PJM,at population center of Stephenson County IL; 12 plants (30 MW) and 2 counties (73 MW load); PJM has 78% of that
+14003,NEW COVERT GENERATING FACILITY,PJM,at plant New Covert Generating Facility; 5 plants (1616 MW) and 1 county (86 MW load); PJM has 93% of that
+14004,LAKE IL,PJM,at population center of Lake County IL; 9 plants (621 MW) and 1 county (868 MW load); PJM has 100% of that
+14005,MCHENRY IL,PJM,at population center of McHenry County IL; 24 plants (381 MW) and 1 county (377 MW load); PJM has 99% of that
+14006,NRG ROCKFORD I,PJM,at plant Nrg Rockford I; 31 plants (606 MW) and 2 counties (412 MW load); PJM has 99% of that
+14007,BYRON GENERATING STATION,PJM,at plant Byron Generating Station; 7 plants (2315 MW) and 1 county (63 MW load); PJM has 100% of that
+14008,ERIE PA,PJM,at population center of Erie County PA; 3 plants (29 MW) and 2 counties (447 MW load); PJM has 100% of that
+14009,DONALD C COOK,PJM,at plant Donald C Cook; 1 plant (2177 MW) and 1 county (176 MW load); PJM has 100% of that
+14010,COOK IL,PJM,at population center of Cook County IL; 25 plants (350 MW) and 1 county (6408 MW load); PJM has 100% of that
+14011,INDECK NILES ENERGY CENTER,PJM,at plant Indeck Niles Energy Center; 5 plants (1094 MW) and 1 county (59 MW load); PJM has 100% of that
+14012,SENECA GENERATION LLC,PJM,at plant Seneca Generation Llc; 8 plants (666 MW) and 3 counties (108 MW load); PJM has 75% of that
+14013,AURORA,PJM,at plant Aurora; 20 plants (1558 MW) and 3 counties (1921 MW load); PJM has 100% of that
+14014,PERRY,PJM,at plant Perry; 4 plants (1316 MW) and 2 counties (517 MW load); PJM has 100% of that
+14015,INVENERGY NELSON EXPANSION LLC,PJM,at plant Invenergy Nelson Expansion Llc; 25 plants (2286 MW) and 2 counties (109 MW load); PJM has 96% of that
+14016,FPL ENERGY ILLINOIS WIND LLC HYB,PJM,at plant Fpl Energy Illinois Wind Llc Hybrid; 31 plants (691 MW) and 1 county (122 MW load); PJM has 100% of that
+14017,HAMILTON LIBERTY,PJM,at plant Hamilton Liberty; 8 plants (895 MW) and 2 counties (83 MW load); PJM has 98% of that
+14018,ARMENIA MOUNTAIN WIND FARM,PJM,at plant Armenia Mountain Wind Farm; 7 plants (234 MW) and 1 county (52 MW load); PJM has 100% of that
+14019,QUAD CITIES GENERATING STATION,PJM,at plant Quad Cities Generating Station; 16 plants (2632 MW) and 4 counties (683 MW load); PJM has 71% of that
+14020,NOTRE DAME HYDRO,PJM,at plant Notre Dame Hydro; 13 plants (959 MW) and 3 counties (916 MW load); PJM has 95% of that
+14021,LAGRANGE IN,PJM,at population center of LaGrange County IN; 5 plants (23 MW) and 3 counties (222 MW load); PJM has 66% of that
+14022,TOLEDO REF POWER RECOVERY TRAIN,PJM,at plant Toledo Ref Power Recovery Train; 20 plants (1840 MW) and 2 counties (883 MW load); PJM has 99% of that
+14023,PROCTER & GAMBLE MEHOOPANY MILL,PJM,at plant Procter & Gamble Mehoopany Mill; 4 plants (288 MW) and 1 county (33 MW load); PJM has 100% of that
+14024,OTTAWA OH,PJM,at population center of Ottawa County OH; 5 plants (1717 MW) and 2 counties (155 MW load); PJM has 100% of that
+14025,LACKAWANNA ENERGY CENTER,PJM,at plant Lackawanna Energy Center; 7 plants (1573 MW) and 2 counties (336 MW load); PJM has 100% of that
+14026,CUYAHOGA OH,PJM,at population center of Cuyahoga County OH; 10 plants (134 MW) and 1 county (1981 MW load); PJM has 100% of that
+14027,UNIVERSITY PARK NORTH,PJM,at plant University Park North; 20 plants (1799 MW) and 0 counties (0 MW load); PJM has 100% of that
+14028,WEST LORAIN,PJM,at plant West Lorain; 7 plants (530 MW) and 3 counties (700 MW load); PJM has 100% of that
+14029,EXXONMOBIL OIL JOLIET REFINERY,PJM,at plant Exxonmobil Oil Joliet Refinery; 14 plants (6633 MW) and 1 county (846 MW load); PJM has 100% of that
+14030,RICHLAND (OH),PJM,at plant Richland (Oh); 13 plants (508 MW) and 4 counties (228 MW load); PJM has 100% of that
+14031,HANDSOME LAKE ENERGY LLC,PJM,at plant Handsome Lake Energy Llc; 6 plants (429 MW) and 2 counties (110 MW load); PJM has 100% of that
+14032,LASALLE GENERATING STATION,PJM,at plant Lasalle Generating Station; 13 plants (2858 MW) and 1 county (133 MW load); PJM has 95% of that
+14033,BRAIDWOOD GENERATION STATION,PJM,at plant Braidwood Generation Station; 7 plants (2526 MW) and 1 county (64 MW load); PJM has 100% of that
+14034,BISHOP HILL ENERGY LLC,PJM,at plant Bishop Hill Energy Llc; 6 plants (537 MW) and 1 county (60 MW load); PJM has 52% of that
+14035,LONE TREE WIND LLC,PJM,"at plant Lone Tree Wind, Llc; 19 plants (454 MW) and 3 counties (54 MW load); PJM has 73% of that"
+14036,HAMILTON PATRIOT GENERATION PLAN,PJM,at plant Hamilton Patriot Generation Plant; 6 plants (810 MW) and 2 counties (197 MW load); PJM has 100% of that
+14037,PORTAGE OH,PJM,at population center of Portage County OH; 3 plants (23 MW) and 2 counties (403 MW load); PJM has 100% of that
+14038,KANKAKEE IL,PJM,at population center of Kankakee County IL; 29 plants (244 MW) and 2 counties (163 MW load); PJM has 90% of that
+14039,MIDDLETOWN- OHIO,PJM,at plant Middletown- Ohio; 4 plants (894 MW) and 2 counties (674 MW load); PJM has 100% of that
+14040,SUMMIT OH,PJM,at population center of Summit County OH; 13 plants (134 MW) and 4 counties (1903 MW load); PJM has 100% of that
+14041,ALLEN IN,PJM,at population center of Allen County IN; 2 plants (12 MW) and 3 counties (806 MW load); PJM has 93% of that
+14042,POWELL CREEK SOLAR,PJM,at plant Powell Creek Solar; 4 plants (205 MW) and 1 county (54 MW load); PJM has 100% of that
+14043,TALENENERGY SUSQUEHANNA,PJM,at plant Talenenergy Susquehanna; 5 plants (3729 MW) and 2 counties (491 MW load); PJM has 100% of that
+14044,TALENENERGY MONTOUR,PJM,at plant Talenenergy Montour; 9 plants (2745 MW) and 3 counties (188 MW load); PJM has 100% of that
+14045,SHAWVILLE,PJM,at plant Shawville; 3 plants (642 MW) and 4 counties (202 MW load); PJM has 100% of that
+14046,OTTER CREEK WIND FARM LLC,PJM,at plant Otter Creek Wind Farm Llc; 15 plants (536 MW) and 2 counties (61 MW load); PJM has 62% of that
+14047,HANCOCK OH,PJM,at population center of Hancock County OH; 8 plants (34 MW) and 3 counties (238 MW load); PJM has 100% of that
+14048,HICKORY RUN ENERGY STATION,PJM,at plant Hickory Run Energy Station; 3 plants (1295 MW) and 2 counties (248 MW load); PJM has 100% of that
+14049,ROBERT P MONE PLANT,PJM,at plant Robert P Mone Plant; 9 plants (1237 MW) and 3 counties (137 MW load); PJM has 100% of that
+14050,PONTIAC 1A,PJM,at plant Pontiac 1A; 13 plants (549 MW) and 1 county (44 MW load); PJM has 97% of that
+14051,BERGEN NJ,PJM,at population center of Bergen County NJ; 17 plants (1332 MW) and 2 counties (1346 MW load); PJM has 100% of that
+14052,MORRIS NJ,PJM,at population center of Morris County NJ; 27 plants (107 MW) and 2 counties (594 MW load); PJM has 100% of that
+14053,PANTHER CREEK ENERGY FACILITY,PJM,at plant Panther Creek Energy Facility; 7 plants (256 MW) and 1 county (82 MW load); PJM has 100% of that
+14054,CENTRE PA,PJM,at population center of Centre County PA; 3 plants (18 MW) and 3 counties (304 MW load); PJM has 100% of that
+14055,TALENENERGY MARTINS CREEK,PJM,at plant Talenenergy Martins Creek; 22 plants (3030 MW) and 2 counties (312 MW load); PJM has 100% of that
+14056,CRAWFORD OH,PJM,at population center of Crawford County OH; 8 plants (177 MW) and 3 counties (223 MW load); PJM has 100% of that
+14057,JOHN B RICH MEMORIAL POWER STATI,PJM,at plant John B Rich Memorial Power Station; 7 plants (372 MW) and 1 county (180 MW load); PJM has 100% of that
+14058,RICHLAND OH,PJM,at population center of Richland County OH; 6 plants (24 MW) and 2 counties (278 MW load); PJM has 100% of that
+14059,MEADOW LAKE WIND FARM IV,PJM,at plant Meadow Lake Wind Farm Iv; 9 plants (1214 MW) and 0 counties (0 MW load); PJM has 50% of that
+14060,KEYSTONE,PJM,at plant Keystone; 9 plants (2462 MW) and 2 counties (187 MW load); PJM has 100% of that
+14061,SOUTH FIELD ENERGY,PJM,at plant South Field Energy; 1 plant (1210 MW) and 1 county (160 MW load); PJM has 100% of that
+14062,BEAVER VALLEY,PJM,at plant Beaver Valley; 10 plants (2150 MW) and 2 counties (274 MW load); PJM has 100% of that
+14063,LINDEN GENERATING STATION,PJM,at plant Linden Generating Station; 57 plants (5561 MW) and 3 counties (1711 MW load); PJM has 60% of that
+14064,BETHLEHEM POWER PLANT,PJM,at plant Bethlehem Power Plant; 18 plants (1774 MW) and 2 counties (865 MW load); PJM has 100% of that
+14065,CARROLL COUNTY ENERGY,PJM,at plant Carroll County Energy; 3 plants (766 MW) and 3 counties (211 MW load); PJM has 100% of that
+14066,FOWLER RIDGE WIND FARM LLC,PJM,at plant Fowler Ridge Wind Farm Llc; 5 plants (1125 MW) and 1 county (15 MW load); PJM has 65% of that
+14067,SCIOTO RIDGE WIND FARM,PJM,at plant Scioto Ridge Wind Farm; 8 plants (1197 MW) and 2 counties (120 MW load); PJM has 100% of that
+14068,SOMERSET NJ,PJM,at population center of Somerset County NJ; 42 plants (161 MW) and 2 counties (431 MW load); PJM has 100% of that
+14069,WAPAKONETA-PRATT,PJM,at plant Wapakoneta-Pratt; 9 plants (202 MW) and 4 counties (375 MW load); PJM has 100% of that
+14070,POWERTON,PJM,at plant Powerton; 22 plants (1597 MW) and 3 counties (421 MW load); PJM has 77% of that
+14071,BLAIR PA,PJM,at population center of Blair County PA; 5 plants (186 MW) and 2 counties (210 MW load); PJM has 100% of that
+14072,HIGH TRAIL WIND FARM LLC,PJM,at plant High Trail Wind Farm Llc; 8 plants (591 MW) and 1 county (208 MW load); PJM has 53% of that
+14073,SAYREVILLE,PJM,at plant Sayreville; 51 plants (2172 MW) and 1 county (785 MW load); PJM has 100% of that
+14074,ALLEGHENY PA,PJM,at population center of Allegheny County PA; 7 plants (1012 MW) and 3 counties (2082 MW load); PJM has 100% of that
+14075,CONEMAUGH,PJM,at plant Conemaugh; 4 plants (2971 MW) and 0 counties (0 MW load); PJM has 100% of that
+14076,BERKS PA,PJM,at population center of Berks County PA; 11 plants (1103 MW) and 1 county (540 MW load); PJM has 100% of that
+14077,IRONWOOD LLC,PJM,at plant Ironwood Llc; 9 plants (794 MW) and 2 counties (876 MW load); PJM has 100% of that
+14078,CPV MAPLE HILL SOLAR,PJM,at plant Cpv Maple Hill Solar; 8 plants (582 MW) and 2 counties (228 MW load); PJM has 100% of that
+14079,WILDCAT WIND FARM I LLC,PJM,"at plant Wildcat Wind Farm I, Llc; 6 plants (215 MW) and 3 counties (369 MW load); PJM has 94% of that"
+14080,MONMOUTH NJ,PJM,at population center of Monmouth County NJ; 20 plants (100 MW) and 1 county (585 MW load); PJM has 100% of that
+14081,CARDINAL,PJM,at plant Cardinal; 2 plants (1795 MW) and 3 counties (241 MW load); PJM has 100% of that
+14082,LIMERICK,PJM,at plant Limerick; 6 plants (2375 MW) and 2 counties (1751 MW load); PJM has 100% of that
+14083,CUMBERLAND PA,PJM,at population center of Cumberland County PA; 7 plants (83 MW) and 3 counties (414 MW load); PJM has 100% of that
+14084,DELAWARE IN,PJM,at population center of Delaware County IN; 7 plants (302 MW) and 1 county (195 MW load); PJM has 74% of that
+14085,TENASKA WESTMORELAND GENERATING ,PJM,at plant Tenaska Westmoreland Generating Station; 4 plants (979 MW) and 2 counties (609 MW load); PJM has 100% of that
+14086,FAIRLESS ENERGY CENTER,PJM,at plant Fairless Energy Center; 67 plants (2252 MW) and 3 counties (1586 MW load); PJM has 100% of that
+14087,BRUNNER ISLAND,PJM,at plant Brunner Island; 10 plants (1492 MW) and 1 county (361 MW load); PJM has 100% of that
+14088,DRESDEN ENERGY FACILITY,PJM,at plant Dresden Energy Facility; 2 plants (546 MW) and 3 counties (262 MW load); PJM has 100% of that
+14089,GREENVILLE ELECTRIC GENERATING S,PJM,at plant Greenville Electric Generating Station; 7 plants (259 MW) and 1 county (81 MW load); PJM has 100% of that
+14090,SUGAR CREEK WIND ONE LLC,PJM,at plant Sugar Creek Wind One Llc; 5 plants (726 MW) and 1 county (34 MW load); PJM has 60% of that
+14091,RIVERSTART SOLAR PARK III,PJM,at plant Riverstart Solar Park Iii; 7 plants (971 MW) and 2 counties (128 MW load); PJM has 92% of that
+14092,LICKING OH,PJM,at population center of Licking County OH; 2 plants (3 MW) and 4 counties (682 MW load); PJM has 100% of that
+14093,FRANKLIN OH,PJM,at population center of Franklin County OH; 7 plants (12 MW) and 3 counties (2507 MW load); PJM has 100% of that
+14094,OCEAN NJ,PJM,at population center of Ocean County NJ; 18 plants (747 MW) and 1 county (580 MW load); PJM has 100% of that
+14095,DELAWARE GENERATING STATION,PJM,at plant Delaware Generating Station; 53 plants (1849 MW) and 3 counties (2770 MW load); PJM has 100% of that
+14096,YORK PA,PJM,at population center of York County PA; 9 plants (229 MW) and 1 county (575 MW load); PJM has 100% of that
+14097,GUERNSEY POWER STATION,PJM,at plant Guernsey Power Station; 1 plant (1788 MW) and 2 counties (82 MW load); PJM has 100% of that
+14098,CLARK OH,PJM,at population center of Clark County OH; 2 plants (3 MW) and 2 counties (274 MW load); PJM has 100% of that
+14099,LOOKOUT WINDPOWER LLC,PJM,at plant Lookout Windpower Llc; 13 plants (431 MW) and 1 county (93 MW load); PJM has 100% of that
+14100,WHITETAIL SOLAR 3,PJM,at plant Whitetail Solar 3; 20 plants (604 MW) and 2 counties (215 MW load); PJM has 100% of that
+14101,HUNTERSTOWN POWER PLANT,PJM,at plant Hunterstown Power Plant; 14 plants (1069 MW) and 1 county (131 MW load); PJM has 100% of that
+14102,MITCHELL (WV),PJM,at plant Mitchell (Wv); 5 plants (2180 MW) and 4 counties (222 MW load); PJM has 100% of that
+14103,MARCUS HOOK ENERGY LP,PJM,at plant Marcus Hook Energy Lp; 16 plants (4351 MW) and 2 counties (785 MW load); PJM has 100% of that
+14104,WHITEWATER VALLEY,PJM,at plant Whitewater Valley; 11 plants (216 MW) and 4 counties (233 MW load); PJM has 99% of that
+14105,FOX SQUIRREL SOLAR,PJM,at plant Fox Squirrel Solar; 5 plants (1437 MW) and 2 counties (114 MW load); PJM has 100% of that
+14106,PEACH BOTTOM,PJM,at plant Peach Bottom; 9 plants (7838 MW) and 0 counties (0 MW load); PJM has 100% of that
+14107,MONTGOMERY OH,PJM,at population center of Montgomery County OH; 5 plants (774 MW) and 3 counties (1275 MW load); PJM has 100% of that
+14108,FIRSTENERGY FORT MARTIN POWER ST,PJM,at plant Firstenergy Fort Martin Power Station; 10 plants (3337 MW) and 3 counties (345 MW load); PJM has 100% of that
+14109,NEW CASTLE DE,PJM,at population center of New Castle County DE; 19 plants (402 MW) and 2 counties (876 MW load); PJM has 100% of that
+14110,DANS MOUNTAIN,PJM,at plant Dans Mountain; 5 plants (188 MW) and 3 counties (182 MW load); PJM has 100% of that
+14111,WATERFORD POWER LLC,PJM,"at plant Waterford Power, Llc; 2 plants (1536 MW) and 1 county (22 MW load); PJM has 100% of that"
+14112,YELLOWBUD SOLAR LLC,PJM,"at plant Yellowbud Solar, Llc; 4 plants (519 MW) and 1 county (92 MW load); PJM has 100% of that"
+14113,PSEG SALEM GENERATING STATION,PJM,at plant Pseg Salem Generating Station; 3 plants (3547 MW) and 0 counties (0 MW load); PJM has 100% of that
+14114,BERKELEY WV,PJM,at population center of Berkeley County WV; 14 plants (152 MW) and 4 counties (592 MW load); PJM has 100% of that
+14115,WOODSDALE,PJM,at plant Woodsdale; 9 plants (1742 MW) and 2 counties (991 MW load); PJM has 100% of that
+14116,PERRYMAN,PJM,at plant Perryman; 24 plants (482 MW) and 1 county (288 MW load); PJM has 100% of that
+14117,CORNERSTONE POWER VINELAND I LLC,PJM,at plant Cornerstone Power Vineland I Llc; 28 plants (459 MW) and 1 county (140 MW load); PJM has 100% of that
+14118,ATLANTIC NJ,PJM,at population center of Atlantic County NJ; 16 plants (48 MW) and 2 counties (336 MW load); PJM has 100% of that
+14119,CRITERION,PJM,at plant Criterion; 12 plants (421 MW) and 1 county (32 MW load); PJM has 100% of that
+14120,FIRSTENERGY HARRISON POWER STATI,PJM,at plant Firstenergy Harrison Power Station; 2 plants (2034 MW) and 5 counties (351 MW load); PJM has 100% of that
+14121,PLEASANTS POWER STATION,PJM,at plant Pleasants Power Station; 3 plants (1663 MW) and 6 counties (338 MW load); PJM has 100% of that
+14122,ROSS OH,PJM,at population center of Ross County OH; 3 plants (212 MW) and 2 counties (163 MW load); PJM has 100% of that
+14123,HOWARD MD,PJM,at population center of Howard County MD; 36 plants (65 MW) and 2 counties (557 MW load); PJM has 100% of that
+14124,MT STORM,PJM,at plant Mt Storm; 6 plants (2108 MW) and 2 counties (54 MW load); PJM has 100% of that
+14125,BRANDON SHORES,PJM,at plant Brandon Shores; 36 plants (2180 MW) and 3 counties (2236 MW load); PJM has 100% of that
+14126,HAMILTON OH,PJM,at population center of Hamilton County OH; 7 plants (67 MW) and 4 counties (2134 MW load); PJM has 100% of that
+14127,BLUEGRASS SOLAR 2,PJM,at plant Bluegrass Solar 2; 13 plants (176 MW) and 2 counties (76 MW load); PJM has 100% of that
+14128,ENERGY CENTER DOVER,PJM,at plant Energy Center Dover; 13 plants (594 MW) and 1 county (243 MW load); PJM has 100% of that
+14129,LAWRENCEBURG POWER LLC,PJM,"at plant Lawrenceburg Power, Llc; 7 plants (2893 MW) and 5 counties (451 MW load); PJM has 100% of that"
+14130,ROLLING HILLS GENERATING,PJM,at plant Rolling Hills Generating; 1 plant (925 MW) and 4 counties (213 MW load); PJM has 100% of that
+14131,HECATE ENERGY HIGHLAND LLC,PJM,at plant Hecate Energy Highland Llc; 9 plants (1006 MW) and 3 counties (202 MW load); PJM has 100% of that
+14132,POTOMAC ENERGY CENTER LLC,PJM,"at plant Potomac Energy Center, Llc; 11 plants (1151 MW) and 2 counties (1121 MW load); PJM has 100% of that"
+14133,LAUREL MOUNTAIN HYBRID,PJM,at plant Laurel Mountain Hybrid; 1 plant (98 MW) and 4 counties (159 MW load); PJM has 100% of that
+14134,WARREN COUNTY,PJM,at plant Warren County; 8 plants (1606 MW) and 6 counties (442 MW load); PJM has 100% of that
+14135,GAVIN POWER LLC,PJM,"at plant Gavin Power, Llc; 7 plants (5286 MW) and 4 counties (195 MW load); PJM has 100% of that"
+14136,ARLINGTON VA,PJM,at population center of Arlington County VA; 41 plants (221 MW) and 8 counties (6505 MW load); PJM has 100% of that
+14137,H L SPURLOCK,PJM,at plant H L Spurlock; 2 plants (1451 MW) and 9 counties (241 MW load); PJM has 100% of that
+14138,BRAXTON WV,PJM,at population center of Braxton County WV; 0 plants (0 MW) and 5 counties (91 MW load); PJM has 100% of that
+14139,PRINCE WILLIAM VA,PJM,at population center of Prince William County VA; 13 plants (820 MW) and 3 counties (1058 MW load); PJM has 100% of that
+14140,SUSSEX DE,PJM,at population center of Sussex County DE; 14 plants (58 MW) and 2 counties (375 MW load); PJM has 100% of that
+14141,RICHFIELD SOLAR ENERGY LLC,PJM,at plant Richfield Solar Energy Llc; 16 plants (392 MW) and 4 counties (228 MW load); PJM has 100% of that
+14142,ROCKFISH SOLAR LLC,PJM,at plant Rockfish Solar Llc; 17 plants (4366 MW) and 1 county (184 MW load); PJM has 100% of that
+14143,HANGING ROCK ENERGY FACILITY,PJM,at plant Hanging Rock Energy Facility; 4 plants (1472 MW) and 5 counties (421 MW load); PJM has 100% of that
+14144,REMINGTON,PJM,at plant Remington; 3 plants (1118 MW) and 2 counties (245 MW load); PJM has 100% of that
+14145,JOHN E AMOS,PJM,at plant John E Amos; 3 plants (2933 MW) and 5 counties (631 MW load); PJM has 100% of that
+14146,HARRISONBURG VA,PJM,at population center of Harrisonburg County VA; 12 plants (102 MW) and 7 counties (569 MW load); PJM has 100% of that
+14147,CALVERT CLIFFS NUCLEAR POWER PLA,PJM,at plant Calvert Cliffs Nuclear Power Plant; 2 plants (1746 MW) and 2 counties (228 MW load); PJM has 100% of that
+14148,BLUEGRASS GENERATING STATION,PJM,at plant Bluegrass Generating Station; 2 plants (497 MW) and 3 counties (253 MW load); PJM has 66% of that
+14149,FREDERICKSBURG VA,PJM,at population center of Fredericksburg County VA; 3 plants (20 MW) and 4 counties (686 MW load); PJM has 100% of that
+14150,BATH COUNTY,PJM,at plant Bath County; 4 plants (3098 MW) and 5 counties (70 MW load); PJM has 100% of that
+14151,RIVERSIDE GENERATING LLC,PJM,at plant Riverside Generating Llc; 4 plants (1835 MW) and 4 counties (331 MW load); PJM has 100% of that
+14152,LOUISA GENERATION FACILITY,PJM,at plant Louisa Generation Facility; 4 plants (777 MW) and 2 counties (67 MW load); PJM has 100% of that
+14153,BEECH RIDGE ENERGY LLC,PJM,at plant Beech Ridge Energy Llc; 3 plants (188 MW) and 2 counties (123 MW load); PJM has 100% of that
+14154,NORTH ANNA,PJM,at plant North Anna; 10 plants (3294 MW) and 2 counties (144 MW load); PJM has 100% of that
+14155,FAYETTE WV,PJM,at population center of Fayette County WV; 5 plants (201 MW) and 3 counties (272 MW load); PJM has 100% of that
+14156,COMMONWEALTH CHESAPEAKE,PJM,at plant Commonwealth Chesapeake; 11 plants (550 MW) and 1 county (27 MW load); PJM has 100% of that
+14157,NORTHERN NECK,PJM,at plant Northern Neck; 8 plants (255 MW) and 4 counties (97 MW load); PJM has 100% of that
+14158,ROCKPORT,PJM,at plant Rockport; 4 plants (3500 MW) and 3 counties (345 MW load); PJM has 68% of that
+14159,J K SMITH,PJM,at plant J K Smith; 5 plants (769 MW) and 7 counties (393 MW load); PJM has 100% of that
+14160,TENASKA VIRGINIA GENERATING STAT,PJM,at plant Tenaska Virginia Generating Station; 5 plants (1589 MW) and 4 counties (396 MW load); PJM has 100% of that
+14161,DOSWELL ENERGY CENTER,PJM,at plant Doswell Energy Center; 5 plants (1257 MW) and 3 counties (310 MW load); PJM has 100% of that
+14162,NELSON KY,PJM,at population center of Nelson County KY; 1 plant (2 MW) and 6 counties (268 MW load); PJM has 53% of that
+14163,MARTIN COUNTY SOLAR PROJECT LLC,PJM,"at plant Martin County Solar Project, Llc; 1 plant (111 MW) and 3 counties (142 MW load); PJM has 100% of that"
+14164,BUENA VISTA VA,PJM,at population center of Buena Vista County VA; 6 plants (70 MW) and 4 counties (100 MW load); PJM has 100% of that
+14165,TASLEY,PJM,at plant Tasley; 8 plants (78 MW) and 2 counties (89 MW load); PJM has 100% of that
+14166,CARVERS CREEK SOLAR,PJM,at plant Carvers Creek Solar; 11 plants (352 MW) and 5 counties (147 MW load); PJM has 100% of that
+14167,FLOYD KY,PJM,at population center of Floyd County KY; 0 plants (0 MW) and 7 counties (344 MW load); PJM has 100% of that
+14168,SCOTT SOLAR FARM,PJM,at plant Scott Solar Farm; 13 plants (211 MW) and 5 counties (183 MW load); PJM has 100% of that
+14169,SPRUANCE OPERATING SERVICES LLC,PJM,at plant Spruance Operating Services Llc; 7 plants (827 MW) and 3 counties (1807 MW load); PJM has 100% of that
+14170,OWSLEY KY,PJM,at population center of Owsley County KY; 0 plants (0 MW) and 8 counties (201 MW load); PJM has 100% of that
+14171,MCDOWELL WV,PJM,at population center of McDowell County WV; 0 plants (0 MW) and 5 counties (333 MW load); PJM has 100% of that
+14172,HOPEWELL COGENERATION,PJM,at plant Hopewell Cogeneration; 13 plants (986 MW) and 8 counties (363 MW load); PJM has 100% of that
+14173,ROANOKE VA,PJM,at population center of Roanoke County VA; 4 plants (7 MW) and 5 counties (509 MW load); PJM has 100% of that
+14174,CAMPBELL VA,PJM,at population center of Campbell County VA; 10 plants (269 MW) and 5 counties (511 MW load); PJM has 100% of that
+14175,RADFORD ARMY AMMUNITION PLANT,PJM,at plant Radford Army Ammunition Plant; 5 plants (109 MW) and 6 counties (381 MW load); PJM has 100% of that
+14176,SURRY,PJM,at plant Surry; 7 plants (2474 MW) and 6 counties (720 MW load); PJM has 100% of that
+14177,SMITH MOUNTAIN,PJM,at plant Smith Mountain; 9 plants (860 MW) and 2 counties (224 MW load); PJM has 100% of that
+14178,COOPER,PJM,at plant Cooper; 1 plant (341 MW) and 3 counties (187 MW load); PJM has 100% of that
+14179,BARREN KY,PJM,at population center of Barren County KY; 2 plants (56 MW) and 5 counties (186 MW load); PJM has 91% of that
+14180,CLINCH RIVER,PJM,at plant Clinch River; 2 plants (544 MW) and 3 counties (214 MW load); PJM has 100% of that
+14181,ISLE OF WIGHT VA,PJM,at population center of Isle of Wight County VA; 9 plants (341 MW) and 3 counties (527 MW load); PJM has 100% of that
+14182,VIRGINIA CITY HYBRID ENERGY CENT,PJM,at plant Virginia City Hybrid Energy Center; 2 plants (613 MW) and 3 counties (105 MW load); PJM has 100% of that
+14183,CLOVER,PJM,at plant Clover; 14 plants (1434 MW) and 3 counties (132 MW load); PJM has 100% of that
+14184,WHITLEY KY,PJM,at population center of Whitley County KY; 1 plant (61 MW) and 5 counties (329 MW load); PJM has 62% of that
+14185,BYLLESBY 2,PJM,at plant Byllesby 2; 7 plants (172 MW) and 6 counties (184 MW load); PJM has 100% of that
+14186,CHESAPEAKE VA,PJM,at population center of Chesapeake County VA; 11 plants (664 MW) and 4 counties (2039 MW load); PJM has 100% of that
+14187,GREENSVILLE COUNTY POWER STATION,PJM,at plant Greensville County Power Station; 7 plants (3194 MW) and 3 counties (64 MW load); PJM has 100% of that
+14188,MARTINSVILLE BESS,PJM,at plant Martinsville Bess; 10 plants (152 MW) and 3 counties (160 MW load); PJM has 89% of that
+14189,SOUTHAMPTON POWER STATION,PJM,at plant Southampton Power Station; 8 plants (206 MW) and 3 counties (67 MW load); PJM has 100% of that
+14190,JOHN H KERR,PJM,at plant John H Kerr; 25 plants (558 MW) and 4 counties (176 MW load); PJM has 63% of that
+14191,ROANOKE RAPIDS,PJM,at plant Roanoke Rapids; 28 plants (1066 MW) and 2 counties (101 MW load); PJM has 99% of that
+14192,CAMDEN NC,PJM,at population center of Camden County NC; 20 plants (595 MW) and 4 counties (141 MW load); PJM has 100% of that
+14193,AULANDER HOLLOMAN SOLAR LLC,PJM,"at plant Aulander Holloman Solar, Llc; 24 plants (286 MW) and 2 counties (61 MW load); PJM has 90% of that"
+14194,LEGGETT SOLAR LLC,PJM,"at plant Leggett Solar, Llc; 22 plants (529 MW) and 1 county (75 MW load); PJM has 98% of that"
+14195,ALBEMARLE BEACH SOLAR,PJM,at plant Albemarle Beach Solar; 18 plants (515 MW) and 3 counties (43 MW load); PJM has 99% of that
+14196,DARE NC,PJM,at population center of Dare County NC; 1 plant (15 MW) and 1 county (57 MW load); PJM has 100% of that
+14197,EVERETT PV1,PJM,at plant Everett Pv1; 19 plants (194 MW) and 1 county (34 MW load); PJM has 100% of that
+15001,JOHN S RAINEY,SC,at plant John S Rainey; 6 plants (1603 MW) and 3 counties (112 MW load); SC has 57% of that
+15002,HORRY SC,SC,at population center of Horry County SC; 6 plants (145 MW) and 1 county (665 MW load); SC has 99% of that
+15003,CROSS,SC,at plant Cross; 9 plants (2592 MW) and 2 counties (118 MW load); SC has 95% of that
+15004,WINYAH,SC,at plant Winyah; 4 plants (1420 MW) and 1 county (120 MW load); SC has 87% of that
+16001,V C SUMMER,SCEG,at plant V C Summer; 10 plants (1754 MW) and 3 counties (147 MW load); SCEG has 99% of that
+16002,OTARRE SOLAR PARK,SCEG,at plant Otarre Solar Park; 13 plants (1271 MW) and 2 counties (1346 MW load); SCEG has 94% of that
+16003,WATEREE,SCEG,at plant Wateree; 6 plants (1023 MW) and 1 county (200 MW load); SCEG has 92% of that
+16004,ORANGEBURG SC,SCEG,at population center of Orangeburg County SC; 11 plants (348 MW) and 2 counties (186 MW load); SCEG has 65% of that
+16005,COPE,SCEG,at plant Cope; 9 plants (507 MW) and 2 counties (64 MW load); SCEG has 100% of that
+16006,BUSHY PARK COMBUSTION TURBINE FA,SCEG,at plant Bushy Park Combustion Turbine Facility; 3 plants (773 MW) and 3 counties (1515 MW load); SCEG has 100% of that
+16007,HAMPTON SC,SCEG,at population center of Hampton County SC; 11 plants (181 MW) and 3 counties (124 MW load); SCEG has 93% of that
+16008,BEAUFORT SC,SCEG,at population center of Beaufort County SC; 6 plants (204 MW) and 1 county (355 MW load); SCEG has 85% of that
+17001,SEMINOLE (FL),SEC,at plant Seminole (Fl); 4 plants (1954 MW) and 3 counties (635 MW load); SEC has 67% of that
+18001,RICHARD B RUSSELL,SEPA,at plant Richard B Russell; 7 plants (606 MW) and 5 counties (224 MW load); SEPA has 69% of that
+18002,SR TOOMBS LLC,SEPA,"at plant Sr Toombs, Llc; 3 plants (332 MW) and 4 counties (81 MW load); SEPA has 61% of that"
+19001,TUGALO,SOCO,at plant Tugalo; 6 plants (187 MW) and 2 counties (71 MW load); SOCO has 100% of that
+19002,THOMAS A SMITH ENERGY FACILITY,SOCO,at plant Thomas A Smith Energy Facility; 7 plants (1929 MW) and 5 counties (432 MW load); SOCO has 100% of that
+19003,WHITE GA,SOCO,at population center of White County GA; 0 plants (0 MW) and 7 counties (601 MW load); SOCO has 97% of that
+19004,DEKALB AL,SOCO,at population center of DeKalb County AL; 1 plant (5 MW) and 3 counties (301 MW load); SOCO has 64% of that
+19005,ROCKY MOUNTAIN HYDROELECTRIC PLA,SOCO,at plant Rocky Mountain Hydroelectric Plant; 3 plants (1088 MW) and 2 counties (202 MW load); SOCO has 100% of that
+19006,BOWEN,SOCO,at plant Bowen; 4 plants (3277 MW) and 3 counties (888 MW load); SOCO has 100% of that
+19007,DAHLBERG,SOCO,at plant Dahlberg; 9 plants (913 MW) and 5 counties (476 MW load); SOCO has 100% of that
+19008,ETOWAH AL,SOCO,at population center of Etowah County AL; 1 plant (81 MW) and 1 county (209 MW load); SOCO has 100% of that
+19009,GWINNETT GA,SOCO,at population center of Gwinnett County GA; 4 plants (153 MW) and 2 counties (1972 MW load); SOCO has 100% of that
+19010,SEWELL CREEK ENERGY,SOCO,at plant Sewell Creek Energy; 4 plants (453 MW) and 3 counties (149 MW load); SOCO has 100% of that
+19011,LEWIS SMITH DAM,SOCO,at plant Lewis Smith Dam; 1 plant (178 MW) and 2 counties (179 MW load); SOCO has 87% of that
+19012,JACK MCDONOUGH,SOCO,at plant Jack Mcdonough; 17 plants (2583 MW) and 4 counties (4475 MW load); SOCO has 100% of that
+19013,WALTON COUNTY ENERGY FACILITY,SOCO,at plant Walton County Energy Facility; 10 plants (1110 MW) and 3 counties (327 MW load); SOCO has 100% of that
+19014,JAMES H MILLER JR,SOCO,at plant James H Miller Jr; 2 plants (2781 MW) and 1 county (1361 MW load); SOCO has 100% of that
+19015,CALHOUN ENERGY CENTER,SOCO,at plant Calhoun Energy Center; 3 plants (782 MW) and 3 counties (584 MW load); SOCO has 100% of that
+19016,AIKEN SC,SOCO,at population center of Aiken County SC; 3 plants (157 MW) and 2 counties (368 MW load); SOCO has 61% of that
+19017,HENRY GA,SOCO,at population center of Henry County GA; 2 plants (8 MW) and 7 counties (1561 MW load); SOCO has 100% of that
+19018,RICHMOND GA,SOCO,at population center of Richmond County GA; 14 plants (1184 MW) and 3 counties (627 MW load); SOCO has 45% of that
+19019,WANSLEY COMBINED CYCLE,SOCO,at plant Wansley Combined Cycle; 6 plants (4220 MW) and 5 counties (609 MW load); SOCO has 100% of that
+19020,E C GASTON,SOCO,at plant E C Gaston; 4 plants (2117 MW) and 1 county (450 MW load); SOCO has 100% of that
+19021,TUSCALOOSA AL,SOCO,at population center of Tuscaloosa County AL; 2 plants (101 MW) and 2 counties (503 MW load); SOCO has 100% of that
+19022,VOGTLE,SOCO,at plant Vogtle; 8 plants (5037 MW) and 1 county (40 MW load); SOCO has 98% of that
+19023,WASHINGTON COUNTY POWER LLC,SOCO,at plant Washington County Power Llc; 11 plants (1814 MW) and 9 counties (215 MW load); SOCO has 100% of that
+19024,SCHERER,SOCO,at plant Scherer; 3 plants (2793 MW) and 4 counties (373 MW load); SOCO has 100% of that
+19025,HILLABEE ENERGY CENTER,SOCO,at plant Hillabee Energy Center; 2 plants (886 MW) and 3 counties (133 MW load); SOCO has 100% of that
+19026,LAY DAM,SOCO,at plant Lay Dam; 2 plants (343 MW) and 1 county (91 MW load); SOCO has 100% of that
+19027,EDWARD L. ADDISON GENERATING PLA,SOCO,at plant Edward L. Addison Generating Plant; 9 plants (724 MW) and 4 counties (140 MW load); SOCO has 100% of that
+19028,WADLEY SOLAR,SOCO,at plant Wadley Solar; 5 plants (291 MW) and 4 counties (92 MW load); SOCO has 100% of that
+19029,RATCLIFFE,SOCO,at plant Ratcliffe; 5 plants (1668 MW) and 4 counties (252 MW load); SOCO has 80% of that
+19030,CENTRAL ALABAMA GENERATING STATI,SOCO,at plant Central Alabama Generating Station; 2 plants (1765 MW) and 1 county (78 MW load); SOCO has 100% of that
+19031,H ALLEN FRANKLIN COMBINED CYCLE,SOCO,at plant H Allen Franklin Combined Cycle; 12 plants (2990 MW) and 3 counties (514 MW load); SOCO has 100% of that
+19032,GREENE COUNTY,SOCO,at plant Greene County; 2 plants (1300 MW) and 4 counties (87 MW load); SOCO has 100% of that
+19033,LEE AL,SOCO,at population center of Lee County AL; 1 plant (79 MW) and 3 counties (461 MW load); SOCO has 100% of that
+19034,ROBINS,SOCO,at plant Robins; 14 plants (983 MW) and 6 counties (382 MW load); SOCO has 99% of that
+19035,BUTLER SOLAR PROJECT 103,SOCO,at plant Butler Solar Project 103; 6 plants (414 MW) and 3 counties (34 MW load); SOCO has 100% of that
+19036,ELMORE AL,SOCO,at population center of Elmore County AL; 5 plants (659 MW) and 2 counties (639 MW load); SOCO has 100% of that
+19037,LAURENS GA,SOCO,at population center of Laurens County GA; 2 plants (88 MW) and 2 counties (113 MW load); SOCO has 100% of that
+19038,BULLOCH GA,SOCO,at population center of Bulloch County GA; 7 plants (68 MW) and 4 counties (191 MW load); SOCO has 100% of that
+19039,E B HARRIS ELECTRIC GENERATING P,SOCO,at plant E B Harris Electric Generating Plant; 6 plants (1770 MW) and 2 counties (139 MW load); SOCO has 100% of that
+19040,MCINTOSH COMBINED CYCLE FACILITY,SOCO,at plant Mcintosh Combined Cycle Facility; 8 plants (3530 MW) and 2 counties (160 MW load); SOCO has 74% of that
+19041,GEORGIA-PACIFIC CONSR PRODS LP-N,SOCO,at plant Georgia-Pacific Consr Prods Lp-Naheola; 1 plant (67 MW) and 2 counties (65 MW load); SOCO has 100% of that
+19042,CPV STAGECOACH SOLAR,SOCO,at plant Cpv Stagecoach Solar; 4 plants (160 MW) and 4 counties (94 MW load); SOCO has 100% of that
+19043,MEAD COATED BOARD,SOCO,at plant Mead Coated Board; 4 plants (248 MW) and 6 counties (104 MW load); SOCO has 100% of that
+19044,MILLERS FERRY,SOCO,at plant Millers Ferry; 2 plants (165 MW) and 1 county (21 MW load); SOCO has 100% of that
+19045,CHATHAM GA,SOCO,at population center of Chatham County GA; 5 plants (162 MW) and 2 counties (555 MW load); SOCO has 100% of that
+19046,CANE CREEK,SOCO,at plant Cane Creek; 2 plants (110 MW) and 3 counties (99 MW load); SOCO has 100% of that
+19047,EDWIN I HATCH,SOCO,at plant Edwin I Hatch; 10 plants (2201 MW) and 4 counties (112 MW load); SOCO has 100% of that
+19048,SR DESOTO I LLC,SOCO,"at plant Sr Desoto I, Llc; 8 plants (388 MW) and 4 counties (116 MW load); SOCO has 100% of that"
+19049,BUTLER AL,SOCO,at population center of Butler County AL; 0 plants (0 MW) and 2 counties (65 MW load); SOCO has 100% of that
+19050,LONG GA,SOCO,at population center of Long County GA; 3 plants (97 MW) and 3 counties (182 MW load); SOCO has 100% of that
+19051,ALABAMA RIVER PULP,SOCO,at plant Alabama River Pulp; 2 plants (112 MW) and 1 county (40 MW load); SOCO has 100% of that
+19052,SR CLAY LLC,SOCO,"at plant Sr Clay, Llc; 5 plants (476 MW) and 3 counties (24 MW load); SOCO has 100% of that"
+19053,LOWMAN ENERGY CENTER,SOCO,at plant Lowman Energy Center; 3 plants (781 MW) and 2 counties (78 MW load); SOCO has 100% of that
+19054,TIFT GA,SOCO,at population center of Tift County GA; 3 plants (8 MW) and 6 counties (184 MW load); SOCO has 100% of that
+19055,MCWILLIAMS,SOCO,at plant Mcwilliams; 3 plants (657 MW) and 2 counties (99 MW load); SOCO has 100% of that
+19056,SOWEGA POWER,SOCO,at plant Sowega Power; 14 plants (889 MW) and 5 counties (289 MW load); SOCO has 100% of that
+19057,COFFEE AL,SOCO,at population center of Coffee County AL; 1 plant (11 MW) and 4 counties (328 MW load); SOCO has 100% of that
+19058,WARE GA,SOCO,at population center of Ware County GA; 4 plants (87 MW) and 7 counties (234 MW load); SOCO has 100% of that
+19059,JOSEPH M FARLEY,SOCO,at plant Joseph M Farley; 5 plants (1873 MW) and 4 counties (278 MW load); SOCO has 100% of that
+19060,MCMANUS,SOCO,at plant Mcmanus; 4 plants (508 MW) and 2 counties (156 MW load); SOCO has 100% of that
+19061,BARRY,SOCO,at plant Barry; 2 plants (3680 MW) and 0 counties (0 MW load); SOCO has 100% of that
+19062,BENNDALE,SOCO,at plant Benndale; 1 plant (23 MW) and 3 counties (107 MW load); SOCO has 83% of that
+19063,BROOKS GA,SOCO,at population center of Brooks County GA; 13 plants (463 MW) and 4 counties (310 MW load); SOCO has 100% of that
+19064,COOL SPRINGS SOLAR (HYBRID),SOCO,at plant Cool Springs Solar (Hybrid); 11 plants (826 MW) and 3 counties (151 MW load); SOCO has 74% of that
+19065,MOBILE AL,SOCO,at population center of Mobile County AL; 4 plants (516 MW) and 2 counties (1304 MW load); SOCO has 100% of that
+19066,VICTOR J DANIEL JR,SOCO,at plant Victor J Daniel Jr; 2 plants (3045 MW) and 1 county (273 MW load); SOCO has 100% of that
+19067,JACK WATSON,SOCO,at plant Jack Watson; 2 plants (758 MW) and 2 counties (486 MW load); SOCO has 100% of that
+20001,HARRY TRUMAN,SPA,at plant Harry Truman; 1 plant (155 MW) and 3 counties (74 MW load); SPA has 86% of that
+20002,TABLE ROCK,SPA,at plant Table Rock; 4 plants (235 MW) and 4 counties (261 MW load); SPA has 70% of that
+20003,BULL SHOALS,SPA,at plant Bull Shoals; 2 plants (355 MW) and 6 counties (187 MW load); SPA has 97% of that
+20004,GREERS FERRY LAKE,SPA,at plant Greers Ferry Lake; 4 plants (99 MW) and 3 counties (106 MW load); SPA has 100% of that
+21001,LINDAHL WIND PROJECT LLC,SWPP,"at plant Lindahl Wind Project, Llc; 3 plants (648 MW) and 3 counties (63 MW load); SWPP has 100% of that"
+21002,WARD ND,SWPP,at population center of Ward County ND; 0 plants (0 MW) and 3 counties (344 MW load); SWPP has 93% of that
+21003,PIONEER GENERATION STATION,SWPP,at plant Pioneer Generation Station; 1 plant (763 MW) and 1 county (182 MW load); SWPP has 100% of that
+21004,CULBERTSON GENERATION STATION,SWPP,at plant Culbertson Generation Station; 3 plants (125 MW) and 1 county (10 MW load); SWPP has 100% of that
+21005,ROOSEVELT MT,SWPP,at population center of Roosevelt County MT; 0 plants (0 MW) and 2 counties (37 MW load); SWPP has 100% of that
+21006,PRAIRIE WINDS ND1,SWPP,at plant Prairie Winds Nd1; 4 plants (232 MW) and 0 counties (0 MW load); SWPP has 52% of that
+21007,LONESOME CREEK STATION,SWPP,at plant Lonesome Creek Station; 2 plants (258 MW) and 2 counties (99 MW load); SWPP has 95% of that
+21008,ANTELOPE VALLEY,SWPP,at plant Antelope Valley; 2 plants (1326 MW) and 2 counties (55 MW load); SWPP has 69% of that
+21009,CASS ND,SWPP,at population center of Cass County ND; 12 plants (29 MW) and 2 counties (904 MW load); SWPP has 99% of that
+21010,BRADY WIND ENERGY CENTER,SWPP,at plant Brady Wind Energy Center; 2 plants (300 MW) and 3 counties (164 MW load); SWPP has 65% of that
+21011,BOWMAN WIND,SWPP,at plant Bowman Wind; 2 plants (220 MW) and 3 counties (19 MW load); SWPP has 85% of that
+21012,CAMPBELL COUNTY WIND FARM,SWPP,at plant Campbell County Wind Farm; 1 plant (94 MW) and 4 counties (36 MW load); SWPP has 80% of that
+21013,GROTON GENERATION STATION,SWPP,at plant Groton Generation Station; 3 plants (251 MW) and 2 counties (76 MW load); SWPP has 100% of that
+21014,WILLOW CREEK WIND POWER LLC,SWPP,at plant Willow Creek Wind Power Llc; 1 plant (105 MW) and 0 counties (0 MW load); SWPP has 100% of that
+21015,OAHE,SWPP,at plant Oahe; 3 plants (721 MW) and 8 counties (63 MW load); SWPP has 100% of that
+21016,SWEETLAND WIND FARM LLC,SWPP,"at plant Sweetland Wind Farm, Llc; 3 plants (228 MW) and 2 counties (9 MW load); SWPP has 100% of that"
+21017,BOB GLANZER GENERATING STATION,SWPP,at plant Bob Glanzer Generating Station; 1 plant (55 MW) and 1 county (34 MW load); SWPP has 100% of that
+21018,BIG BEND DAM,SWPP,at plant Big Bend Dam; 3 plants (970 MW) and 4 counties (22 MW load); SWPP has 100% of that
+21019,PRAIRIE WINDS SD1,SWPP,at plant Prairie Winds Sd1; 4 plants (253 MW) and 2 counties (8 MW load); SWPP has 100% of that
+21020,DAVISON SD,SWPP,at population center of Davison County SD; 1 plant (4 MW) and 5 counties (69 MW load); SWPP has 86% of that
+21021,TODD SD,SWPP,at population center of Todd County SD; 1 plant (2 MW) and 5 counties (47 MW load); SWPP has 100% of that
+21022,FORT RANDALL,SWPP,at plant Fort Randall; 2 plants (395 MW) and 4 counties (33 MW load); SWPP has 100% of that
+21023,SPIRIT MOUND,SWPP,at plant Spirit Mound; 2 plants (99 MW) and 3 counties (72 MW load); SWPP has 98% of that
+21024,GAVINS POINT,SWPP,at plant Gavins Point; 5 plants (456 MW) and 3 counties (73 MW load); SWPP has 100% of that
+21025,GRANDE PRAIRIE WIND FARM,SWPP,at plant Grande Prairie Wind Farm; 2 plants (403 MW) and 1 county (22 MW load); SWPP has 100% of that
+21026,AINSWORTH WIND,SWPP,at plant Ainsworth Wind; 2 plants (62 MW) and 5 counties (13 MW load); SWPP has 100% of that
+21027,HAYSTACK WIND PROJECT LLC,SWPP,"at plant Haystack Wind Project, Llc; 8 plants (1034 MW) and 3 counties (52 MW load); SWPP has 100% of that"
+21028,MADISON NE,SWPP,at population center of Madison County NE; 3 plants (16 MW) and 3 counties (108 MW load); SWPP has 92% of that
+21029,PRAIRIE BREEZE,SWPP,at plant Prairie Breeze; 8 plants (941 MW) and 3 counties (27 MW load); SWPP has 100% of that
+21030,CUMING NE,SWPP,at population center of Cuming County NE; 8 plants (22 MW) and 2 counties (35 MW load); SWPP has 100% of that
+21031,ORD,SWPP,at plant Ord; 2 plants (15 MW) and 4 counties (24 MW load); SWPP has 100% of that
+21032,COLUMBUS,SWPP,at plant Columbus; 8 plants (139 MW) and 5 counties (137 MW load); SWPP has 100% of that
+21033,BROKEN BOW WIND LLC,SWPP,at plant Broken Bow Wind Llc; 4 plants (157 MW) and 2 counties (25 MW load); SWPP has 100% of that
+21034,LON WRIGHT,SWPP,at plant Lon Wright; 3 plants (253 MW) and 3 counties (177 MW load); SWPP has 100% of that
+21035,MISSOURI RIVER WASTEWATER TREATM,SWPP,at plant Missouri River Wastewater Treatment; 11 plants (3443 MW) and 6 counties (2030 MW load); SWPP has 72% of that
+21036,GERALD GENTLEMAN,SWPP,at plant Gerald Gentleman; 4 plants (1451 MW) and 6 counties (96 MW load); SWPP has 100% of that
+21037,HALL NE,SWPP,at population center of Hall County NE; 5 plants (194 MW) and 4 counties (191 MW load); SWPP has 100% of that
+21038,LANCASTER NE,SWPP,at population center of Lancaster County NE; 8 plants (478 MW) and 2 counties (752 MW load); SWPP has 100% of that
+21039,BUFFALO NE,SWPP,at population center of Buffalo County NE; 3 plants (12 MW) and 2 counties (125 MW load); SWPP has 100% of that
+21040,CANADAY,SWPP,at plant Canaday; 7 plants (152 MW) and 5 counties (94 MW load); SWPP has 100% of that
+21041,NEBRASKA CITY,SWPP,at plant Nebraska City; 7 plants (2168 MW) and 4 counties (76 MW load); SWPP has 100% of that
+21042,WHELAN ENERGY CENTER,SWPP,at plant Whelan Energy Center; 5 plants (356 MW) and 2 counties (82 MW load); SWPP has 100% of that
+21043,ATCHISON COUNTY WIND,SWPP,at plant Atchison County Wind; 7 plants (1035 MW) and 2 counties (40 MW load); SWPP has 56% of that
+21044,MILLIGAN 1 WIND FARM,SWPP,at plant Milligan 1 Wind Farm; 5 plants (318 MW) and 3 counties (75 MW load); SWPP has 100% of that
+21045,BEATRICE,SWPP,at plant Beatrice; 5 plants (555 MW) and 2 counties (64 MW load); SWPP has 100% of that
+21046,LITTLE BLUE WIND PROJECT LLC,SWPP,"at plant Little Blue Wind Project, Llc; 7 plants (353 MW) and 5 counties (33 MW load); SWPP has 100% of that"
+21047,MCCOOK,SWPP,at plant Mccook; 4 plants (54 MW) and 6 counties (50 MW load); SWPP has 100% of that
+21048,FLAT WATER WIND FARM LLC,SWPP,at plant Flat Water Wind Farm Llc; 3 plants (108 MW) and 4 counties (55 MW load); SWPP has 100% of that
+21049,HIGH BANKS WIND,SWPP,at plant High Banks Wind; 7 plants (786 MW) and 3 counties (28 MW load); SWPP has 100% of that
+21050,CHILLICOTHE,SWPP,at plant Chillicothe; 5 plants (122 MW) and 5 counties (79 MW load); SWPP has 100% of that
+21051,BUCHANAN MO,SWPP,at population center of Buchanan County MO; 2 plants (233 MW) and 4 counties (196 MW load); SWPP has 100% of that
+21052,MARSHALL WIND FARM,SWPP,at plant Marshall Wind Farm; 3 plants (674 MW) and 1 county (16 MW load); SWPP has 100% of that
+21053,IATAN,SWPP,at plant Iatan; 1 plant (1616 MW) and 2 counties (159 MW load); SWPP has 100% of that
+21054,CLOUD COUNTY WIND FARM,SWPP,at plant Cloud County Wind Farm; 5 plants (257 MW) and 3 counties (33 MW load); SWPP has 100% of that
+21055,GOODLAND,SWPP,at plant Goodland; 4 plants (25 MW) and 4 counties (18 MW load); SWPP has 100% of that
+21056,SOLOMON FORKS WIND PROJECT LLC,SWPP,"at plant Solomon Forks Wind Project, Llc; 6 plants (506 MW) and 5 counties (30 MW load); SWPP has 100% of that"
+21057,JEFFREY ENERGY CENTER,SWPP,at plant Jeffrey Energy Center; 6 plants (2222 MW) and 3 counties (73 MW load); SWPP has 100% of that
+21058,RILEY KS,SWPP,at population center of Riley County KS; 5 plants (6 MW) and 3 counties (189 MW load); SWPP has 100% of that
+21059,HAWTHORN,SWPP,at plant Hawthorn; 12 plants (1896 MW) and 3 counties (1599 MW load); SWPP has 100% of that
+21060,MARSHALL SOLAR FARM (MO),SWPP,at plant Marshall Solar Farm (Mo); 2 plants (32 MW) and 2 counties (98 MW load); SWPP has 100% of that
+21061,HIGGINSVILLE,SWPP,at plant Higginsville; 3 plants (65 MW) and 3 counties (96 MW load); SWPP has 100% of that
+21062,LAWRENCE ENERGY CENTER,SWPP,at plant Lawrence Energy Center; 6 plants (514 MW) and 3 counties (510 MW load); SWPP has 100% of that
+21063,BUCKEYE WIND ENERGY CENTER,SWPP,at plant Buckeye Wind Energy Center; 5 plants (319 MW) and 4 counties (67 MW load); SWPP has 100% of that
+21064,JOHNSON KS,SWPP,at population center of Johnson County KS; 2 plants (375 MW) and 2 counties (1258 MW load); SWPP has 100% of that
+21065,RUSSELL KS,SWPP,at population center of Russell County KS; 4 plants (51 MW) and 2 counties (16 MW load); SWPP has 100% of that
+21066,SMOKY HILLS WIND PROJECT PHASE I,SWPP,at plant Smoky Hills Wind Project Phase Ii; 4 plants (457 MW) and 2 counties (15 MW load); SWPP has 100% of that
+21067,DOGWOOD ENERGY FACILITY,SWPP,at plant Dogwood Energy Facility; 4 plants (1295 MW) and 1 county (160 MW load); SWPP has 100% of that
+21068,CEDAR BLUFF WIND LLC,SWPP,"at plant Cedar Bluff Wind, Llc; 2 plants (264 MW) and 2 counties (9 MW load); SWPP has 100% of that"
+21069,DIAMOND VISTA WIND PROJECT LLC,SWPP,"at plant Diamond Vista Wind Project, Llc; 4 plants (502 MW) and 3 counties (136 MW load); SWPP has 100% of that"
+21070,OSAWATOMIE,SWPP,at plant Osawatomie; 5 plants (112 MW) and 2 counties (97 MW load); SWPP has 100% of that
+21071,CENTRAL PLAINS WIND FARM,SWPP,at plant Central Plains Wind Farm; 1 plant (99 MW) and 4 counties (16 MW load); SWPP has 100% of that
+21072,EMPORIA ENERGY CENTER,SWPP,at plant Emporia Energy Center; 7 plants (886 MW) and 4 counties (90 MW load); SWPP has 100% of that
+21073,GREAT BEND - SUNFLOWER,SWPP,at plant Great Bend - Sunflower; 6 plants (146 MW) and 4 counties (63 MW load); SWPP has 100% of that
+21074,MCPHERSON 2,SWPP,at plant Mcpherson 2; 3 plants (236 MW) and 1 county (49 MW load); SWPP has 100% of that
+21075,LA CYGNE,SWPP,at plant La Cygne; 3 plants (1450 MW) and 2 counties (39 MW load); SWPP has 100% of that
+21076,WOLF CREEK GENERATING STATION,SWPP,at plant Wolf Creek Generating Station; 5 plants (1407 MW) and 2 counties (19 MW load); SWPP has 100% of that
+21077,HUTCHINSON ENERGY CENTER,SWPP,at plant Hutchinson Energy Center; 5 plants (262 MW) and 2 counties (115 MW load); SWPP has 100% of that
+21078,PRAIRIE QUEEN WIND FARM,SWPP,at plant Prairie Queen Wind Farm; 5 plants (438 MW) and 3 counties (56 MW load); SWPP has 100% of that
+21079,HOLCOMB,SWPP,at plant Holcomb; 4 plants (608 MW) and 2 counties (69 MW load); SWPP has 100% of that
+21080,CIMARRON WIND ENERGY LLC,SWPP,at plant Cimarron Wind Energy Llc; 4 plants (508 MW) and 1 county (9 MW load); SWPP has 100% of that
+21081,IRONWOOD WIND,SWPP,at plant Ironwood Wind; 10 plants (1271 MW) and 4 counties (67 MW load); SWPP has 100% of that
+21082,CEDAR MO,SWPP,at population center of Cedar County MO; 3 plants (72 MW) and 4 counties (75 MW load); SWPP has 65% of that
+21083,SEDGWICK KS,SWPP,at population center of Sedgwick County KS; 9 plants (395 MW) and 3 counties (1009 MW load); SWPP has 100% of that
+21084,BUFFALO DUNES WIND PROJECT,SWPP,at plant Buffalo Dunes Wind Project; 2 plants (356 MW) and 2 counties (18 MW load); SWPP has 100% of that
+21085,NINNESCAH WIND ENERGY LLC,SWPP,"at plant Ninnescah Wind Energy, Llc; 8 plants (708 MW) and 1 county (15 MW load); SWPP has 100% of that"
+21086,JOHNSON CORNER SOLAR 1,SWPP,at plant Johnson Corner Solar 1; 2 plants (26 MW) and 3 counties (12 MW load); SWPP has 100% of that
+21087,NEOSHO RIDGE WIND ENERGY CENTER,SWPP,at plant Neosho Ridge Wind Energy Center; 11 plants (420 MW) and 3 counties (72 MW load); SWPP has 100% of that
+21088,CANEY RIVER WIND PROJECT,SWPP,at plant Caney River Wind Project; 3 plants (351 MW) and 3 counties (19 MW load); SWPP has 100% of that
+21089,CIMARRON BEND III,SWPP,at plant Cimarron Bend Iii; 7 plants (790 MW) and 2 counties (6 MW load); SWPP has 100% of that
+21090,FLAT RIDGE 2 WIND ENERGY LLC,SWPP,at plant Flat Ridge 2 Wind Energy Llc; 9 plants (1198 MW) and 3 counties (28 MW load); SWPP has 100% of that
+21091,WPWP,SWPP,at plant Wpwp; 9 plants (555 MW) and 2 counties (92 MW load); SWPP has 100% of that
+21092,BLACK OAK POWER PRODUCERS,SWPP,at plant Black Oak Power Producers; 2 plants (6 MW) and 4 counties (134 MW load); SWPP has 59% of that
+21093,GREENE MO,SWPP,at population center of Greene County MO; 6 plants (834 MW) and 5 counties (706 MW load); SWPP has 100% of that
+21094,CIMARRON RIVER,SWPP,at plant Cimarron River; 3 plants (86 MW) and 4 counties (62 MW load); SWPP has 100% of that
+21095,EMPIRE ENERGY CENTER,SWPP,at plant Empire Energy Center; 3 plants (429 MW) and 3 counties (125 MW load); SWPP has 91% of that
+21096,CML&P GENERATING FACILITY NO. 2,SWPP,at plant Cml&P Generating Facility No. 2; 3 plants (98 MW) and 1 county (51 MW load); SWPP has 100% of that
+21097,STATE LINE COMBINED CYCLE,SWPP,at plant State Line Combined Cycle; 5 plants (1048 MW) and 5 counties (431 MW load); SWPP has 100% of that
+21098,GRANT WIND LLC,SWPP,"at plant Grant Wind, Llc; 4 plants (513 MW) and 1 county (9 MW load); SWPP has 100% of that"
+21099,FRONTIER WINDPOWER II,SWPP,at plant Frontier Windpower Ii; 7 plants (1260 MW) and 1 county (97 MW load); SWPP has 52% of that
+21100,BUTLER MO,SWPP,at population center of Butler County MO; 2 plants (34 MW) and 2 counties (78 MW load); SWPP has 85% of that
+21101,CITY OF WEST PLAINS POWER STATIO,SWPP,at plant City Of West Plains Power Station; 3 plants (51 MW) and 4 counties (106 MW load); SWPP has 69% of that
+21102,WASHINGTON OK,SWPP,at population center of Washington County OK; 1 plant (7 MW) and 3 counties (238 MW load); SWPP has 100% of that
+21103,SUNDANCE WIND PROJECT LLC,SWPP,"at plant Sundance Wind Project, Llc; 2 plants (203 MW) and 1 county (19 MW load); SWPP has 100% of that"
+21104,SKELETON CREEK ENERGY CENTER HYB,SWPP,at plant Skeleton Creek Energy Center Hybrid; 2 plants (1040 MW) and 2 counties (152 MW load); SWPP has 100% of that
+21105,BALKO WIND LLC,SWPP,at plant Balko Wind Llc; 6 plants (1081 MW) and 2 counties (49 MW load); SWPP has 100% of that
+21106,25 MILE CREEK,SWPP,at plant 25 Mile Creek; 5 plants (487 MW) and 2 counties (16 MW load); SWPP has 100% of that
+21107,BRECKINRIDGE WIND PROJECT LLC,SWPP,at plant Breckinridge Wind Project Llc; 4 plants (712 MW) and 0 counties (0 MW load); SWPP has 100% of that
+21108,SOONER,SWPP,at plant Sooner; 4 plants (1612 MW) and 3 counties (239 MW load); SWPP has 100% of that
+21109,MOORELAND,SWPP,at plant Mooreland; 4 plants (612 MW) and 1 county (45 MW load); SWPP has 100% of that
+21110,NORTHEASTERN,SWPP,at plant Northeastern; 1 plant (1342 MW) and 1 county (211 MW load); SWPP has 100% of that
+21111,GREAT PRAIRIE WIND,SWPP,at plant Great Prairie Wind; 6 plants (1441 MW) and 3 counties (78 MW load); SWPP has 100% of that
+21112,KEENAN II RENEWABLE ENERGY CO LL,SWPP,at plant Keenan Ii Renewable Energy Co Llc; 4 plants (677 MW) and 0 counties (0 MW load); SWPP has 100% of that
+21113,CHOUTEAU,SWPP,at plant Chouteau; 5 plants (2347 MW) and 3 counties (207 MW load); SWPP has 65% of that
+21114,HARRY D MATTISON GAS PLANT,SWPP,at plant Harry D Mattison Gas Plant; 14 plants (959 MW) and 5 counties (1175 MW load); SWPP has 97% of that
+21115,WAGON WHEEL WIND,SWPP,at plant Wagon Wheel Wind; 5 plants (1356 MW) and 0 counties (0 MW load); SWPP has 100% of that
+21116,DALLAM TX,SWPP,at population center of Dallam County TX; 0 plants (0 MW) and 3 counties (52 MW load); SWPP has 100% of that
+21117,CROSSROADS WIND FARM,SWPP,at plant Crossroads Wind Farm; 4 plants (751 MW) and 3 counties (47 MW load); SWPP has 100% of that
+21118,RIVERSIDE (OK),SWPP,at plant Riverside (Ok); 6 plants (3352 MW) and 3 counties (1820 MW load); SWPP has 100% of that
+21119,MOORE TX,SWPP,at population center of Moore County TX; 6 plants (98 MW) and 1 county (81 MW load); SWPP has 100% of that
+21120,KINGFISHER WIND LLC,SWPP,at plant Kingfisher Wind Llc; 4 plants (894 MW) and 1 county (34 MW load); SWPP has 100% of that
+21121,MUSKOGEE,SWPP,at plant Muskogee; 4 plants (1678 MW) and 2 counties (251 MW load); SWPP has 95% of that
+21122,TRAVERSE WIND PROJECT LLC,SWPP,"at plant Traverse Wind Project, Llc; 3 plants (1276 MW) and 1 county (63 MW load); SWPP has 100% of that"
+21123,BLACK HAWK STATION,SWPP,at plant Black Hawk Station; 4 plants (337 MW) and 2 counties (81 MW load); SWPP has 100% of that
+21124,REDBUD POWER PLANT,SWPP,at plant Redbud Power Plant; 3 plants (2495 MW) and 2 counties (184 MW load); SWPP has 100% of that
+21125,DEMPSEY RIDGE WIND FARM,SWPP,at plant Dempsey Ridge Wind Farm; 3 plants (453 MW) and 3 counties (70 MW load); SWPP has 100% of that
+21126,OKLAHOMA OK,SWPP,at population center of Oklahoma County OK; 5 plants (1121 MW) and 3 counties (2759 MW load); SWPP has 100% of that
+21127,THOMAS FITZHUGH,SWPP,at plant Thomas Fitzhugh; 9 plants (262 MW) and 3 counties (197 MW load); SWPP has 82% of that
+21128,WELEETKA,SWPP,at plant Weleetka; 2 plants (115 MW) and 3 counties (136 MW load); SWPP has 100% of that
+21129,EUFAULA DAM,SWPP,at plant Eufaula Dam; 1 plant (95 MW) and 3 counties (164 MW load); SWPP has 54% of that
+21130,HARRINGTON,SWPP,at plant Harrington; 5 plants (1646 MW) and 1 county (448 MW load); SWPP has 100% of that
+21131,MINCO WIND I LLC,SWPP,"at plant Minco Wind I, Llc; 9 plants (609 MW) and 2 counties (214 MW load); SWPP has 99% of that"
+21132,GOLDEN SPREAD PANHANDLE WND RCH,SWPP,at plant Golden Spread Panhandle Wnd Rch; 3 plants (400 MW) and 1 county (7 MW load); SWPP has 100% of that
+21133,SEVEN COWBOY WIND PROJECT LLC,SWPP,"at plant Seven Cowboy Wind Project, Llc; 3 plants (524 MW) and 2 counties (36 MW load); SWPP has 100% of that"
+21134,RIVER VALLEY,SWPP,at plant River Valley; 3 plants (412 MW) and 3 counties (450 MW load); SWPP has 91% of that
+21135,RANDALL TX,SWPP,at population center of Randall County TX; 1 plant (4 MW) and 1 county (532 MW load); SWPP has 100% of that
+21136,SOUTHWESTERN,SWPP,at plant Southwestern; 8 plants (1817 MW) and 1 county (60 MW load); SWPP has 100% of that
+21137,CAPROCK WIND FARM,SWPP,at plant Caprock Wind Farm; 6 plants (163 MW) and 1 county (53 MW load); SWPP has 100% of that
+21138,SEMINOLE (OK),SWPP,at plant Seminole (Ok); 2 plants (1529 MW) and 3 counties (297 MW load); SWPP has 100% of that
+21139,RUSH SPRINGS WIND,SWPP,at plant Rush Springs Wind; 3 plants (368 MW) and 2 counties (107 MW load); SWPP has 100% of that
+21140,KIOWA COUNTY SOLAR PROJECT,SWPP,at plant Kiowa County Solar Project; 2 plants (220 MW) and 1 county (19 MW load); SWPP has 58% of that
+21141,COMANCHE OK,SWPP,at population center of Comanche County OK; 4 plants (558 MW) and 2 counties (280 MW load); SWPP has 100% of that
+21142,WILDHORSE MOUNTAIN WIND FACILITY,SWPP,at plant Wildhorse Mountain Wind Facility; 1 plant (100 MW) and 1 county (21 MW load); SWPP has 100% of that
+21143,BETHEL WIND FARM LLC,SWPP,at plant Bethel Wind Farm Llc; 1 plant (276 MW) and 1 county (37 MW load); SWPP has 100% of that
+21144,POLK AR,SWPP,at population center of Polk County AR; 1 plant (1 MW) and 2 counties (58 MW load); SWPP has 100% of that
+21145,DIAMOND SPRING LLC,SWPP,"at plant Diamond Spring, Llc; 6 plants (485 MW) and 4 counties (97 MW load); SWPP has 100% of that"
+21146,ORIGIN WIND,SWPP,at plant Origin Wind; 4 plants (395 MW) and 2 counties (163 MW load); SWPP has 100% of that
+21147,CURRY NM,SWPP,at population center of Curry County NM; 2 plants (5 MW) and 2 counties (304 MW load); SWPP has 100% of that
+21148,TOLK,SWPP,at plant Tolk; 3 plants (1405 MW) and 2 counties (75 MW load); SWPP has 100% of that
+21149,BROKEN BOW DAM,SWPP,at plant Broken Bow Dam; 1 plant (115 MW) and 2 counties (100 MW load); SWPP has 100% of that
+21150,HUGO,SWPP,at plant Hugo; 2 plants (498 MW) and 1 county (24 MW load); SWPP has 100% of that
+21151,SAGAMORE WIND,SWPP,at plant Sagamore Wind; 4 plants (942 MW) and 1 county (116 MW load); SWPP has 100% of that
+21152,ANTELOPE STATION,SWPP,at plant Antelope Station; 6 plants (1333 MW) and 1 county (19 MW load); SWPP has 100% of that
+21153,DIVERSION WIND ENERGY LLC,SWPP,at plant Diversion Wind Energy Llc; 1 plant (201 MW) and 0 counties (0 MW load); SWPP has 100% of that
+21154,JOHN W TURK JR POWER PLANT,SWPP,at plant John W Turk Jr Power Plant; 5 plants (837 MW) and 3 counties (83 MW load); SWPP has 100% of that
+21155,LUBBOCK TX,SWPP,at population center of Lubbock County TX; 4 plants (894 MW) and 2 counties (1256 MW load); SWPP has 100% of that
+21156,WILDCAT RANCH WIND PROJECT,SWPP,at plant Wildcat Ranch Wind Project; 2 plants (180 MW) and 1 county (10 MW load); SWPP has 100% of that
+21157,BOWIE TX,SWPP,at population center of Bowie County TX; 3 plants (194 MW) and 3 counties (461 MW load); SWPP has 100% of that
+21158,CHAVES NM,SWPP,at population center of Chaves County NM; 5 plants (174 MW) and 1 county (395 MW load); SWPP has 100% of that
+21159,WELSH,SWPP,at plant Welsh; 1 plant (1000 MW) and 1 county (47 MW load); SWPP has 100% of that
+21160,MUSTANG STATION UNIT 4,SWPP,at plant Mustang Station Unit 4; 3 plants (942 MW) and 2 counties (74 MW load); SWPP has 100% of that
+21161,WILKES,SWPP,at plant Wilkes; 2 plants (886 MW) and 2 counties (144 MW load); SWPP has 100% of that
+21162,HOBBS GENERATING STATION,SWPP,at plant Hobbs Generating Station; 10 plants (1267 MW) and 1 county (452 MW load); SWPP has 100% of that
+21163,EDDY NM,SWPP,at population center of Eddy County NM; 2 plants (30 MW) and 1 county (378 MW load); SWPP has 100% of that
+21164,J LAMAR STALL UNIT,SWPP,at plant J Lamar Stall Unit; 4 plants (902 MW) and 3 counties (962 MW load); SWPP has 100% of that
+21165,GREGG TX,SWPP,at population center of Gregg County TX; 1 plant (417 MW) and 2 counties (624 MW load); SWPP has 100% of that
+21166,HARRISON COUNTY POWER PROJECT,SWPP,at plant Harrison County Power Project; 3 plants (861 MW) and 2 counties (345 MW load); SWPP has 100% of that
+22001,ARVAH B HOPKINS,TAL,at plant Arvah B Hopkins; 4 plants (527 MW) and 2 counties (421 MW load); TAL has 100% of that
+22002,S O PURDOM,TAL,at plant S O Purdom; 3 plants (266 MW) and 2 counties (63 MW load); TAL has 94% of that
+23001,OSPREY ENERGY CENTER POWER PLANT,TEC,at plant Osprey Energy Center Power Plant; 13 plants (1578 MW) and 1 county (996 MW load); TEC has 68% of that
+23002,H L CULBREATH BAYSIDE POWER STAT,TEC,at plant H L Culbreath Bayside Power Station; 16 plants (5277 MW) and 2 counties (3321 MW load); TEC has 67% of that
+23003,MIDULLA GENERATING STATION,TEC,at plant Midulla Generating Station; 13 plants (3686 MW) and 1 county (35 MW load); TEC has 50% of that
+24001,PARADISE,TVA,at plant Paradise; 2 plants (2180 MW) and 3 counties (129 MW load); TVA has 77% of that
+24002,SHAWNEE,TVA,at plant Shawnee; 3 plants (1321 MW) and 6 counties (183 MW load); TVA has 91% of that
+24003,MARSHALL ENERGY FACILITY,TVA,at plant Marshall Energy Facility; 5 plants (1051 MW) and 8 counties (283 MW load); TVA has 94% of that
+24004,WARREN KY,TVA,at population center of Warren County KY; 2 plants (6 MW) and 5 counties (412 MW load); TVA has 88% of that
+24005,WOLF CREEK,TVA,at plant Wolf Creek; 3 plants (365 MW) and 6 counties (152 MW load); TVA has 86% of that
+24006,SR RUSSELLVILLE,TVA,at plant Sr Russellville; 1 plant (173 MW) and 3 counties (205 MW load); TVA has 100% of that
+24007,MONTGOMERY TN,TVA,at population center of Montgomery County TN; 4 plants (51 MW) and 2 counties (530 MW load); TVA has 100% of that
+24008,SULLIVAN TN,TVA,at population center of Sullivan County TN; 6 plants (689 MW) and 3 counties (355 MW load); TVA has 57% of that
+24009,CUMBERLAND (TN),TVA,at plant Cumberland (Tn); 1 plant (2470 MW) and 4 counties (162 MW load); TVA has 100% of that
+24010,JOHN SEVIER,TVA,at plant John Sevier; 4 plants (907 MW) and 5 counties (331 MW load); TVA has 100% of that
+24011,FENTRESS TN,TVA,at population center of Fentress County TN; 1 plant (5 MW) and 4 counties (120 MW load); TVA has 100% of that
+24012,WASHINGTON TN,TVA,at population center of Washington County TN; 6 plants (100 MW) and 4 counties (395 MW load); TVA has 94% of that
+24013,GALLATIN (TN),TVA,at plant Gallatin (Tn); 1 plant (1556 MW) and 4 counties (673 MW load); TVA has 100% of that
+24014,GLEASON GENERATING FACILITY,TVA,at plant Gleason Generating Facility; 4 plants (473 MW) and 4 counties (174 MW load); TVA has 100% of that
+24015,WATAUGA NC,TVA,at population center of Watauga County NC; 0 plants (0 MW) and 5 counties (206 MW load); TVA has 76% of that
+24016,DAVIDSON TN,TVA,at population center of Davidson County TN; 5 plants (165 MW) and 4 counties (2380 MW load); TVA has 100% of that
+24017,CENTER HILL,TVA,at plant Center Hill; 4 plants (317 MW) and 8 counties (390 MW load); TVA has 100% of that
+24018,JEFFERSON TN,TVA,at population center of Jefferson County TN; 3 plants (322 MW) and 6 counties (547 MW load); TVA has 100% of that
+24019,JOHNSONVILLE,TVA,at plant Johnsonville; 2 plants (1297 MW) and 5 counties (141 MW load); TVA has 100% of that
+24020,KNOX TN,TVA,at population center of Knox County TN; 5 plants (145 MW) and 5 counties (1327 MW load); TVA has 100% of that
+24021,KINGSTON,TVA,at plant Kingston; 4 plants (1446 MW) and 3 counties (229 MW load); TVA has 100% of that
+24022,LAGOON CREEK,TVA,at plant Lagoon Creek; 2 plants (1410 MW) and 2 counties (110 MW load); TVA has 100% of that
+24023,MADISON TN,TVA,at population center of Madison County TN; 4 plants (80 MW) and 4 counties (344 MW load); TVA has 100% of that
+24024,WATTS BAR NUCLEAR PLANT,TVA,at plant Watts Bar Nuclear Plant; 3 plants (2447 MW) and 6 counties (391 MW load); TVA has 100% of that
+24025,BROWNSVILLE PEAKING POWER,TVA,at plant Brownsville Peaking Power; 8 plants (503 MW) and 4 counties (175 MW load); TVA has 100% of that
+24026,BEDFORD TN,TVA,at population center of Bedford County TN; 3 plants (43 MW) and 4 counties (430 MW load); TVA has 100% of that
+24027,SANTEETLAH,TVA,at plant Santeetlah; 8 plants (742 MW) and 2 counties (34 MW load); TVA has 91% of that
+24028,LAWRENCE TN,TVA,at population center of Lawrence County TN; 0 plants (0 MW) and 4 counties (183 MW load); TVA has 100% of that
+24029,SEQUOYAH,TVA,at plant Sequoyah; 4 plants (2311 MW) and 2 counties (220 MW load); TVA has 100% of that
+24030,HIWASSEE DAM,TVA,at plant Hiwassee Dam; 11 plants (364 MW) and 5 counties (174 MW load); TVA has 80% of that
+24031,PICKWICK LANDING DAM,TVA,at plant Pickwick Landing Dam; 6 plants (372 MW) and 3 counties (159 MW load); TVA has 100% of that
+24032,ELORA SOLAR,TVA,at plant Elora Solar; 2 plants (190 MW) and 3 counties (150 MW load); TVA has 100% of that
+24033,RACCOON MOUNTAIN,TVA,at plant Raccoon Mountain; 4 plants (1866 MW) and 6 counties (970 MW load); TVA has 100% of that
+24034,TVA SOUTHAVEN COMBINED CYCLE,TVA,at plant Tva Southaven Combined Cycle; 8 plants (2053 MW) and 3 counties (2016 MW load); TVA has 97% of that
+24035,MAGNOLIA POWER PLANT,TVA,at plant Magnolia Power Plant; 2 plants (933 MW) and 3 counties (121 MW load); TVA has 100% of that
+24036,WHEELER DAM,TVA,at plant Wheeler Dam; 1 plant (398 MW) and 1 county (189 MW load); TVA has 100% of that
+24037,COLBERT,TVA,at plant Colbert; 4 plants (1996 MW) and 3 counties (216 MW load); TVA has 100% of that
+24038,MADISON AL,TVA,at population center of Madison County AL; 3 plants (58 MW) and 1 county (783 MW load); TVA has 100% of that
+24039,BROWNS FERRY,TVA,at plant Browns Ferry; 4 plants (5245 MW) and 3 counties (525 MW load); TVA has 100% of that
+24040,LAFAYETTE MS,TVA,at population center of Lafayette County MS; 0 plants (0 MW) and 3 counties (156 MW load); TVA has 100% of that
+24041,BATESVILLE GENERATION FACILITY,TVA,at plant Batesville Generation Facility; 4 plants (871 MW) and 2 counties (117 MW load); TVA has 100% of that
+24042,MARSHALL AL,TVA,at population center of Marshall County AL; 2 plants (126 MW) and 1 county (197 MW load); TVA has 100% of that
+24043,LEE MS,TVA,at population center of Lee County MS; 2 plants (5 MW) and 6 counties (397 MW load); TVA has 100% of that
+24044,CULLMAN AL,TVA,at population center of Cullman County AL; 0 plants (0 MW) and 2 counties (297 MW load); TVA has 60% of that
+24045,CALEDONIA,TVA,at plant Caledonia; 1 plant (765 MW) and 6 counties (336 MW load); TVA has 97% of that
+24046,GOLDEN TRIANGLE,TVA,at plant Golden Triangle; 4 plants (605 MW) and 3 counties (154 MW load); TVA has 100% of that
+24047,RED HILLS GENERATING FACILITY,TVA,at plant Red Hills Generating Facility; 3 plants (1931 MW) and 3 counties (68 MW load); TVA has 100% of that
