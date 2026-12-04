@@ -1,0 +1,501 @@
+BUS_I,NAME,BA,NOTE
+1001,MIAMI WIND ENERGY CENTER,ERCO,at plant Miami Wind Energy Center; 1 plant (289 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1002,GRAY TX,ERCO,at population center of Gray County TX; 0 plants (0 MW) and 1 county (43 MW load); ERCO has 100% of that
+1003,PATTERN PANHANDLE WIND LLC,ERCO,at plant Pattern Panhandle Wind Llc; 2 plants (400 MW) and 1 county (12 MW load); ERCO has 100% of that
+1004,WHEELER TX,ERCO,at population center of Wheeler County TX; 0 plants (0 MW) and 1 county (10 MW load); ERCO has 100% of that
+1005,SPINNING SPUR WIND III,ERCO,at plant Spinning Spur Wind Iii; 2 plants (355 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1006,COLBECK'S CORNER LLC,ERCO,"at plant Colbeck'S Corner, Llc; 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1007,GRANDVIEW WIND FARM LLC,ERCO,"at plant Grandview Wind Farm, Llc; 2 plants (361 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1008,CANADIAN BREAKS LLC,ERCO,"at plant Canadian Breaks, Llc; 1 plant (210 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1009,SALT FORK WIND PROJECT LLC,ERCO,"at plant Salt Fork Wind Project, Llc; 1 plant (174 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1010,GOODNIGHT,ERCO,at plant Goodnight; 1 plant (266 MW) and 1 county (4 MW load); ERCO has 100% of that
+1011,DONLEY TX,ERCO,at population center of Donley County TX; 0 plants (0 MW) and 1 county (7 MW load); ERCO has 100% of that
+1012,COLLINGSWORTH TX,ERCO,at population center of Collingsworth County TX; 0 plants (0 MW) and 1 county (5 MW load); ERCO has 100% of that
+1013,DEAF SMITH TX,ERCO,at population center of Deaf Smith County TX; 0 plants (0 MW) and 1 county (38 MW load); ERCO has 100% of that
+1014,ASTRA WIND FARM,ERCO,at plant Astra Wind Farm; 1 plant (163 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1015,TX JUMBO ROAD WIND,ERCO,at plant Tx Jumbo Road Wind; 2 plants (500 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1016,KIAMICHI ENERGY FACILITY,ERCO,at plant Kiamichi Energy Facility; 1 plant (1224 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1017,MARIAH DEL NORTE,ERCO,at plant Mariah Del Norte; 1 plant (230 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1018,HALL TX,ERCO,at population center of Hall County TX; 0 plants (0 MW) and 1 county (6 MW load); ERCO has 100% of that
+1019,CASTRO TX,ERCO,at population center of Castro County TX; 0 plants (0 MW) and 1 county (15 MW load); ERCO has 100% of that
+1020,HORNET SOLAR (TX),ERCO,at plant Hornet Solar (Tx); 1 plant (600 MW) and 1 county (14 MW load); ERCO has 100% of that
+1021,BRISCOE WIND FARM,ERCO,at plant Briscoe Wind Farm; 1 plant (150 MW) and 1 county (3 MW load); ERCO has 100% of that
+1022,HECATE ENERGY FRYE SOLAR LLC,ERCO,at plant Hecate Energy Frye Solar Llc; 1 plant (500 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1023,HART WIND,ERCO,at plant Hart Wind; 1 plant (166 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1024,FAGUS SOLAR PARK,ERCO,at plant Fagus Solar Park; 2 plants (572 MW) and 1 county (13 MW load); ERCO has 100% of that
+1025,LONGHORN WIND,ERCO,at plant Longhorn Wind; 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1026,BLUE SUMMIT WIND LLC,ERCO,at plant Blue Summit Wind Llc; 2 plants (165 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1027,SOUTH PLAINS II,ERCO,at plant South Plains Ii; 1 plant (300 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1028,BLUE SUMMIT III WIND,ERCO,at plant Blue Summit Iii Wind; 2 plants (300 MW) and 1 county (7 MW load); ERCO has 100% of that
+1029,HALE TX,ERCO,at population center of Hale County TX; 0 plants (0 MW) and 1 county (66 MW load); ERCO has 100% of that
+1030,ELECTRA WIND FARM,ERCO,at plant Electra Wind Farm; 1 plant (230 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1031,SOUTH PLAINS WIND PHASE I,ERCO,at plant South Plains Wind Phase I; 1 plant (200 MW) and 1 county (11 MW load); ERCO has 100% of that
+1032,LOCKETT WINDFARM,ERCO,at plant Lockett Windfarm; 1 plant (184 MW) and 1 county (26 MW load); ERCO has 100% of that
+1033,COTTON PLAINS WIND FARM,ERCO,at plant Cotton Plains Wind Farm; 3 plants (261 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1034,COTTLE TX,ERCO,at population center of Cottle County TX; 0 plants (0 MW) and 2 counties (3 MW load); ERCO has 100% of that
+1035,CHOCTAW NATION SOLAR FARM,ERCO,at plant Choctaw Nation Solar Farm; 2 plants (10 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1036,MARIETTA,ERCO,at plant Marietta; 1 plant (3 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1037,WICHITA TX,ERCO,at population center of Wichita County TX; 3 plants (82 MW) and 2 counties (278 MW load); ERCO has 100% of that
+1038,FOARD CITY WIND,ERCO,at plant Foard City Wind; 1 plant (353 MW) and 1 county (2 MW load); ERCO has 100% of that
+1039,PALEO,ERCO,at plant Paleo; 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1040,ROARING SPRINGS LLC,ERCO,"at plant Roaring Springs, Llc; 1 plant (250 MW) and 1 county (2 MW load); ERCO has 100% of that"
+1041,WESTERN TRAIL WIND LLC,ERCO,"at plant Western Trail Wind, Llc; 1 plant (367 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1042,MONTGOMERY RANCH WIND FARM LLC,ERCO,"at plant Montgomery Ranch Wind Farm, Llc; 1 plant (202 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1043,CLAY TX,ERCO,at population center of Clay County TX; 0 plants (0 MW) and 1 county (21 MW load); ERCO has 100% of that
+1044,WAKE WIND ENERGY CENTER,ERCO,at plant Wake Wind Energy Center; 1 plant (257 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1045,DENISON,ERCO,at plant Denison; 1 plant (100 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1046,DICKENS,ERCO,at plant Dickens; 3 plants (450 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1047,TG EAST,ERCO,at plant Tg East; 2 plants (579 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1048,TYLER BLUFF WIND PROJECT LLC,ERCO,"at plant Tyler Bluff Wind Project, Llc; 3 plants (248 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1049,PARIS ENERGY CENTER,ERCO,at plant Paris Energy Center; 2 plants (249 MW) and 1 county (101 MW load); ERCO has 100% of that
+1050,MONTAGUE TX,ERCO,at population center of Montague County TX; 0 plants (0 MW) and 1 county (40 MW load); ERCO has 100% of that
+1051,LAMAR POWER PROJECT,ERCO,at plant Lamar Power Project; 3 plants (1374 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1052,GREEN PASTURES WIND I,ERCO,at plant Green Pastures Wind I; 1 plant (150 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1053,WHITESBORO SOLAR,ERCO,at plant Whitesboro Solar; 2 plants (10 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1054,GRIFFIN TRAIL WIND,ERCO,at plant Griffin Trail Wind; 2 plants (376 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1055,COOKE TX,ERCO,at population center of Cooke County TX; 2 plants (64 MW) and 1 county (84 MW load); ERCO has 100% of that
+1056,RED RIVER TX,ERCO,at population center of Red River County TX; 0 plants (0 MW) and 1 county (23 MW load); ERCO has 100% of that
+1057,RAYBURN ENERGY STATION LLC,ERCO,at plant Rayburn Energy Station Llc; 4 plants (696 MW) and 1 county (274 MW load); ERCO has 100% of that
+1058,SEYMOUR HILLS WIND PROJECT LLC,ERCO,"at plant Seymour Hills Wind Project, Llc; 1 plant (30 MW) and 1 county (7 MW load); ERCO has 100% of that"
+1059,WILDCAT CREEK WIND FARM LLC,ERCO,at plant Wildcat Creek Wind Farm Llc; 1 plant (175 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1060,DICKENS TX,ERCO,at population center of Dickens County TX; 0 plants (0 MW) and 1 county (4 MW load); ERCO has 100% of that
+1061,1370 SHANNON,ERCO,at plant 1370 Shannon; 1 plant (204 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1062,G.S.E. ONE LLC,ERCO,at plant G.S.E. One Llc; 1 plant (83 MW) and 1 county (72 MW load); ERCO has 100% of that
+1063,WHITEWRIGHT SOLAR,ERCO,at plant Whitewright Solar; 1 plant (10 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1064,BOBCAT BLUFF WIND PROJECT LLC,ERCO,at plant Bobcat Bluff Wind Project Llc; 2 plants (229 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1065,DELILAH SOLAR ENERGY II LLC,ERCO,at plant Delilah Solar Energy Ii Llc; 1 plant (310 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1066,ESTONIAN SOLAR PROJECT LLC,ERCO,"at plant Estonian Solar Project, Llc; 1 plant (304 MW) and 1 county (11 MW load); ERCO has 100% of that"
+1067,SAMSON SOLAR ENERGY III LLC,ERCO,at plant Samson Solar Energy Iii Llc; 4 plants (1120 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1068,CONIGLIO SOLAR,ERCO,at plant Coniglio Solar; 1 plant (124 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1069,TRINITY HILLS,ERCO,at plant Trinity Hills; 2 plants (208 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1070,WILLOW SPRINGS WIND FARM,ERCO,at plant Willow Springs Wind Farm; 2 plants (480 MW) and 1 county (7 MW load); ERCO has 100% of that
+1071,TEXAS SOLAR NOVA 1,ERCO,at plant Texas Solar Nova 1; 2 plants (452 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1072,PORTER SOLAR LLC (TX),ERCO,"at plant Porter Solar, Llc (Tx); 2 plants (345 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1073,SAGE DRAW WIND,ERCO,at plant Sage Draw Wind; 1 plant (338 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1074,DELILAH SOLAR ENERGY LLC,ERCO,at plant Delilah Solar Energy Llc; 3 plants (558 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1075,KING CREEK WIND FARM 1 LLC,ERCO,"at plant King Creek Wind Farm 1, Llc; 1 plant (184 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1076,NOBLE SOLAR,ERCO,at plant Noble Solar; 3 plants (628 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1077,KENT TX,ERCO,at population center of Kent County TX; 0 plants (0 MW) and 1 county (2 MW load); ERCO has 100% of that
+1078,BRIGHT ARROW SOLAR LLC,ERCO,"at plant Bright Arrow Solar, Llc; 1 plant (404 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1079,HOPKINS ENERGY LLC,ERCO,at plant Hopkins Energy Llc; 1 plant (250 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1080,CONNOLLY BESS,ERCO,at plant Connolly Bess; 1 plant (125 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1081,SENATE WIND LLC,ERCO,at plant Senate Wind Llc; 1 plant (150 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1082,STAMPEDE SOLAR HYBRID,ERCO,at plant Stampede Solar Hybrid; 1 plant (328 MW) and 1 county (21 MW load); ERCO has 100% of that
+1083,GARZA TX,ERCO,at population center of Garza County TX; 0 plants (0 MW) and 1 county (12 MW load); ERCO has 100% of that
+1084,SPENCER,ERCO,at plant Spencer; 2 plants (124 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1085,INERTIA WIND PROJECT,ERCO,at plant Inertia Wind Project; 2 plants (314 MW) and 1 county (11 MW load); ERCO has 100% of that
+1086,KING CREEK WIND FARM 2 LLC,ERCO,"at plant King Creek Wind Farm 2, Llc; 1 plant (209 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1087,TITUS TX,ERCO,at population center of Titus County TX; 0 plants (0 MW) and 1 county (63 MW load); ERCO has 100% of that
+1088,POWERLANE PLANT,ERCO,at plant Powerlane Plant; 3 plants (127 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1089,AZURE SKY WIND PROJECT LLC HYBRI,ERCO,"at plant Azure Sky Wind Project, Llc Hybrid; 1 plant (470 MW) and 1 county (3 MW load); ERCO has 100% of that"
+1090,WISE TX,ERCO,at population center of Wise County TX; 1 plant (10 MW) and 1 county (139 MW load); ERCO has 100% of that
+1091,TAHOKA WIND,ERCO,at plant Tahoka Wind; 1 plant (300 MW) and 1 county (11 MW load); ERCO has 100% of that
+1092,KEECHI WIND,ERCO,at plant Keechi Wind; 1 plant (110 MW) and 1 county (17 MW load); ERCO has 100% of that
+1093,GRAHAM,ERCO,at plant Graham; 1 plant (634 MW) and 1 county (36 MW load); ERCO has 100% of that
+1094,YOUNG WIND,ERCO,at plant Young Wind; 1 plant (500 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1095,DENTON TX,ERCO,at population center of Denton County TX; 3 plants (6 MW) and 1 county (1830 MW load); ERCO has 100% of that
+1096,COLLIN TX,ERCO,at population center of Collin County TX; 10 plants (24 MW) and 1 county (2149 MW load); ERCO has 100% of that
+1097,JACK COUNTY,ERCO,at plant Jack County; 1 plant (1241 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1098,CARTWHEEL 1 - STORAGE LLC,ERCO,"at plant Cartwheel 1 - Storage, Llc; 1 plant (300 MW) and 1 county (74 MW load); ERCO has 100% of that"
+1099,MORRIS TX,ERCO,at population center of Morris County TX; 0 plants (0 MW) and 1 county (24 MW load); ERCO has 100% of that
+1100,RAY OLINGER,ERCO,at plant Ray Olinger; 4 plants (535 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1101,WISE COUNTY POWER LLC,ERCO,at plant Wise County Power Llc; 1 plant (735 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1102,BARTON CHAPEL WIND FARM,ERCO,at plant Barton Chapel Wind Farm; 1 plant (120 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1103,AZURE SKY SOLAR,ERCO,at plant Azure Sky Solar; 2 plants (416 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1104,CUNNINGHAM STORAGE,ERCO,at plant Cunningham Storage; 2 plants (240 MW) and 1 county (202 MW load); ERCO has 100% of that
+1105,AMADEUS WIND FARM,ERCO,at plant Amadeus Wind Farm; 2 plants (280 MW) and 1 county (3 MW load); ERCO has 100% of that
+1106,BRAZOS WIND FARM,ERCO,at plant Brazos Wind Farm; 2 plants (338 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1107,STEPHENS RANCH WIND ENERGY LLC,ERCO,at plant Stephens Ranch Wind Energy Llc; 2 plants (556 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1108,STATE FARM INSUR SUPPORT CENTER ,ERCO,at plant State Farm Insur Support Center Central; 7 plants (28 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1109,ROCKWALL TX,ERCO,at population center of Rockwall County TX; 0 plants (0 MW) and 1 county (218 MW load); ERCO has 100% of that
+1110,LUMINA SOLAR PROJECT,ERCO,at plant Lumina Solar Project; 3 plants (790 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1111,RAINS TX,ERCO,at population center of Rains County TX; 0 plants (0 MW) and 1 county (25 MW load); ERCO has 100% of that
+1112,LUMINA II SOLAR PROJECT,ERCO,at plant Lumina Ii Solar Project; 1 plant (487 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1113,GOPHER CREEK WIND FARM,ERCO,at plant Gopher Creek Wind Farm; 2 plants (242 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1114,COYOTE WIND LLC,ERCO,at plant Coyote Wind Llc; 1 plant (242 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1115,LAKE HUBBARD,ERCO,at plant Lake Hubbard; 2 plants (916 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1116,ABLES SPRINGS SOLAR & STORAGE,ERCO,at plant Ables Springs Solar & Storage; 1 plant (100 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1117,WAL972,ERCO,at plant Wal972; 10 plants (17 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1118,ANSON SOLAR CENTER LLC,ERCO,"at plant Anson Solar Center, Llc; 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1119,DALLAS TX,ERCO,at population center of Dallas County TX; 3 plants (13 MW) and 1 county (5277 MW load); ERCO has 100% of that
+1120,PARKER TX,ERCO,at population center of Parker County TX; 0 plants (0 MW) and 1 county (299 MW load); ERCO has 100% of that
+1121,PALO PINTO TX,ERCO,at population center of Palo Pinto County TX; 1 plant (10 MW) and 1 county (57 MW load); ERCO has 100% of that
+1122,WOOD TX,ERCO,at population center of Wood County TX; 0 plants (0 MW) and 1 county (91 MW load); ERCO has 100% of that
+1123,JUNO SOLAR PROJECT,ERCO,at plant Juno Solar Project; 1 plant (306 MW) and 1 county (1 MW load); ERCO has 100% of that
+1124,FISHER TX,ERCO,at population center of Fisher County TX; 0 plants (0 MW) and 1 county (7 MW load); ERCO has 100% of that
+1125,HACKBERRY WIND FARM,ERCO,at plant Hackberry Wind Farm; 1 plant (166 MW) and 1 county (6 MW load); ERCO has 100% of that
+1126,TARRANT TX,ERCO,at population center of Tarrant County TX; 8 plants (1262 MW) and 1 county (4262 MW load); ERCO has 100% of that
+1127,FORNEY ENERGY CENTER,ERCO,at plant Forney Energy Center; 2 plants (1772 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1128,STEPHENS TX,ERCO,at population center of Stephens County TX; 0 plants (0 MW) and 1 county (18 MW load); ERCO has 100% of that
+1129,GAINES TX,ERCO,at population center of Gaines County TX; 0 plants (0 MW) and 1 county (44 MW load); ERCO has 100% of that
+1130,LEA NM,ERCO,at population center of Lea County NM; 0 plants (0 MW) and 1 county (1 MW load); ERCO has 100% of that
+1131,MOUNTAIN CREEK,ERCO,at plant Mountain Creek; 5 plants (821 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1132,BORDEN COUNTY BESS,ERCO,at plant Borden County Bess; 3 plants (586 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1133,SCURRY COUNTY WIND LP,ERCO,at plant Scurry County Wind Lp; 4 plants (242 MW) and 1 county (34 MW load); ERCO has 100% of that
+1134,SCURRY COUNTY WIND II,ERCO,at plant Scurry County Wind Ii; 2 plants (177 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1135,LAMESA SOLAR,ERCO,at plant Lamesa Solar; 3 plants (252 MW) and 1 county (25 MW load); ERCO has 100% of that
+1136,JONES TX,ERCO,at population center of Jones County TX; 0 plants (0 MW) and 1 county (40 MW load); ERCO has 100% of that
+1137,KAUFMAN TX,ERCO,at population center of Kaufman County TX; 0 plants (0 MW) and 1 county (293 MW load); ERCO has 100% of that
+1138,R W MILLER,ERCO,at plant R W Miller; 1 plant (521 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1139,LA CASA WIND,ERCO,at plant La Casa Wind; 1 plant (150 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1140,CANYON WIND PROJECT LLC,ERCO,"at plant Canyon Wind Project, Llc; 1 plant (309 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1141,MESQUITE WIND POWER LLC,ERCO,at plant Mesquite Wind Power Llc; 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1142,PYRON WIND FARM LLC HYBRID,ERCO,at plant Pyron Wind Farm Llc Hybrid; 1 plant (259 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1143,VAN ZANDT TX,ERCO,at population center of Van Zandt County TX; 0 plants (0 MW) and 1 county (120 MW load); ERCO has 100% of that
+1144,ANOLE ENERGY STORAGE,ERCO,at plant Anole Energy Storage; 3 plants (441 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1145,POST OAK WIND LLC,ERCO,at plant Post Oak Wind Llc; 2 plants (201 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1146,HIGHPEAK SOLAR 1,ERCO,at plant Highpeak Solar 1; 1 plant (10 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1147,KELLAM SOLAR,ERCO,at plant Kellam Solar; 1 plant (59 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1148,ROSCOE WIND FARM LLC,ERCO,at plant Roscoe Wind Farm Llc; 4 plants (692 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1149,LAPETUS,ERCO,at plant Lapetus; 1 plant (100 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1150,NOLAN TX,ERCO,at population center of Nolan County TX; 1 plant (10 MW) and 1 county (30 MW load); ERCO has 100% of that
+1151,JOHNSON TX,ERCO,at population center of Johnson County TX; 2 plants (279 MW) and 1 county (363 MW load); ERCO has 100% of that
+1152,SEQUOIA 1,ERCO,at plant Sequoia 1; 5 plants (1101 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1153,MIDLOTHIAN ENERGY FACILITY,ERCO,at plant Midlothian Energy Facility; 5 plants (1852 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1154,TRENT WIND FARM,ERCO,at plant Trent Wind Farm; 2 plants (253 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1155,ELLIS TX,ERCO,at population center of Ellis County TX; 0 plants (0 MW) and 1 county (389 MW load); ERCO has 100% of that
+1156,TAYLOR TX,ERCO,at population center of Taylor County TX; 1 plant (1 MW) and 1 county (289 MW load); ERCO has 100% of that
+1157,DECORDOVA STEAM ELECTRIC STATION,ERCO,at plant Decordova Steam Electric Station; 1 plant (534 MW) and 1 county (124 MW load); ERCO has 100% of that
+1158,JUMBO HILL WIND PROJECT,ERCO,at plant Jumbo Hill Wind Project; 1 plant (161 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1159,BUCKTHORN WIND,ERCO,at plant Buckthorn Wind; 2 plants (153 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1160,EASTLAND TX,ERCO,at population center of Eastland County TX; 1 plant (10 MW) and 1 county (36 MW load); ERCO has 100% of that
+1161,SWEETWATER WIND 2 LLC,ERCO,at plant Sweetwater Wind 2 Llc; 3 plants (271 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1162,WOLF HOLLOW II,ERCO,at plant Wolf Hollow Ii; 2 plants (1859 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1163,MORGAN CREEK,ERCO,at plant Morgan Creek; 1 plant (397 MW) and 1 county (18 MW load); ERCO has 100% of that
+1164,SMITH TX,ERCO,at population center of Smith County TX; 0 plants (0 MW) and 1 county (471 MW load); ERCO has 100% of that
+1165,ANDREWS TX,ERCO,at population center of Andrews County TX; 2 plants (15 MW) and 1 county (38 MW load); ERCO has 100% of that
+1166,ENNIS POWER COMPANY LLC,ERCO,at plant Ennis Power Company Llc; 2 plants (494 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1167,BUFFALO GAP 2 WIND FARM,ERCO,at plant Buffalo Gap 2 Wind Farm; 1 plant (232 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1168,SWEETWATER WIND 4 LLC,ERCO,at plant Sweetwater Wind 4 Llc; 1 plant (241 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1169,BUFFALO GAP WIND FARM,ERCO,at plant Buffalo Gap Wind Farm; 3 plants (405 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1170,RANCHLAND WIND PROJECT II,ERCO,at plant Ranchland Wind Project Ii; 3 plants (336 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1171,COMANCHE PEAK,ERCO,at plant Comanche Peak; 2 plants (2405 MW) and 1 county (19 MW load); ERCO has 100% of that
+1172,BMP WIND (TX),ERCO,at plant Bmp Wind (Tx); 1 plant (340 MW) and 1 county (28 MW load); ERCO has 100% of that
+1173,PROSPERO SOLAR,ERCO,at plant Prospero Solar; 3 plants (558 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1174,MARTIN LAKE,ERCO,at plant Martin Lake; 1 plant (2455 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1175,MESQUITE STAR,ERCO,at plant Mesquite Star; 2 plants (588 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1176,HOWARD TX,ERCO,at population center of Howard County TX; 2 plants (290 MW) and 1 county (70 MW load); ERCO has 100% of that
+1177,STANTON WIND ENERGY LLC,ERCO,at plant Stanton Wind Energy Llc; 1 plant (120 MW) and 1 county (11 MW load); ERCO has 100% of that
+1178,TANZANITE STORAGE,ERCO,at plant Tanzanite Storage; 2 plants (268 MW) and 1 county (166 MW load); ERCO has 100% of that
+1179,HORSE HOLLOW WIND ENERGY CENTER,ERCO,at plant Horse Hollow Wind Energy Center; 1 plant (736 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1180,ERATH TX,ERCO,at population center of Erath County TX; 1 plant (10 MW) and 1 county (86 MW load); ERCO has 100% of that
+1181,MARYNEAL WINDPOWER,ERCO,at plant Maryneal Windpower; 2 plants (263 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1182,RUSK TX,ERCO,at population center of Rusk County TX; 0 plants (0 MW) and 1 county (105 MW load); ERCO has 100% of that
+1183,BPL FILES SOLAR,ERCO,at plant Bpl Files Solar; 1 plant (158 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1184,ELBOW CREEK WIND PROJECT LLC,ERCO,at plant Elbow Creek Wind Project Llc; 4 plants (358 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1185,SPS1 DOLLARHIDE,ERCO,at plant Sps1 Dollarhide; 2 plants (20 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1186,TRINIDAD (TX),ERCO,at plant Trinidad (Tx); 2 plants (250 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1187,2W PERMIAN SOLAR PROJECT HYBRID,ERCO,at plant 2W Permian Solar Project Hybrid; 1 plant (460 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1188,HOLSTEIN 1 SOLAR FARM,ERCO,at plant Holstein 1 Solar Farm; 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1189,FENCE POST SOLAR HYBRID PROJECT ,ERCO,"at plant Fence Post Solar Hybrid Project, Llc; 2 plants (307 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1190,ECTOR COUNTY ENERGY CENTER,ERCO,at plant Ector County Energy Center; 3 plants (344 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1191,BRIAR CREEK SOLAR 1,ERCO,at plant Briar Creek Solar 1; 1 plant (127 MW) and 1 county (106 MW load); ERCO has 100% of that
+1192,FOREST CREEK WIND FARM LLC,ERCO,at plant Forest Creek Wind Farm Llc; 1 plant (124 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1193,TENASKA GATEWAY GENERATING STATI,ERCO,at plant Tenaska Gateway Generating Station; 1 plant (826 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1194,MIDLAND TX,ERCO,at population center of Midland County TX; 0 plants (0 MW) and 1 county (343 MW load); ERCO has 100% of that
+1195,HILL TX,ERCO,at population center of Hill County TX; 1 plant (10 MW) and 1 county (72 MW load); ERCO has 100% of that
+1196,NOTREES WINDPOWER HYBRID,ERCO,at plant Notrees Windpower Hybrid; 1 plant (188 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1197,COMANCHE TX,ERCO,at population center of Comanche County TX; 0 plants (0 MW) and 1 county (27 MW load); ERCO has 100% of that
+1198,CAPRICORN RIDGE WIND LLC,ERCO,at plant Capricorn Ridge Wind Llc; 2 plants (878 MW) and 1 county (3 MW load); ERCO has 100% of that
+1199,GOAT WIND LP,ERCO,at plant Goat Wind Lp; 4 plants (296 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1200,STRYKER CREEK,ERCO,at plant Stryker Creek; 1 plant (682 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1201,PANTHER CREEK WIND FARM II,ERCO,at plant Panther Creek Wind Farm Ii; 2 plants (205 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1202,CHEROKEE TX,ERCO,at population center of Cherokee County TX; 0 plants (0 MW) and 1 county (102 MW load); ERCO has 100% of that
+1203,COKE TX,ERCO,at population center of Coke County TX; 0 plants (0 MW) and 1 county (7 MW load); ERCO has 100% of that
+1204,ASH CREEK SOLAR,ERCO,at plant Ash Creek Solar; 4 plants (832 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1205,PISGAH RIDGE SOLAR LLC,ERCO,"at plant Pisgah Ridge Solar, Llc; 1 plant (250 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1206,FREESTONE ENERGY CENTER,ERCO,at plant Freestone Energy Center; 1 plant (1032 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1207,THAD HILL ENERGY CENTER,ERCO,at plant Thad Hill Energy Center; 2 plants (805 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1208,LIMESTONE WIND PROJECT,ERCO,at plant Limestone Wind Project; 1 plant (299 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1209,PHOEBE SOLAR,ERCO,at plant Phoebe Solar; 2 plants (260 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1210,WINKLER TX,ERCO,at population center of Winkler County TX; 0 plants (0 MW) and 1 county (16 MW load); ERCO has 100% of that
+1211,ODESSA-ECTOR POWER PLANT,ERCO,at plant Odessa-Ector Power Plant; 7 plants (1570 MW) and 1 county (334 MW load); ERCO has 100% of that
+1212,NACOGDOCHES POWER,ERCO,at plant Nacogdoches Power; 1 plant (100 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1213,SHELBY TX,ERCO,at population center of Shelby County TX; 0 plants (0 MW) and 1 county (49 MW load); ERCO has 100% of that
+1214,LOGANS GAP WIND LLC,ERCO,at plant Logans Gap Wind Llc; 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1215,BT HICKERSON SOLAR LLC,ERCO,"at plant Bt Hickerson Solar, Llc; 3 plants (386 MW) and 1 county (37 MW load); ERCO has 100% of that"
+1216,HAYHURST TEXAS SOLAR,ERCO,at plant Hayhurst Texas Solar; 3 plants (45 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1217,COLEMAN TX,ERCO,at population center of Coleman County TX; 0 plants (0 MW) and 1 county (16 MW load); ERCO has 100% of that
+1218,RUNNELS TX,ERCO,at population center of Runnels County TX; 0 plants (0 MW) and 1 county (20 MW load); ERCO has 100% of that
+1219,PIONEER HUTT WIND ENERGY,ERCO,at plant Pioneer Hutt Wind Energy; 1 plant (140 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1220,AVIATOR WIND,ERCO,at plant Aviator Wind; 1 plant (525 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1221,ANDERSON TX,ERCO,at population center of Anderson County TX; 0 plants (0 MW) and 1 county (117 MW load); ERCO has 100% of that
+1222,RATTLESNAKE DEN,ERCO,at plant Rattlesnake Den; 3 plants (414 MW) and 1 county (2 MW load); ERCO has 100% of that
+1223,GRIZZLY RIDGE SOLAR,ERCO,at plant Grizzly Ridge Solar; 1 plant (100 MW) and 1 county (17 MW load); ERCO has 100% of that
+1224,BROWN TX,ERCO,at population center of Brown County TX; 0 plants (0 MW) and 1 county (77 MW load); ERCO has 100% of that
+1225,LACY CREEK WIND ENERGY CENTER,ERCO,at plant Lacy Creek Wind Energy Center; 1 plant (301 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1226,SWIFT AIR SOLAR II,ERCO,at plant Swift Air Solar Ii; 3 plants (284 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1227,WACO SOLAR,ERCO,at plant Waco Solar; 2 plants (700 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1228,OBERON IA,ERCO,at plant Oberon Ia; 3 plants (325 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1229,TITAN SOLAR PROJECT,ERCO,at plant Titan Solar Project; 2 plants (447 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1230,FREESTONE TX,ERCO,at population center of Freestone County TX; 1 plant (10 MW) and 1 county (39 MW load); ERCO has 100% of that
+1231,MARKUM SOLAR FARM,ERCO,at plant Markum Solar Farm; 1 plant (161 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1232,FLAT TOP WIND I,ERCO,at plant Flat Top Wind I; 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1233,NACOGDOCHES TX,ERCO,at population center of Nacogdoches County TX; 0 plants (0 MW) and 1 county (131 MW load); ERCO has 100% of that
+1234,LONESTAR,ERCO,at plant Lonestar; 3 plants (30 MW) and 1 county (0 MW load); ERCO has 100% of that
+1235,LIMESTONE TX,ERCO,at population center of Limestone County TX; 0 plants (0 MW) and 1 county (45 MW load); ERCO has 100% of that
+1236,PERMIAN BASIN,ERCO,at plant Permian Basin; 1 plant (320 MW) and 1 county (24 MW load); ERCO has 100% of that
+1237,PRAIRIE HILL WIND PROJECT,ERCO,at plant Prairie Hill Wind Project; 2 plants (600 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1238,IP RADIAN LLC,ERCO,"at plant Ip Radian, Llc; 1 plant (320 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1239,PRIDDY WIND PROJECT,ERCO,at plant Priddy Wind Project; 1 plant (302 MW) and 1 county (9 MW load); ERCO has 100% of that
+1240,MCLENNAN TX,ERCO,at population center of McLennan County TX; 2 plants (11 MW) and 1 county (526 MW load); ERCO has 100% of that
+1241,NORTON SOLAR FARM,ERCO,at plant Norton Solar Farm; 1 plant (125 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1242,ANGELO STORAGE,ERCO,at plant Angelo Storage; 3 plants (495 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1243,ROSELAND SOLAR PROJECT LLC,ERCO,"at plant Roseland Solar Project, Llc; 3 plants (541 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1244,SWOOSE I,ERCO,at plant Swoose I; 1 plant (10 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1245,TOM GREEN TX,ERCO,at population center of Tom Green County TX; 0 plants (0 MW) and 1 county (242 MW load); ERCO has 100% of that
+1246,GALLOWAY 2 SOLAR FARM,ERCO,at plant Galloway 2 Solar Farm; 1 plant (110 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1247,SAN AUGUSTINE TX,ERCO,at population center of San Augustine County TX; 0 plants (0 MW) and 1 county (16 MW load); ERCO has 100% of that
+1248,GALLOWAY 1 SOLAR FARM,ERCO,at plant Galloway 1 Solar Farm; 1 plant (250 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1249,WEST OF THE PECOS SOLAR,ERCO,at plant West Of The Pecos Solar; 4 plants (130 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1250,LIMESTONE,ERCO,at plant Limestone; 1 plant (1688 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1251,EDFR BLUEBONNET,ERCO,at plant Edfr Bluebonnet; 1 plant (10 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1252,AZALEA SPRINGS SOLAR PARK,ERCO,at plant Azalea Springs Solar Park; 1 plant (180 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1253,CASTLE GAP WIND,ERCO,at plant Castle Gap Wind; 1 plant (197 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1254,GOLDTHWAITE WIND ENERGY FACILITY,ERCO,at plant Goldthwaite Wind Energy Facility; 1 plant (150 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1255,RATTLESNAKE POWER LLC,ERCO,"at plant Rattlesnake Power, Llc; 1 plant (160 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1256,RODEO RANCH ENERGY STORAGE,ERCO,at plant Rodeo Ranch Energy Storage; 4 plants (421 MW) and 1 county (30 MW load); ERCO has 100% of that
+1257,BPL CROWN SOLAR LLC,ERCO,at plant Bpl Crown Solar Llc; 3 plants (210 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1258,ANGELINA TX,ERCO,at population center of Angelina County TX; 2 plants (20 MW) and 1 county (174 MW load); ERCO has 100% of that
+1259,HOUSTON TX,ERCO,at population center of Houston County TX; 0 plants (0 MW) and 1 county (45 MW load); ERCO has 100% of that
+1260,LEON TX,ERCO,at population center of Leon County TX; 0 plants (0 MW) and 1 county (32 MW load); ERCO has 100% of that
+1261,MAVERICK CREEK WIND,ERCO,at plant Maverick Creek Wind; 1 plant (492 MW) and 1 county (7 MW load); ERCO has 100% of that
+1262,FALLS TX,ERCO,at population center of Falls County TX; 1 plant (5 MW) and 1 county (34 MW load); ERCO has 100% of that
+1263,DIVER SOLAR LLC,ERCO,"at plant Diver Solar, Llc; 1 plant (225 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1264,HEART OF TEXAS WIND PROJECT,ERCO,at plant Heart Of Texas Wind Project; 1 plant (180 MW) and 1 county (15 MW load); ERCO has 100% of that
+1265,UPTON COUNTY SOLAR,ERCO,at plant Upton County Solar; 6 plants (868 MW) and 1 county (9 MW load); ERCO has 100% of that
+1266,CORYELL TX,ERCO,at population center of Coryell County TX; 1 plant (15 MW) and 1 county (168 MW load); ERCO has 100% of that
+1267,ROADRUNNER LLC HYBRID,ERCO,"at plant Roadrunner, Llc Hybrid; 2 plants (728 MW) and 1 county (7 MW load); ERCO has 100% of that"
+1268,CONCHO VALLEY SOLAR LLC,ERCO,"at plant Concho Valley Solar, Llc; 1 plant (173 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1269,SANTA RITA EAST,ERCO,at plant Santa Rita East; 1 plant (302 MW) and 1 county (3 MW load); ERCO has 100% of that
+1270,FLOWER VALLEY II,ERCO,at plant Flower Valley Ii; 3 plants (121 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1271,SAN SABA TX,ERCO,at population center of San Saba County TX; 0 plants (0 MW) and 1 county (12 MW load); ERCO has 100% of that
+1272,SANTA RITA WIND ENERGY,ERCO,at plant Santa Rita Wind Energy; 2 plants (310 MW) and 1 county (7 MW load); ERCO has 100% of that
+1273,OAK GROVE (TX),ERCO,at plant Oak Grove (Tx); 1 plant (1710 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1274,HIGH LONESOME WIND POWER LLC HYB,ERCO,"at plant High Lonesome Wind Power, Llc Hybrid; 2 plants (722 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1275,TAYGETE ENERGY PROJECT LLC,ERCO,at plant Taygete Energy Project Llc; 2 plants (459 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1276,BIG ELM SOLAR,ERCO,at plant Big Elm Solar; 2 plants (380 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1277,TOYAH POWER STATION,ERCO,at plant Toyah Power Station; 2 plants (20 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1278,CACTUS FLATS WIND ENERGY PROJECT,ERCO,at plant Cactus Flats Wind Energy Project; 1 plant (148 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1279,GREASEWOOD II LLC,ERCO,at plant Greasewood Ii Llc; 1 plant (306 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1280,LAMPASAS TX,ERCO,at population center of Lampasas County TX; 0 plants (0 MW) and 1 county (44 MW load); ERCO has 100% of that
+1281,EMERALD GROVE,ERCO,at plant Emerald Grove; 1 plant (108 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1282,MAJOR OAK POWER,ERCO,at plant Major Oak Power; 2 plants (505 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1283,BELL TX,ERCO,at population center of Bell County TX; 2 plants (2 MW) and 1 county (748 MW load); ERCO has 100% of that
+1284,CULBERSON TX,ERCO,at population center of Culberson County TX; 0 plants (0 MW) and 1 county (4 MW load); ERCO has 100% of that
+1285,TEMPLE POWER STATION,ERCO,at plant Temple Power Station; 5 plants (1595 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1286,LIVE OAK WIND PROJECT,ERCO,at plant Live Oak Wind Project; 2 plants (350 MW) and 1 county (5 MW load); ERCO has 100% of that
+1287,GREASEWOOD SOLAR,ERCO,at plant Greasewood Solar; 1 plant (255 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1288,ORION II SOLAR PROJECT,ERCO,at plant Orion Ii Solar Project; 2 plants (450 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1289,FIVE WELLS SOLAR CENTER - HYBRID,ERCO,at plant Five Wells Solar Center - Hybrid; 2 plants (764 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1290,PEARL SOLAR,ERCO,at plant Pearl Solar; 7 plants (988 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1291,ORION III SOLAR PROJECT,ERCO,at plant Orion Iii Solar Project; 3 plants (500 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1292,RE ROSEROCK,ERCO,at plant Re Roserock; 2 plants (190 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1293,MADISON TX,ERCO,at population center of Madison County TX; 0 plants (0 MW) and 1 county (27 MW load); ERCO has 100% of that
+1294,SHAMROCK WIND,ERCO,at plant Shamrock Wind; 1 plant (324 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1295,ST GALL ENERGY STORAGE II,ERCO,at plant St Gall Energy Storage Ii; 6 plants (379 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1296,DOGFISH BESS,ERCO,at plant Dogfish Bess; 1 plant (75 MW) and 1 county (31 MW load); ERCO has 100% of that
+1297,DESERT SKY,ERCO,at plant Desert Sky; 1 plant (168 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1298,WHITE MESA WIND,ERCO,at plant White Mesa Wind; 1 plant (501 MW) and 1 county (6 MW load); ERCO has 100% of that
+1299,PAVO,ERCO,at plant Pavo; 3 plants (335 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1300,TX11 REPUBLIC ROAD STORAGE,ERCO,at plant Tx11 Republic Road Storage; 1 plant (50 MW) and 1 county (34 MW load); ERCO has 100% of that
+1301,LAMPWICK,ERCO,at plant Lampwick; 1 plant (8 MW) and 1 county (4 MW load); ERCO has 100% of that
+1302,SHERBINO II,ERCO,at plant Sherbino Ii; 1 plant (132 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1303,BUCHANAN DAM (TX),ERCO,at plant Buchanan Dam (Tx); 2 plants (69 MW) and 1 county (43 MW load); ERCO has 100% of that
+1304,NORTH FORK TX,ERCO,at plant North Fork Tx; 1 plant (100 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1305,MILAM TX,ERCO,at population center of Milam County TX; 0 plants (0 MW) and 1 county (50 MW load); ERCO has 100% of that
+1306,BAT CAVE,ERCO,at plant Bat Cave; 2 plants (110 MW) and 1 county (8 MW load); ERCO has 100% of that
+1307,WALKER TX,ERCO,at population center of Walker County TX; 0 plants (0 MW) and 1 county (154 MW load); ERCO has 100% of that
+1308,DANSBY,ERCO,at plant Dansby; 2 plants (214 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1309,BLUE JAY SOLAR I LLC,ERCO,"at plant Blue Jay Solar I, Llc; 1 plant (52 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1310,BURNET TX,ERCO,at population center of Burnet County TX; 0 plants (0 MW) and 1 county (99 MW load); ERCO has 100% of that
+1311,BRAZOS TX,ERCO,at population center of Brazos County TX; 2 plants (64 MW) and 1 county (472 MW load); ERCO has 100% of that
+1312,JEFF DAVIS TX,ERCO,at population center of Jeff Davis County TX; 0 plants (0 MW) and 1 county (4 MW load); ERCO has 100% of that
+1313,RANCHERO WIND FARM LLC,ERCO,at plant Ranchero Wind Farm Llc; 1 plant (300 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1314,TENASKA FRONTIER GENERATION STAT,ERCO,at plant Tenaska Frontier Generation Station; 2 plants (960 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1315,BUCKTHORN WESTEX,ERCO,at plant Buckthorn Westex; 1 plant (154 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1316,STONERIDGE SOLAR LLC,ERCO,"at plant Stoneridge Solar, Llc; 2 plants (250 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1317,SUTTON TX,ERCO,at population center of Sutton County TX; 0 plants (0 MW) and 1 county (7 MW load); ERCO has 100% of that
+1318,WILLIAMSON TX,ERCO,at population center of Williamson County TX; 3 plants (13 MW) and 1 county (1230 MW load); ERCO has 100% of that
+1319,THOMAS C FERGUSON,ERCO,at plant Thomas C Ferguson; 3 plants (610 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1320,HOUSE MOUNTAIN,ERCO,at plant House Mountain; 2 plants (113 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1321,JUNCTION (TX),ERCO,at plant Junction (Tx); 2 plants (20 MW) and 1 county (9 MW load); ERCO has 100% of that
+1322,BURLESON TX,ERCO,at population center of Burleson County TX; 0 plants (0 MW) and 1 county (36 MW load); ERCO has 100% of that
+1323,GRIMES TX,ERCO,at population center of Grimes County TX; 0 plants (0 MW) and 1 county (59 MW load); ERCO has 100% of that
+1324,EAST BLACKLAND SOLAR PROJECT 1,ERCO,at plant East Blackland Solar Project 1; 3 plants (244 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1325,TX12 SILICON HILL STORAGE,ERCO,at plant Tx12 Silicon Hill Storage; 2 plants (101 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1326,MARSHALL FORD,ERCO,at plant Marshall Ford; 2 plants (116 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1327,TRAVIS TX,ERCO,at population center of Travis County TX; 5 plants (131 MW) and 1 county (2605 MW load); ERCO has 100% of that
+1328,DECKER CREEK,ERCO,at plant Decker Creek; 3 plants (215 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1329,LEE TX,ERCO,at population center of Lee County TX; 0 plants (0 MW) and 1 county (35 MW load); ERCO has 100% of that
+1330,GILLESPIE TX,ERCO,at population center of Gillespie County TX; 0 plants (0 MW) and 1 county (54 MW load); ERCO has 100% of that
+1331,MONTGOMERY TX,ERCO,at population center of Montgomery County TX; 4 plants (5 MW) and 1 county (1253 MW load); ERCO has 100% of that
+1332,BREWSTER TX,ERCO,at population center of Brewster County TX; 0 plants (0 MW) and 1 county (19 MW load); ERCO has 100% of that
+1333,SAND HILL,ERCO,at plant Sand Hill; 6 plants (763 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1334,WASHINGTON TX,ERCO,at population center of Washington County TX; 0 plants (0 MW) and 1 county (72 MW load); ERCO has 100% of that
+1335,BLANCO TX,ERCO,at population center of Blanco County TX; 1 plant (2 MW) and 1 county (23 MW load); ERCO has 100% of that
+1336,TERRELL TX,ERCO,at population center of Terrell County TX; 0 plants (0 MW) and 1 county (2 MW load); ERCO has 100% of that
+1337,LIBERTY TX,ERCO,at population center of Liberty County TX; 0 plants (0 MW) and 1 county (185 MW load); ERCO has 100% of that
+1338,BASTROP ENERGY CENTER,ERCO,at plant Bastrop Energy Center; 1 plant (575 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1339,SIM GIDEON,ERCO,at plant Sim Gideon; 2 plants (1117 MW) and 1 county (196 MW load); ERCO has 100% of that
+1340,KERR TX,ERCO,at population center of Kerr County TX; 0 plants (0 MW) and 1 county (106 MW load); ERCO has 100% of that
+1341,WINCHESTER POWER PARK,ERCO,at plant Winchester Power Park; 1 plant (176 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1342,LIBERTY HYBRID SOLAR AND STORAGE,ERCO,at plant Liberty Hybrid Solar And Storage Project; 1 plant (67 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1343,HAYS TX,ERCO,at population center of Hays County TX; 0 plants (0 MW) and 1 county (487 MW load); ERCO has 100% of that
+1344,EDWARDS TX,ERCO,at population center of Edwards County TX; 0 plants (0 MW) and 1 county (3 MW load); ERCO has 100% of that
+1345,PARLIAMENT SOLAR,ERCO,at plant Parliament Solar; 2 plants (481 MW) and 1 county (115 MW load); ERCO has 100% of that
+1346,T H WHARTON,ERCO,at plant T H Wharton; 10 plants (1028 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1347,NEWPP,ERCO,at plant Newpp; 4 plants (34 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1348,FAYETTE POWER PROJECT,ERCO,at plant Fayette Power Project; 1 plant (1615 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1349,BIG STAR SOLAR LLC (HYBRID),ERCO,"at plant Big Star Solar, Llc (Hybrid); 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1350,TIMMERMAN POWER PLANT,ERCO,at plant Timmerman Power Plant; 1 plant (180 MW) and 1 county (93 MW load); ERCO has 100% of that
+1351,CANYON,ERCO,at plant Canyon; 1 plant (6 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1352,FAYETTE TX,ERCO,at population center of Fayette County TX; 0 plants (0 MW) and 1 county (49 MW load); ERCO has 100% of that
+1353,REMY JADE POWER STATION,ERCO,at plant Remy Jade Power Station; 4 plants (573 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1354,SEALY BESS,ERCO,at plant Sealy Bess; 1 plant (200 MW) and 1 county (61 MW load); ERCO has 100% of that
+1355,HEBHOUSTONDISTRIBUTIONCENTER,ERCO,at plant Hebhoustondistributioncenter; 6 plants (26 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1356,PRESIDIO TX,ERCO,at population center of Presidio County TX; 0 plants (0 MW) and 1 county (12 MW load); ERCO has 100% of that
+1357,CHANNELVIEW COGENERATION PLANT,ERCO,at plant Channelview Cogeneration Plant; 4 plants (1428 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1358,KENDALL TX,ERCO,at population center of Kendall County TX; 1 plant (1 MW) and 1 county (89 MW load); ERCO has 100% of that
+1359,GREENS BAYOU,ERCO,at plant Greens Bayou; 3 plants (330 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1360,HARRIS TX,ERCO,at population center of Harris County TX; 3 plants (21 MW) and 1 county (9553 MW load); ERCO has 100% of that
+1361,7V SOLAR RANCH,ERCO,at plant 7V Solar Ranch; 1 plant (240 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1362,CHAMBERS TX,ERCO,at population center of Chambers County TX; 0 plants (0 MW) and 1 county (94 MW load); ERCO has 100% of that
+1363,WAL3226,ERCO,at plant Wal3226; 9 plants (18 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1364,HAYS ENERGY PROJECT,ERCO,at plant Hays Energy Project; 2 plants (934 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1365,COMAL TX,ERCO,at population center of Comal County TX; 0 plants (0 MW) and 1 county (326 MW load); ERCO has 100% of that
+1366,CEDAR BAYOU,ERCO,at plant Cedar Bayou; 10 plants (3333 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1367,ROCKSPRINGS,ERCO,at plant Rocksprings; 2 plants (219 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1368,REAL TX,ERCO,at population center of Real County TX; 1 plant (2 MW) and 1 county (6 MW load); ERCO has 100% of that
+1369,CHANNEL ENERGY CENTER LLC,ERCO,at plant Channel Energy Center Llc; 9 plants (833 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1370,DEER PARK ENERGY CENTER,ERCO,at plant Deer Park Energy Center; 7 plants (2545 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1371,BANDERA TX,ERCO,at population center of Bandera County TX; 0 plants (0 MW) and 1 county (42 MW load); ERCO has 100% of that
+1372,CALLISTO I ENERGY CENTER,ERCO,at plant Callisto I Energy Center; 13 plants (802 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1373,GUADALUPE GENERATING STATION,ERCO,at plant Guadalupe Generating Station; 1 plant (1005 MW) and 1 county (349 MW load); ERCO has 100% of that
+1374,BAYOU COGEN PLANT,ERCO,at plant Bayou Cogen Plant; 5 plants (473 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1375,FORT BEND TX,ERCO,at population center of Fort Bend County TX; 5 plants (20 MW) and 1 county (1661 MW load); ERCO has 100% of that
+1376,EBONY ENERGY STORAGE,ERCO,at plant Ebony Energy Storage; 4 plants (212 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1377,RANCHTOWN,ERCO,at plant Ranchtown; 1 plant (10 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1378,BRYAN SOLAR LLC,ERCO,"at plant Bryan Solar, Llc; 1 plant (10 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1379,RIO NOGALES POWER PROJECT,ERCO,at plant Rio Nogales Power Project; 5 plants (1010 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1380,BRAZOS BEND BESS LLC,ERCO,"at plant Brazos Bend Bess, Llc; 2 plants (101 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1381,FORT BEND SOLAR LLC,ERCO,at plant Fort Bend Solar Llc; 3 plants (260 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1382,SKY GLOBAL POWER ONE,ERCO,at plant Sky Global Power One; 1 plant (50 MW) and 1 county (42 MW load); ERCO has 100% of that
+1383,BACLIFF,ERCO,at plant Bacliff; 3 plants (545 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1384,BEXAR TX,ERCO,at population center of Bexar County TX; 2 plants (15 MW) and 1 county (4057 MW load); ERCO has 100% of that
+1385,W A PARISH,ERCO,at plant W A Parish; 5 plants (4038 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1386,GONZALES TX,ERCO,at population center of Gonzales County TX; 0 plants (0 MW) and 1 county (40 MW load); ERCO has 100% of that
+1387,LIBRA STORAGE,ERCO,at plant Libra Storage; 1 plant (201 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1388,SMT IRONMAN BATTERY STORAGE PLAN,ERCO,at plant Smt Ironman Battery Storage Plant; 8 plants (519 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1389,BERNARD CREEK SOLAR,ERCO,at plant Bernard Creek Solar; 1 plant (230 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1390,AMISTAD DAM & POWER,ERCO,at plant Amistad Dam & Power; 1 plant (58 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1391,GALVESTON TX,ERCO,at population center of Galveston County TX; 6 plants (477 MW) and 1 county (708 MW load); ERCO has 100% of that
+1392,LAVACA TX,ERCO,at population center of Lavaca County TX; 0 plants (0 MW) and 1 county (41 MW load); ERCO has 100% of that
+1393,CUTLASS SOLAR II,ERCO,at plant Cutlass Solar Ii; 3 plants (541 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1394,VAL VERDE TX,ERCO,at population center of Val Verde County TX; 2 plants (11 MW) and 1 county (96 MW load); ERCO has 100% of that
+1395,GREEN POWER 2,ERCO,at plant Green Power 2; 9 plants (1216 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1396,BRAZORIA TX,ERCO,at population center of Brazoria County TX; 1 plant (357 MW) and 1 county (751 MW load); ERCO has 100% of that
+1397,LEON CREEK,ERCO,at plant Leon Creek; 4 plants (201 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1398,ZIER SOLAR,ERCO,at plant Zier Solar; 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1399,OLD 300 SOLAR CENTER LLC,ERCO,"at plant Old 300 Solar Center, Llc; 1 plant (430 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1400,OCI ALAMO 4 LLC,ERCO,"at plant Oci Alamo 4, Llc; 1 plant (40 MW) and 1 county (6 MW load); ERCO has 100% of that"
+1401,MEDINA TX,ERCO,at population center of Medina County TX; 0 plants (0 MW) and 1 county (102 MW load); ERCO has 100% of that
+1402,J K SPRUCE,ERCO,at plant J K Spruce; 5 plants (2232 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1403,AP SUNRAY LLC,ERCO,at plant Ap Sunray Llc; 1 plant (204 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1404,COLORADO BEND II,ERCO,at plant Colorado Bend Ii; 3 plants (1761 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1405,LONGBOW BESS LLC,ERCO,"at plant Longbow Bess, Llc; 3 plants (264 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1406,WHARTON TX,ERCO,at population center of Wharton County TX; 0 plants (0 MW) and 1 county (84 MW load); ERCO has 100% of that
+1407,ARTHUR VON ROSENBERG,ERCO,at plant Arthur Von Rosenberg; 6 plants (786 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1408,WAGYU,ERCO,at plant Wagyu; 3 plants (440 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1409,ANACACHO WIND FARM LLC,ERCO,"at plant Anacacho Wind Farm, Llc; 1 plant (100 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1410,WILSON TX,ERCO,at population center of Wilson County TX; 7 plants (7 MW) and 1 county (100 MW load); ERCO has 100% of that
+1411,POWER ISLAND,ERCO,at plant Power Island; 2 plants (158 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1412,MARK ONE POWER STATION,ERCO,at plant Mark One Power Station; 4 plants (479 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1413,OCI ALAMO 5 LLC,ERCO,at plant Oci Alamo 5 Llc; 1 plant (100 MW) and 1 county (50 MW load); ERCO has 100% of that
+1414,GULFSTAR POWER LLC,ERCO,"at plant Gulfstar Power, Llc; 4 plants (588 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1415,BRAZORIA COUNTY SOLAR PROJECT (D,ERCO,at plant Brazoria County Solar Project (Danciger); 4 plants (360 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1416,RED TAILED HAWK SOLAR LLC,ERCO,at plant Red Tailed Hawk Solar Llc; 1 plant (360 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1417,AKTINA SOLAR,ERCO,at plant Aktina Solar; 1 plant (500 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1418,GANADO SOLAR,ERCO,at plant Ganado Solar; 1 plant (221 MW) and 1 county (30 MW load); ERCO has 100% of that
+1419,DEWITT TX,ERCO,at population center of DeWitt County TX; 0 plants (0 MW) and 1 county (40 MW load); ERCO has 100% of that
+1420,PRAIRIE SWITCH WIND LLC,ERCO,at plant Prairie Switch Wind Llc; 2 plants (173 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1421,SWEENY COGEN FACILITY,ERCO,at plant Sweeny Cogen Facility; 4 plants (506 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1422,ATASCOSA TX,ERCO,at population center of Atascosa County TX; 0 plants (0 MW) and 1 county (99 MW load); ERCO has 100% of that
+1423,FREEPORT ENERGY CENTER,ERCO,at plant Freeport Energy Center; 6 plants (1084 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1424,SUNSET RIDGE ENERGY CENTER LLC,ERCO,"at plant Sunset Ridge Energy Center, Llc; 4 plants (544 MW) and 1 county (37 MW load); ERCO has 100% of that"
+1425,ORIANA SOLAR LLC,ERCO,at plant Oriana Solar Llc; 2 plants (182 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1426,PEYTON CREEK WIND FARM II,ERCO,at plant Peyton Creek Wind Farm Ii; 4 plants (405 MW) and 1 county (73 MW load); ERCO has 100% of that
+1427,SAM RAYBURN,ERCO,at plant Sam Rayburn; 1 plant (185 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1428,KARNES TX,ERCO,at population center of Karnes County TX; 1 plant (10 MW) and 1 county (30 MW load); ERCO has 100% of that
+1429,SOUTH TEXAS PROJECT,ERCO,at plant South Texas Project; 2 plants (2590 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1430,VICTORIA,ERCO,at plant Victoria; 5 plants (388 MW) and 1 county (184 MW load); ERCO has 100% of that
+1431,ZAVALA TX,ERCO,at population center of Zavala County TX; 0 plants (0 MW) and 1 county (20 MW load); ERCO has 100% of that
+1432,COLETO CREEK,ERCO,at plant Coleto Creek; 1 plant (655 MW) and 1 county (14 MW load); ERCO has 100% of that
+1433,MAVERICK TX,ERCO,at population center of Maverick County TX; 4 plants (130 MW) and 1 county (117 MW load); ERCO has 100% of that
+1434,SAN MIGUEL,ERCO,at plant San Miguel; 1 plant (391 MW) and 1 county (1 MW load); ERCO has 100% of that
+1435,TRES PORT POWER LLC,ERCO,"at plant Tres Port Power, Llc; 3 plants (247 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1436,FORMOSA UTILITY VENTURE LTD,ERCO,at plant Formosa Utility Venture Ltd; 4 plants (1396 MW) and 1 county (41 MW load); ERCO has 100% of that
+1437,HELENA WIND,ERCO,at plant Helena Wind; 2 plants (518 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1438,UNION CARBIDE SEADRIFT COGEN,ERCO,at plant Union Carbide Seadrift Cogen; 4 plants (203 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1439,SHAKES SOLAR,ERCO,at plant Shakes Solar; 3 plants (220 MW) and 1 county (17 MW load); ERCO has 100% of that
+1440,PEREGRINE SOLAR,ERCO,at plant Peregrine Solar; 1 plant (300 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1441,BEE TX,ERCO,at population center of Bee County TX; 1 plant (51 MW) and 1 county (63 MW load); ERCO has 100% of that
+1442,LA SALLE TX,ERCO,at population center of La Salle County TX; 0 plants (0 MW) and 1 county (13 MW load); ERCO has 100% of that
+1443,LIVE OAK TX,ERCO,at population center of Live Oak County TX; 0 plants (0 MW) and 1 county (23 MW load); ERCO has 100% of that
+1444,REFUGIO TX,ERCO,at population center of Refugio County TX; 0 plants (0 MW) and 1 county (14 MW load); ERCO has 100% of that
+1445,BLACKJACK CREEK WIND FARM,ERCO,at plant Blackjack Creek Wind Farm; 2 plants (460 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1446,KARANKAWA WIND LLC,ERCO,at plant Karankawa Wind Llc; 2 plants (317 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1447,HOLCOMB (TX),ERCO,at plant Holcomb (Tx); 1 plant (10 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1448,ARANSAS TX,ERCO,at population center of Aransas County TX; 0 plants (0 MW) and 1 county (48 MW load); ERCO has 100% of that
+1449,PAPALOTE CREEK II LLC,ERCO,at plant Papalote Creek Ii Llc; 3 plants (513 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1450,EL ALGODON ALTO WIND FARM LLC,ERCO,"at plant El Algodon Alto Wind Farm, Llc; 1 plant (200 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1451,PAPALOTE CREEK I LLC,ERCO,at plant Papalote Creek I Llc; 2 plants (190 MW) and 1 county (139 MW load); ERCO has 100% of that
+1452,ORANGE GROVE,ERCO,at plant Orange Grove; 1 plant (131 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1453,INGLESIDE COGENERATION,ERCO,at plant Ingleside Cogeneration; 3 plants (836 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1454,HECATE ENERGY OUTPOST SOLAR LLC,ERCO,at plant Hecate Energy Outpost Solar Llc; 1 plant (515 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1455,NUECES BAY,ERCO,at plant Nueces Bay; 3 plants (1142 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1456,CARINA,ERCO,at plant Carina; 6 plants (328 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1457,JIM WELLS TX,ERCO,at population center of Jim Wells County TX; 1 plant (1 MW) and 1 county (79 MW load); ERCO has 100% of that
+1458,DUVAL TX,ERCO,at population center of Duval County TX; 0 plants (0 MW) and 1 county (20 MW load); ERCO has 100% of that
+1459,NUECES TX,ERCO,at population center of Nueces County TX; 0 plants (0 MW) and 1 county (713 MW load); ERCO has 100% of that
+1460,GUAJILLO ENERGY STORAGE,ERCO,at plant Guajillo Energy Storage; 3 plants (550 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1461,BARNEY M DAVIS,ERCO,at plant Barney M Davis; 3 plants (928 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1462,CHAPMAN RANCH WIND I,ERCO,at plant Chapman Ranch Wind I; 1 plant (236 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1463,PATRIOT WIND FARM,ERCO,at plant Patriot Wind Farm; 1 plant (226 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1464,CEDRO HILL WIND LLC,ERCO,at plant Cedro Hill Wind Llc; 2 plants (600 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1465,WEBB TX,ERCO,at population center of Webb County TX; 4 plants (181 MW) and 1 county (539 MW load); ERCO has 100% of that
+1466,KLEBERG TX,ERCO,at population center of Kleberg County TX; 1 plant (32 MW) and 1 county (63 MW load); ERCO has 100% of that
+1467,JAVELINA WIND ENERGY II LLC,ERCO,"at plant Javelina Wind Energy Ii, Llc; 3 plants (302 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1468,JAVELINA WIND ENERGY LLC,ERCO,"at plant Javelina Wind Energy, Llc; 1 plant (250 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1469,JIM HOGG TX,ERCO,at population center of Jim Hogg County TX; 0 plants (0 MW) and 1 county (10 MW load); ERCO has 100% of that
+1470,REGIS FALFURRIAS,ERCO,at plant Regis Falfurrias; 2 plants (20 MW) and 1 county (14 MW load); ERCO has 100% of that
+1471,SENDERO,ERCO,at plant Sendero; 1 plant (78 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1472,PENASCAL II WIND PROJECT LLC,ERCO,at plant Penascal Ii Wind Project Llc; 2 plants (390 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1473,RELOJ DEL SOL WIND FARM,ERCO,at plant Reloj Del Sol Wind Farm; 1 plant (209 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1474,PENASCAL WIND POWER LLC,ERCO,at plant Penascal Wind Power Llc; 1 plant (202 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1475,PATTERN GULF WIND,ERCO,at plant Pattern Gulf Wind; 2 plants (484 MW) and 1 county (1 MW load); ERCO has 100% of that
+1476,ZAPATA TX,ERCO,at population center of Zapata County TX; 1 plant (20 MW) and 1 county (28 MW load); ERCO has 100% of that
+1477,ALEXIS SOLAR LLC,ERCO,"at plant Alexis Solar, Llc; 1 plant (10 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1478,RIO BRAVO WINDPOWER LLC,ERCO,"at plant Rio Bravo Windpower, Llc; 3 plants (449 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1479,MESTENO,ERCO,at plant Mesteno; 2 plants (212 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1480,STARR SOLAR RANCH,ERCO,at plant Starr Solar Ranch; 2 plants (166 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1481,BRUENNINGS BREEZE WIND FARM,ERCO,at plant Bruennings Breeze Wind Farm; 3 plants (732 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1482,MONTE CRISTO 1,ERCO,at plant Monte Cristo 1; 2 plants (458 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1483,ANEMOI ENERGY STORAGE,ERCO,at plant Anemoi Energy Storage; 4 plants (610 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1484,LOS VIENTOS WINDPOWER IV,ERCO,at plant Los Vientos Windpower Iv; 5 plants (430 MW) and 1 county (133 MW load); ERCO has 100% of that
+1485,WEST RAYMOND WIND FARM LLC,ERCO,at plant West Raymond Wind Farm Llc; 2 plants (250 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1486,LAS MAJADAS WIND FARM,ERCO,at plant Las Majadas Wind Farm; 2 plants (473 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1487,RAYMOND WIND FARM LLC,ERCO,"at plant Raymond Wind Farm, Llc; 1 plant (200 MW) and 1 county (41 MW load); ERCO has 100% of that"
+1488,LOS VIENTOS WIND 1B,ERCO,at plant Los Vientos Wind 1B; 1 plant (202 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1489,MAGIC VALLEY GENERATING STATION,ERCO,at plant Magic Valley Generating Station; 3 plants (1172 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1490,LA CHALUPA LLC,ERCO,"at plant La Chalupa, Llc; 2 plants (343 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1491,HIDALGO TX,ERCO,at population center of Hidalgo County TX; 7 plants (85 MW) and 1 county (1758 MW load); ERCO has 100% of that
+1492,SANTA ROSA,ERCO,at plant Santa Rosa; 5 plants (45 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1493,FRONTERA ENERGY CENTER,ERCO,at plant Frontera Energy Center; 5 plants (564 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1494,CAMERON WIND 1 LLC,ERCO,at plant Cameron Wind 1 Llc; 1 plant (181 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1495,IGNACIO GRID ENERGY STORAGE SYST,ERCO,at plant Ignacio Grid Energy Storage System; 4 plants (220 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1496,SAN ROMAN WIND I LLC,ERCO,"at plant San Roman Wind I, Llc; 1 plant (95 MW) and 0 counties (0 MW load); ERCO has 100% of that"
+1497,GREAT KISKADEE STORAGE,ERCO,at plant Great Kiskadee Storage; 2 plants (108 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1498,NEBULA SOLAR,ERCO,at plant Nebula Solar; 3 plants (188 MW) and 0 counties (0 MW load); ERCO has 100% of that
+1499,CAMERON TX,ERCO,at population center of Cameron County TX; 2 plants (18 MW) and 1 county (850 MW load); ERCO has 100% of that
+1500,SILAS RAY,ERCO,at plant Silas Ray; 2 plants (113 MW) and 0 counties (0 MW load); ERCO has 100% of that
