@@ -1,0 +1,16 @@
+type,c2,c1,c0,basis
+B,0.2*c1/(2*Pmax),11.5,0,"biomass and waste: fossil steam O&M 11.50 $/MWh, no fuel cost"
+BA,0,0.0,0,battery: no fuel cost (storage table)
+C,0.2*c1/(2*Pmax),35.797,0,"coal steam: 10,040 Btu/kWh x $2.42/MMBtu + fossil steam O&M 11.50 $/MWh"
+CC,0.2*c1/(2*Pmax),32.61,0,"gas combined cycle: 7,535 Btu/kWh x $3.85/MMBtu + gas turbine O&M 3.60 $/MWh"
+CT,0.2*c1/(2*Pmax),45.854,0,"gas turbine: 10,975 Btu/kWh x $3.85/MMBtu + gas turbine O&M 3.60 $/MWh"
+GE,0,0.0,0,geothermal: no fuel cost
+H,0,0.0,0,hydro: no fuel cost
+IC,0.2*c1/(2*Pmax),37.684,0,"gas internal combustion: 8,853 Btu/kWh x $3.85/MMBtu + gas turbine O&M 3.60 $/MWh"
+N,0.2*c1/(2*Pmax),23.88,0,nuclear: fuel 6.64 $/MWh + O&M 17.24 $/MWh
+O,0.2*c1/(2*Pmax),189.207,0,"petroleum: 13,145 Btu/kWh x $14.12/MMBtu + gas turbine O&M 3.60 $/MWh"
+PS,0,0.0,0,pumped storage: no fuel cost (storage table)
+S,0,0.0,0,solar: no fuel cost
+ST,0.2*c1/(2*Pmax),51.128,0,"gas steam: 10,293 Btu/kWh x $3.85/MMBtu + fossil steam O&M 11.50 $/MWh"
+W,0,0.0,0,wind: no fuel cost
+X,0.2*c1/(2*Pmax),45.854,0,other: priced as gas turbine

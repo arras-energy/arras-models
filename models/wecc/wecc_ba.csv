@@ -1,0 +1,750 @@
+BUS_I,NAME,BA,NOTE
+1001,KETTLE FALLS GENERATING STATION,AVA,at plant Kettle Falls Generating Station; 2 plants (58 MW) and 11 tracts (43 MW load); AVA has 100% of that
+1002,BONNER ID,AVA,at population center of census tract 16017950500 in Bonner County ID; 1 plant (42 MW) and 16 tracts (78 MW load); AVA has 56% of that
+1003,CABINET GORGE,AVA,at plant Cabinet Gorge; 1 plant (255 MW) and 2 tracts (6 MW load); AVA has 100% of that
+1004,SPOKANE WA,AVA,at population center of census tract 53063010304 in Spokane County WA; 0 plants (0 MW) and 9 tracts (49 MW load); AVA has 100% of that
+1005,NOXON RAPIDS,AVA,at plant Noxon Rapids; 1 plant (581 MW) and 1 tract (3 MW load); AVA has 100% of that
+1006,LONG LAKE,AVA,at plant Long Lake; 2 plants (133 MW) and 6 tracts (25 MW load); AVA has 100% of that
+1007,RATHDRUM POWER LLC,AVA,at plant Rathdrum Power Llc; 3 plants (353 MW) and 39 tracts (286 MW load); AVA has 100% of that
+1008,SPOKANE WA 2,AVA,at population center of census tract 53063001900 in Spokane County WA; 6 plants (135 MW) and 90 tracts (484 MW load); AVA has 100% of that
+1009,SPOKANE WA 3,AVA,at population center of census tract 53063012901 in Spokane County WA; 2 plants (28 MW) and 33 tracts (194 MW load); AVA has 100% of that
+1010,SHOSHONE ID,AVA,at population center of census tract 16079960200 in Shoshone County ID; 0 plants (0 MW) and 6 tracts (41 MW load); AVA has 100% of that
+1011,SUMMER FALLS POWER PLANT,AVA,at plant Summer Falls Power Plant; 2 plants (119 MW) and 1 tract (6 MW load); AVA has 100% of that
+1012,PALOUSE,AVA,at plant Palouse; 1 plant (105 MW) and 3 tracts (14 MW load); AVA has 100% of that
+1013,GRANT WA,AVA,at population center of census tract 53025010904 in Grant County WA; 0 plants (0 MW) and 14 tracts (85 MW load); AVA has 91% of that
+1014,RATTLESNAKE FLAT,AVA,at plant Rattlesnake Flat; 2 plants (163 MW) and 3 tracts (10 MW load); AVA has 97% of that
+1015,LATAH ID,AVA,at population center of census tract 16057005200 in Latah County ID; 2 plants (5 MW) and 17 tracts (112 MW load); AVA has 100% of that
+1016,CLEARWATER PAPER IPP LEWISTON,AVA,at plant Clearwater Paper Ipp Lewiston; 1 plant (49 MW) and 7 tracts (47 MW load); AVA has 100% of that
+1017,ASOTIN WA,AVA,at population center of census tract 53003960600 in Asotin County WA; 0 plants (0 MW) and 9 tracts (52 MW load); AVA has 100% of that
+1018,IDAHO ID,AVA,at population center of census tract 16049960202 in Idaho County ID; 0 plants (0 MW) and 6 tracts (28 MW load); AVA has 100% of that
+2001,BIG HORN WIND PROJECT,AVRN,at plant Big Horn Wind Project; 6 plants (853 MW) and 0 tracts (0 MW load); AVRN has 64% of that
+2002,BAKEOVEN SOLAR,AVRN,at plant Bakeoven Solar; 2 plants (212 MW) and 2 tracts (10 MW load); AVRN has 97% of that
+2003,KLAMATH COGENERATION PLANT,AVRN,at plant Klamath Cogeneration Plant; 14 plants (640 MW) and 18 tracts (100 MW load); AVRN has 80% of that
+3001,FOUR CORNERS,AZPS,at plant Four Corners; 1 plant (1540 MW) and 3 tracts (9 MW load); AZPS has 99% of that
+3002,PERRIN RANCH WIND LLC,AZPS,at plant Perrin Ranch Wind Llc; 1 plant (99 MW) and 3 tracts (13 MW load); AZPS has 100% of that
+3003,NAVAJO AZ,AZPS,at population center of census tract 04017940015 in Navajo County AZ; 0 plants (0 MW) and 3 tracts (14 MW load); AZPS has 100% of that
+3004,COCONINO AZ,AZPS,at population center of census tract 04005000800 in Coconino County AZ; 0 plants (0 MW) and 21 tracts (141 MW load); AZPS has 100% of that
+3005,NAVAJO AZ 2,AZPS,at population center of census tract 04017960400 in Navajo County AZ; 0 plants (0 MW) and 3 tracts (17 MW load); AZPS has 100% of that
+3006,COCONINO AZ 2,AZPS,at population center of census tract 04005001601 in Coconino County AZ; 0 plants (0 MW) and 9 tracts (32 MW load); AZPS has 100% of that
+3007,CHINO VALLEY SOLAR,AZPS,at plant Chino Valley Solar; 3 plants (52 MW) and 8 tracts (40 MW load); AZPS has 100% of that
+3008,YAVAPAI AZ,AZPS,at population center of census tract 04025002002 in Yavapai County AZ; 0 plants (0 MW) and 14 tracts (81 MW load); AZPS has 100% of that
+3009,CHEVELON BUTTE WIND FARM,AZPS,at plant Chevelon Butte Wind Farm; 2 plants (454 MW) and 2 tracts (5 MW load); AZPS has 100% of that
+3010,POSEIDON WIND LLC,AZPS,"at plant Poseidon Wind, Llc; 3 plants (150 MW) and 6 tracts (29 MW load); AZPS has 65% of that"
+3011,RE BAGDAD SOLAR I LLC,AZPS,at plant Re Bagdad Solar I Llc; 1 plant (15 MW) and 1 tract (3 MW load); AZPS has 100% of that
+3012,YAVAPAI AZ 2,AZPS,at population center of census tract 04025000501 in Yavapai County AZ; 0 plants (0 MW) and 40 tracts (186 MW load); AZPS has 100% of that
+3013,NAVAJO AZ 3,AZPS,at population center of census tract 04017961702 in Navajo County AZ; 0 plants (0 MW) and 13 tracts (44 MW load); AZPS has 100% of that
+3014,MARICOPA AZ,AZPS,at population center of census tract 04013040502 in Maricopa County AZ; 0 plants (0 MW) and 4 tracts (24 MW load); AZPS has 100% of that
+3015,NAVAJO AZ 4,AZPS,at population center of census tract 04017940301 in Navajo County AZ; 0 plants (0 MW) and 4 tracts (20 MW load); AZPS has 100% of that
+3016,SCATTER WASH 1,AZPS,at plant Scatter Wash 1; 2 plants (255 MW) and 75 tracts (499 MW load); AZPS has 100% of that
+3017,MARICOPA AZ 2,AZPS,at population center of census tract 04013613602 in Maricopa County AZ; 3 plants (246 MW) and 47 tracts (306 MW load); AZPS has 93% of that
+3018,MARICOPA AZ 3,AZPS,at population center of census tract 04013061028 in Maricopa County AZ; 1 plant (3 MW) and 47 tracts (338 MW load); AZPS has 100% of that
+3019,MARICOPA AZ 4,AZPS,at population center of census tract 04013103219 in Maricopa County AZ; 2 plants (2 MW) and 94 tracts (577 MW load); AZPS has 99% of that
+3020,HARQUAHALA GENERATING PROJECT,AZPS,at plant Harquahala Generating Project; 5 plants (2108 MW) and 0 tracts (0 MW load); AZPS has 51% of that
+3021,WEST PHOENIX,AZPS,at plant West Phoenix; 4 plants (935 MW) and 129 tracts (763 MW load); AZPS has 78% of that
+3022,MARICOPA AZ 5,AZPS,at population center of census tract 04013061050 in Maricopa County AZ; 5 plants (86 MW) and 34 tracts (256 MW load); AZPS has 100% of that
+3023,OCOTILLO,AZPS,at plant Ocotillo; 4 plants (635 MW) and 81 tracts (492 MW load); AZPS has 100% of that
+3024,MARICOPA AZ 6,AZPS,at population center of census tract 04013421901 in Maricopa County AZ; 2 plants (92 MW) and 72 tracts (448 MW load); AZPS has 61% of that
+3025,BOX CANYON (AZ),AZPS,at plant Box Canyon (Az); 2 plants (350 MW) and 11 tracts (68 MW load); AZPS has 72% of that
+3026,PINAL AZ,AZPS,at population center of census tract 04021001717 in Pinal County AZ; 0 plants (0 MW) and 14 tracts (99 MW load); AZPS has 95% of that
+3027,SOLANA GENERATING STATION,AZPS,at plant Solana Generating Station; 2 plants (348 MW) and 0 tracts (0 MW load); AZPS has 100% of that
+3028,YUCCA,AZPS,at plant Yucca; 2 plants (370 MW) and 27 tracts (131 MW load); AZPS has 100% of that
+3029,YUMA SOLAR + STORAGE,AZPS,at plant Yuma Solar + Storage; 3 plants (215 MW) and 25 tracts (84 MW load); AZPS has 100% of that
+3030,YUMA AZ,AZPS,at population center of census tract 04027011408 in Yuma County AZ; 0 plants (0 MW) and 13 tracts (83 MW load); AZPS has 85% of that
+3031,SERRANO,AZPS,at plant Serrano; 3 plants (638 MW) and 4 tracts (26 MW load); AZPS has 99% of that
+3032,PIMA AZ,AZPS,at population center of census tract 04019005200 in Pima County AZ; 1 plant (4 MW) and 2 tracts (5 MW load); AZPS has 99% of that
+4001,SHASTA,BANC,at plant Shasta; 5 plants (1215 MW) and 14 tracts (31 MW load); BANC has 99% of that
+4002,REDDING POWER,BANC,at plant Redding Power; 7 plants (391 MW) and 36 tracts (98 MW load); BANC has 74% of that
+4003,SUTTER ENERGY CENTER,BANC,at plant Sutter Energy Center; 4 plants (596 MW) and 8 tracts (28 MW load); BANC has 85% of that
+4004,EL DORADO CA,BANC,at population center of census tract 06017030301 in El Dorado County CA; 0 plants (0 MW) and 19 tracts (30 MW load); BANC has 91% of that
+4005,JAYBIRD,BANC,at plant Jaybird; 10 plants (715 MW) and 3 tracts (9 MW load); BANC has 65% of that
+4006,ROSEVILLE ENERGY PARK,BANC,at plant Roseville Energy Park; 8 plants (309 MW) and 62 tracts (207 MW load); BANC has 64% of that
+4007,WHITE ROCK/SLAB CREEK,BANC,at plant White Rock/Slab Creek; 4 plants (255 MW) and 18 tracts (46 MW load); BANC has 81% of that
+4008,FOLSOM,BANC,at plant Folsom; 12 plants (255 MW) and 77 tracts (257 MW load); BANC has 90% of that
+4009,SACRAMENTO CA,BANC,at population center of census tract 06067006204 in Sacramento County CA; 15 plants (116 MW) and 172 tracts (503 MW load); BANC has 99% of that
+4010,SACRAMENTO CA 2,BANC,at population center of census tract 06067004904 in Sacramento County CA; 17 plants (525 MW) and 131 tracts (418 MW load); BANC has 100% of that
+4011,COSUMNES POWER PLANT,BANC,at plant Cosumnes Power Plant; 21 plants (843 MW) and 16 tracts (47 MW load); BANC has 97% of that
+4012,NEW MELONES,BANC,at plant New Melones; 8 plants (447 MW) and 10 tracts (24 MW load); BANC has 81% of that
+4013,STANISLAUS CA,BANC,at population center of census tract 06099001800 in Stanislaus County CA; 5 plants (536 MW) and 78 tracts (269 MW load); BANC has 68% of that
+5001,LINCOLN MT,BPAT,at population center of census tract 30053000401 in Lincoln County MT; 0 plants (0 MW) and 2 tracts (10 MW load); BPAT has 100% of that
+5002,BOUNDARY ID,BPAT,at population center of census tract 16021970100 in Boundary County ID; 2 plants (24 MW) and 4 tracts (31 MW load); BPAT has 100% of that
+5003,OKANOGAN WA,BPAT,at population center of census tract 53047970601 in Okanogan County WA; 0 plants (0 MW) and 10 tracts (41 MW load); BPAT has 91% of that
+5004,LIBBY,BPAT,at plant Libby; 1 plant (420 MW) and 3 tracts (15 MW load); BPAT has 100% of that
+5005,HUNGRY HORSE,BPAT,at plant Hungry Horse; 2 plants (431 MW) and 4 tracts (24 MW load); BPAT has 100% of that
+5006,FLATHEAD MT,BPAT,at population center of census tract 30029001102 in Flathead County MT; 2 plants (8 MW) and 30 tracts (144 MW load); BPAT has 97% of that
+5007,CLALLAM WA,BPAT,at population center of census tract 53009001400 in Clallam County WA; 0 plants (0 MW) and 20 tracts (87 MW load); BPAT has 86% of that
+5008,SNOHOMISH WA,BPAT,at population center of census tract 53061052904 in Snohomish County WA; 1 plant (2 MW) and 56 tracts (349 MW load); BPAT has 85% of that
+5009,CHIEF JOSEPH,BPAT,at plant Chief Joseph; 1 plant (1744 MW) and 2 tracts (10 MW load); BPAT has 100% of that
+5010,GRAND COULEE,BPAT,at plant Grand Coulee; 1 plant (7079 MW) and 3 tracts (12 MW load); BPAT has 100% of that
+5011,H M JACKSON,BPAT,at plant H M Jackson; 2 plants (104 MW) and 12 tracts (76 MW load); BPAT has 100% of that
+5012,SNOHOMISH WA 2,BPAT,at population center of census tract 53061051928 in Snohomish County WA; 0 plants (0 MW) and 122 tracts (793 MW load); BPAT has 69% of that
+5013,PIERCE WA,BPAT,at population center of census tract 53053072503 in Pierce County WA; 0 plants (0 MW) and 25 tracts (153 MW load); BPAT has 53% of that
+5014,SAGEBRUSH POWER PARTNERS,BPAT,at plant Sagebrush Power Partners; 5 plants (120 MW) and 14 tracts (59 MW load); BPAT has 56% of that
+5015,THURSTON WA,BPAT,at population center of census tract 53067011622 in Thurston County WA; 1 plant (11 MW) and 58 tracts (375 MW load); BPAT has 96% of that
+5016,GRAYS HARBOR WA,BPAT,at population center of census tract 53027001200 in Grays Harbor County WA; 2 plants (23 MW) and 15 tracts (77 MW load); BPAT has 100% of that
+5017,GRAYS HARBOR ENERGY FACILITY,BPAT,at plant Grays Harbor Energy Facility; 1 plant (595 MW) and 6 tracts (31 MW load); BPAT has 98% of that
+5018,ADAMS WA,BPAT,at population center of census tract 53001950500 in Adams County WA; 1 plant (6 MW) and 6 tracts (27 MW load); BPAT has 85% of that
+5019,TRANSALTA CENTRALIA GENERATION,BPAT,at plant Transalta Centralia Generation; 4 plants (1284 MW) and 20 tracts (111 MW load); BPAT has 90% of that
+5020,LOWER GRANITE,BPAT,at plant Lower Granite; 1 plant (667 MW) and 2 tracts (8 MW load); BPAT has 99% of that
+5021,PRIEST RAPIDS,BPAT,at plant Priest Rapids; 1 plant (950 MW) and 2 tracts (11 MW load); BPAT has 100% of that
+5022,YAKIMA WA,BPAT,at population center of census tract 53077000700 in Yakima County WA; 5 plants (110 MW) and 42 tracts (259 MW load); BPAT has 75% of that
+5023,LOWER MONUMENTAL,BPAT,at plant Lower Monumental; 1 plant (675 MW) and 1 tract (8 MW load); BPAT has 100% of that
+5024,LOWER SNAKE RIVER WIND ENERGY PR,BPAT,at plant Lower Snake River Wind Energy Project; 5 plants (1540 MW) and 2 tracts (8 MW load); BPAT has 68% of that
+5025,DWORSHAK,BPAT,at plant Dworshak; 2 plants (466 MW) and 5 tracts (18 MW load); BPAT has 96% of that
+5026,PACIFIC WA,BPAT,at population center of census tract 53049950701 in Pacific County WA; 0 plants (0 MW) and 10 tracts (25 MW load); BPAT has 95% of that
+5027,COLUMBIA GENERATING STATION,BPAT,at plant Columbia Generating Station; 5 plants (1172 MW) and 29 tracts (177 MW load); BPAT has 100% of that
+5028,YAKIMA WA 2,BPAT,at population center of census tract 53077002005 in Yakima County WA; 0 plants (0 MW) and 19 tracts (102 MW load); BPAT has 96% of that
+5029,ICE HARBOR,BPAT,at plant Ice Harbor; 3 plants (624 MW) and 32 tracts (208 MW load); BPAT has 100% of that
+5030,COMBINE HILLS I,BPAT,at plant Combine Hills I; 7 plants (377 MW) and 1 tract (5 MW load); BPAT has 56% of that
+5031,COLUMBIA OR,BPAT,at population center of census tract 41009970600 in Columbia County OR; 0 plants (0 MW) and 15 tracts (104 MW load); BPAT has 59% of that
+5032,UMATILLA OR,BPAT,at population center of census tract 41059951100 in Umatilla County OR; 9 plants (1988 MW) and 8 tracts (68 MW load); BPAT has 43% of that
+5033,GOLDENDALE GENERATING STATION,BPAT,at plant Goldendale Generating Station; 3 plants (662 MW) and 3 tracts (12 MW load); BPAT has 61% of that
+5034,JOHN DAY,BPAT,at plant John Day; 12 plants (2837 MW) and 1 tract (3 MW load); BPAT has 56% of that
+5035,SOUTH HURLBURT WIND LLC,BPAT,at plant South Hurlburt Wind Llc; 14 plants (1958 MW) and 1 tract (3 MW load); BPAT has 66% of that
+5036,HOOD RIVER OR,BPAT,at population center of census tract 41027950201 in Hood River County OR; 3 plants (5 MW) and 9 tracts (55 MW load); BPAT has 77% of that
+5037,BONNEVILLE,BPAT,at plant Bonneville; 3 plants (997 MW) and 3 tracts (13 MW load); BPAT has 97% of that
+5038,THE DALLES,BPAT,at plant The Dalles; 2 plants (1214 MW) and 8 tracts (43 MW load); BPAT has 100% of that
+5039,WHEATRIDGE HYBRID,BPAT,at plant Wheatridge Hybrid; 13 plants (658 MW) and 1 tract (5 MW load); BPAT has 92% of that
+5040,DETROIT,BPAT,at plant Detroit; 2 plants (110 MW) and 2 tracts (10 MW load); BPAT has 83% of that
+5041,GEORGIA-PACIFIC TOLEDO MILL,BPAT,at plant Georgia-Pacific Toledo Mill; 1 plant (13 MW) and 11 tracts (53 MW load); BPAT has 81% of that
+5042,BENTON OR,BPAT,at population center of census tract 41003000600 in Benton County OR; 4 plants (15 MW) and 36 tracts (258 MW load); BPAT has 98% of that
+5043,FOSTER,BPAT,at plant Foster; 5 plants (107 MW) and 12 tracts (94 MW load); BPAT has 77% of that
+5044,GRANT OR,BPAT,at population center of census tract 41023960202 in Grant County OR; 1 plant (8 MW) and 3 tracts (12 MW load); BPAT has 100% of that
+5045,CARMEN SMITH,BPAT,at plant Carmen Smith; 2 plants (80 MW) and 0 tracts (0 MW load); BPAT has 100% of that
+5046,LANE OR,BPAT,at population center of census tract 41039003000 in Lane County OR; 4 plants (72 MW) and 77 tracts (548 MW load); BPAT has 99% of that
+5047,FALLS RIVER HYDRO,BPAT,at plant Falls River Hydro; 5 plants (30 MW) and 5 tracts (15 MW load); BPAT has 56% of that
+5048,LANE OR 2,BPAT,at population center of census tract 41039000707 in Lane County OR; 0 plants (0 MW) and 8 tracts (41 MW load); BPAT has 75% of that
+5049,LOOKOUT POINT,BPAT,at plant Lookout Point; 3 plants (165 MW) and 3 tracts (25 MW load); BPAT has 100% of that
+5050,LANE OR 3,BPAT,at population center of census tract 41039001302 in Lane County OR; 1 plant (8 MW) and 9 tracts (53 MW load); BPAT has 69% of that
+5051,STARVATION,BPAT,at plant Starvation; 4 plants (40 MW) and 3 tracts (12 MW load); BPAT has 100% of that
+5052,TETON WY,BPAT,at population center of census tract 56039967801 in Teton County WY; 0 plants (0 MW) and 9 tracts (88 MW load); BPAT has 100% of that
+5053,PALISADES DAM,BPAT,at plant Palisades Dam; 1 plant (176 MW) and 2 tracts (5 MW load); BPAT has 100% of that
+5054,FORT ROCK I,BPAT,at plant Fort Rock I; 5 plants (44 MW) and 2 tracts (10 MW load); BPAT has 100% of that
+5055,LINCOLN WY,BPAT,at population center of census tract 56023978001 in Lincoln County WY; 2 plants (3 MW) and 3 tracts (51 MW load); BPAT has 100% of that
+5056,SUBLETTE WY,BPAT,at population center of census tract 56035000104 in Sublette County WY; 0 plants (0 MW) and 3 tracts (30 MW load); BPAT has 100% of that
+6001,ROCKY REACH,CHPD,at plant Rocky Reach; 2 plants (1668 MW) and 26 tracts (139 MW load); CHPD has 100% of that
+7001,DEL NORTE CA,CISO,at population center of census tract 06015000106 in Del Norte County CA; 0 plants (0 MW) and 8 tracts (19 MW load); CISO has 87% of that
+7002,HAT CREEK BIOENERGY,CISO,at plant Hat Creek Bioenergy; 8 plants (204 MW) and 2 tracts (5 MW load); CISO has 100% of that
+7003,PIT 5,CISO,at plant Pit 5; 12 plants (743 MW) and 1 tract (2 MW load); CISO has 100% of that
+7004,MUCK VALLEY HYDROELECTRIC,CISO,at plant Muck Valley Hydroelectric; 4 plants (36 MW) and 1 tract (1 MW load); CISO has 100% of that
+7005,HUMBOLDT BAY,CISO,at plant Humboldt Bay; 4 plants (177 MW) and 25 tracts (71 MW load); CISO has 100% of that
+7006,BIG CREEK WATER WORKS,CISO,at plant Big Creek Water Works; 3 plants (6 MW) and 4 tracts (11 MW load); CISO has 100% of that
+7007,HUMBOLDT SAWMILL COMPANY,CISO,at plant Humboldt Sawmill Company; 1 plant (26 MW) and 5 tracts (15 MW load); CISO has 100% of that
+7008,HL POWER,CISO,at plant Hl Power; 3 plants (43 MW) and 6 tracts (18 MW load); CISO has 100% of that
+7009,HUMBOLDT CA,CISO,at population center of census tract 06023011600 in Humboldt County CA; 1 plant (1 MW) and 3 tracts (6 MW load); CISO has 100% of that
+7010,RED BLUFF,CISO,at plant Red Bluff; 8 plants (78 MW) and 13 tracts (43 MW load); CISO has 100% of that
+7011,BELDEN,CISO,at plant Belden; 10 plants (601 MW) and 6 tracts (11 MW load); CISO has 100% of that
+7012,DIXIE VALLEY,CISO,at plant Dixie Valley; 1 plant (58 MW) and 0 tracts (0 MW load); CISO has 100% of that
+7013,BUTTE CA,CISO,at population center of census tract 06007000102 in Butte County CA; 7 plants (44 MW) and 39 tracts (109 MW load); CISO has 99% of that
+7014,HAYPRESS,CISO,at plant Haypress; 2 plants (14 MW) and 3 tracts (7 MW load); CISO has 100% of that
+7015,EDWARD C HYATT,CISO,at plant Edward C Hyatt; 11 plants (1103 MW) and 19 tracts (51 MW load); CISO has 100% of that
+7016,MENDOCINO CA,CISO,at population center of census tract 06045010300 in Mendocino County CA; 0 plants (0 MW) and 9 tracts (22 MW load); CISO has 100% of that
+7017,COLUSA GENERATING STATION,CISO,at plant Colusa Generating Station; 4 plants (674 MW) and 9 tracts (20 MW load); CISO has 100% of that
+7018,COLGATE,CISO,at plant Colgate; 5 plants (433 MW) and 12 tracts (33 MW load); CISO has 100% of that
+7019,DUTCH FLAT 2,CISO,at plant Dutch Flat 2; 12 plants (235 MW) and 9 tracts (30 MW load); CISO has 100% of that
+7020,MENDOCINO CA 2,CISO,at population center of census tract 06045011400 in Mendocino County CA; 1 plant (4 MW) and 16 tracts (45 MW load); CISO has 100% of that
+7021,YUBA CA,CISO,at population center of census tract 06115040600 in Yuba County CA; 7 plants (206 MW) and 29 tracts (95 MW load); CISO has 100% of that
+7022,LAKE CA,CISO,at population center of census tract 06033000902 in Lake County CA; 0 plants (0 MW) and 16 tracts (37 MW load); CISO has 100% of that
+7023,PLACER CA,CISO,at population center of census tract 06061021502 in Placer County CA; 4 plants (41 MW) and 22 tracts (65 MW load); CISO has 100% of that
+7024,GEYSERS UNIT 5-20,CISO,at plant Geysers Unit 5-20; 12 plants (955 MW) and 11 tracts (26 MW load); CISO has 100% of that
+7025,YOLO CA,CISO,at population center of census tract 06113010510 in Yolo County CA; 14 plants (59 MW) and 44 tracts (129 MW load); CISO has 100% of that
+7026,SANTA ROSA JUNIOR COLLEGE PETALU,CISO,at plant Santa Rosa Junior College Petaluma Solar; 8 plants (33 MW) and 71 tracts (195 MW load); CISO has 100% of that
+7027,TIGER CREEK,CISO,at plant Tiger Creek; 4 plants (122 MW) and 5 tracts (10 MW load); CISO has 100% of that
+7028,SONOMA CA,CISO,at population center of census tract 06097151206 in Sonoma County CA; 5 plants (13 MW) and 24 tracts (72 MW load); CISO has 100% of that
+7029,ELECTRA,CISO,at plant Electra; 3 plants (128 MW) and 9 tracts (27 MW load); CISO has 100% of that
+7030,SOLANO CA,CISO,at population center of census tract 06095252315 in Solano County CA; 17 plants (140 MW) and 56 tracts (177 MW load); CISO has 100% of that
+7031,SONOMA CA 2,CISO,at population center of census tract 06097150601 in Sonoma County CA; 6 plants (14 MW) and 33 tracts (96 MW load); CISO has 100% of that
+7032,NAPA CA,CISO,at population center of census tract 06055201004 in Napa County CA; 6 plants (22 MW) and 63 tracts (177 MW load); CISO has 100% of that
+7033,COLLIERVILLE POWERHOUSE,CISO,at plant Collierville Powerhouse; 8 plants (453 MW) and 13 tracts (24 MW load); CISO has 100% of that
+7034,HIGH WINDS LLC,CISO,at plant High Winds Llc; 13 plants (1243 MW) and 3 tracts (9 MW load); CISO has 100% of that
+7035,LODI ENERGY CENTER,CISO,at plant Lodi Energy Center; 8 plants (405 MW) and 34 tracts (96 MW load); CISO has 98% of that
+7036,DELTA ENERGY CENTER,CISO,at plant Delta Energy Center; 13 plants (3006 MW) and 63 tracts (234 MW load); CISO has 100% of that
+7037,CONTRA COSTA CA,CISO,at population center of census tract 06013359104 in Contra Costa County CA; 10 plants (504 MW) and 59 tracts (198 MW load); CISO has 100% of that
+7038,CENTRAL SAN,CISO,at plant Central San; 6 plants (258 MW) and 83 tracts (259 MW load); CISO has 100% of that
+7039,SAN JOAQUIN CA,CISO,at population center of census tract 06077001502 in San Joaquin County CA; 13 plants (233 MW) and 82 tracts (256 MW load); CISO has 99% of that
+7040,MARIN CA,CISO,at population center of census tract 06041111002 in Marin County CA; 0 plants (0 MW) and 53 tracts (160 MW load); CISO has 100% of that
+7041,DION R HOLM,CISO,at plant Dion R Holm; 2 plants (312 MW) and 5 tracts (8 MW load); CISO has 100% of that
+7042,ALAMEDA CA,CISO,at population center of census tract 06001403401 in Alameda County CA; 6 plants (195 MW) and 192 tracts (516 MW load); CISO has 100% of that
+7043,SAN FRANCISCO CA,CISO,at population center of census tract 06075021200 in San Francisco County CA; 5 plants (21 MW) and 284 tracts (760 MW load); CISO has 100% of that
+7044,ALTAGAS RIPON ENERGY INC.,CISO,at plant Altagas Ripon Energy Inc.; 8 plants (180 MW) and 35 tracts (117 MW load); CISO has 59% of that
+7045,SANTA RITA JAIL FUEL CELL,CISO,at plant Santa Rita Jail Fuel Cell; 17 plants (107 MW) and 71 tracts (273 MW load); CISO has 100% of that
+7046,KOLA ENERGY CENTER,CISO,at plant Kola Energy Center; 19 plants (1195 MW) and 32 tracts (107 MW load); CISO has 100% of that
+7047,CD4,CISO,at plant Cd4; 7 plants (82 MW) and 3 tracts (7 MW load); CISO has 100% of that
+7048,RUSSELL CITY ENERGY CENTER,CISO,at plant Russell City Energy Center; 6 plants (614 MW) and 85 tracts (286 MW load); CISO has 100% of that
+7049,SAN MATEO CA,CISO,at population center of census tract 06081606500 in San Mateo County CA; 6 plants (21 MW) and 86 tracts (258 MW load); CISO has 100% of that
+7050,ALAMEDA CA 2,CISO,at population center of census tract 06001442602 in Alameda County CA; 4 plants (4 MW) and 69 tracts (239 MW load); CISO has 100% of that
+7051,STANFORD CAMPUS SOLAR,CISO,at plant Stanford Campus Solar; 5 plants (16 MW) and 87 tracts (267 MW load); CISO has 100% of that
+7052,PROXIMA,CISO,at plant Proxima; 6 plants (496 MW) and 9 tracts (31 MW load); CISO has 91% of that
+7053,DONALD VON RAESFELD POWER PLANT,CISO,at plant Donald Von Raesfeld Power Plant; 37 plants (839 MW) and 258 tracts (865 MW load); CISO has 100% of that
+7054,MERCED CA,CISO,at population center of census tract 06047001003 in Merced County CA; 11 plants (44 MW) and 40 tracts (123 MW load); CISO has 100% of that
+7055,METCALF ENERGY CENTER,CISO,at plant Metcalf Energy Center; 8 plants (576 MW) and 90 tracts (299 MW load); CISO has 100% of that
+7056,BIG CREEK 3,CISO,at plant Big Creek 3; 10 plants (1060 MW) and 10 tracts (24 MW load); CISO has 100% of that
+7057,W R GIANELLI,CISO,at plant W R Gianelli; 3 plants (523 MW) and 2 tracts (6 MW load); CISO has 100% of that
+7058,HELMS PUMPED STORAGE,CISO,at plant Helms Pumped Storage; 5 plants (1544 MW) and 0 tracts (0 MW load); CISO has 100% of that
+7059,WRIGHT SOLAR PARK,CISO,at plant Wright Solar Park; 10 plants (254 MW) and 13 tracts (43 MW load); CISO has 100% of that
+7060,GILROY POWER PLANT,CISO,at plant Gilroy Power Plant; 4 plants (251 MW) and 17 tracts (59 MW load); CISO has 100% of that
+7061,SANTA CRUZ CA,CISO,at population center of census tract 06087100200 in Santa Cruz County CA; 3 plants (11 MW) and 51 tracts (143 MW load); CISO has 100% of that
+7062,MADERA CA,CISO,at population center of census tract 06039000604 in Madera County CA; 17 plants (150 MW) and 29 tracts (94 MW load); CISO has 96% of that
+7063,SAN BENITO CA,CISO,at population center of census tract 06069000400 in San Benito County CA; 3 plants (4 MW) and 12 tracts (45 MW load); CISO has 100% of that
+7064,FRESNO CA,CISO,at population center of census tract 06019005605 in Fresno County CA; 10 plants (55 MW) and 98 tracts (321 MW load); CISO has 100% of that
+7065,DYNEGY MOSS LANDING POWER PLANT ,CISO,at plant Dynegy Moss Landing Power Plant Hybrid; 3 plants (1474 MW) and 25 tracts (75 MW load); CISO has 100% of that
+7066,FRESNO CA 2,CISO,at population center of census tract 06019001201 in Fresno County CA; 13 plants (240 MW) and 72 tracts (228 MW load); CISO has 100% of that
+7067,FRESNO CA 3,CISO,at population center of census tract 06019006302 in Fresno County CA; 12 plants (277 MW) and 39 tracts (119 MW load); CISO has 100% of that
+7068,MONTEREY CA,CISO,at population center of census tract 06053000400 in Monterey County CA; 5 plants (13 MW) and 38 tracts (133 MW load); CISO has 100% of that
+7069,MONTEREY CA 2,CISO,at population center of census tract 06053013300 in Monterey County CA; 0 plants (0 MW) and 42 tracts (96 MW load); CISO has 100% of that
+7070,LUNA VALLEY,CISO,at plant Luna Valley; 26 plants (2333 MW) and 6 tracts (16 MW load); CISO has 100% of that
+7071,SAN JOAQUIN SOLAR,CISO,at plant San Joaquin Solar; 14 plants (274 MW) and 6 tracts (20 MW load); CISO has 100% of that
+7072,SUNSHINE VALLEY SOLAR,CISO,at plant Sunshine Valley Solar; 1 plant (104 MW) and 1 tract (3 MW load); CISO has 97% of that
+7073,FOUNDATION DOLE FRESH VEGETABLES,CISO,at plant Foundation Dole Fresh Vegetables; 9 plants (19 MW) and 8 tracts (26 MW load); CISO has 100% of that
+7074,TULARE CA,CISO,at population center of census tract 06107001800 in Tulare County CA; 26 plants (86 MW) and 61 tracts (202 MW load); CISO has 100% of that
+7075,LEAD BESS 1,CISO,at plant Lead Bess 1; 26 plants (373 MW) and 23 tracts (77 MW load); CISO has 100% of that
+7076,KING CITY POWER PLANT,CISO,at plant King City Power Plant; 6 plants (201 MW) and 8 tracts (28 MW load); CISO has 100% of that
+7077,MUSTANG TWO,CISO,at plant Mustang Two; 21 plants (2316 MW) and 6 tracts (20 MW load); CISO has 100% of that
+7078,FIFTH STANDARD SOLAR PV LLC (HYB,CISO,"at plant Fifth Standard Solar Pv, Llc (Hybrid); 11 plants (359 MW) and 5 tracts (18 MW load); CISO has 100% of that"
+7079,TULARE CA 2,CISO,at population center of census tract 06107003504 in Tulare County CA; 7 plants (22 MW) and 25 tracts (77 MW load); CISO has 100% of that
+7080,COSO POWER DEVELOPERS,CISO,at plant Coso Power Developers; 10 plants (347 MW) and 1 tract (2 MW load); CISO has 97% of that
+7081,KINGS CA,CISO,at population center of census tract 06031981800 in Kings County CA; 7 plants (144 MW) and 3 tracts (10 MW load); CISO has 100% of that
+7082,ALPAUGH 50,CISO,at plant Alpaugh 50; 15 plants (217 MW) and 8 tracts (26 MW load); CISO has 100% of that
+7083,REXFORD SOLAR FARM,CISO,at plant Rexford Solar Farm; 12 plants (808 MW) and 13 tracts (39 MW load); CISO has 100% of that
+7084,BOULDER SOLAR POWER LLC,CISO,"at plant Boulder Solar Power, Llc; 17 plants (2297 MW) and 0 tracts (0 MW load); CISO has 39% of that"
+7085,KERN RIVER 3,CISO,at plant Kern River 3; 2 plants (52 MW) and 6 tracts (12 MW load); CISO has 100% of that
+7086,CORONAL LOST HILLS,CISO,at plant Coronal Lost Hills; 14 plants (227 MW) and 0 tracts (0 MW load); CISO has 100% of that
+7087,NAVAL AIR WEAPONS STATION CHINA ,CISO,at plant Naval Air Weapons Station China Lake; 6 plants (97 MW) and 11 tracts (26 MW load); CISO has 100% of that
+7088,CA FLATS SOLAR 130 LLC,CISO,"at plant Ca Flats Solar 130, Llc; 9 plants (293 MW) and 22 tracts (69 MW load); CISO has 100% of that"
+7089,HIGGINS GENERATING STATION,CISO,at plant Higgins Generating Station; 6 plants (1438 MW) and 0 tracts (0 MW load); CISO has 53% of that
+7090,KERN CA,CISO,at population center of census tract 06029004302 in Kern County CA; 12 plants (70 MW) and 16 tracts (49 MW load); CISO has 100% of that
+7091,IVANPAH 2,CISO,at plant Ivanpah 2; 3 plants (393 MW) and 0 tracts (0 MW load); CISO has 100% of that
+7092,SYCAMORE COGENERATION,CISO,at plant Sycamore Cogeneration; 26 plants (1026 MW) and 44 tracts (116 MW load); CISO has 100% of that
+7093,SOUTH BELRIDGE COGENERATION FACI,CISO,at plant South Belridge Cogeneration Facility; 9 plants (196 MW) and 0 tracts (0 MW load); CISO has 100% of that
+7094,TOPAZ SOLAR FARM,CISO,at plant Topaz Solar Farm; 2 plants (836 MW) and 1 tract (1 MW load); CISO has 100% of that
+7095,KERN CA 2,CISO,at population center of census tract 06029002402 in Kern County CA; 13 plants (169 MW) and 116 tracts (320 MW load); CISO has 100% of that
+7096,LA PALOMA GENERATING PLANT,CISO,at plant La Paloma Generating Plant; 11 plants (2415 MW) and 1 tract (1 MW load); CISO has 100% of that
+7097,DIABLO CANYON,CISO,at plant Diablo Canyon; 5 plants (2249 MW) and 29 tracts (76 MW load); CISO has 100% of that
+7098,NORTHERN ORCHARD SOLAR PV LLC,CISO,"at plant Northern Orchard Solar Pv, Llc; 13 plants (453 MW) and 5 tracts (14 MW load); CISO has 100% of that"
+7099,SANDRINI SOLAR 100,CISO,at plant Sandrini Solar 100; 12 plants (465 MW) and 1 tract (1 MW load); CISO has 100% of that
+7100,WINDSTAR 1,CISO,at plant Windstar 1; 22 plants (728 MW) and 9 tracts (23 MW load); CISO has 100% of that
+7101,MOJAVE 16/17/18,CISO,at plant Mojave 16/17/18; 29 plants (2524 MW) and 0 tracts (0 MW load); CISO has 100% of that
+7102,LOCKHART SOLAR PV LLC,CISO,"at plant Lockhart Solar Pv, Llc; 7 plants (930 MW) and 1 tract (1 MW load); CISO has 100% of that"
+7103,EDWARDS SANBORN S4,CISO,at plant Edwards Sanborn S4; 24 plants (3131 MW) and 4 tracts (11 MW load); CISO has 100% of that
+7104,CABALLERO,CISO,at plant Caballero; 3 plants (102 MW) and 49 tracts (160 MW load); CISO has 100% of that
+7105,PASTORIA ENERGY FACILITY LLC,CISO,"at plant Pastoria Energy Facility, Llc; 7 plants (785 MW) and 4 tracts (8 MW load); CISO has 100% of that"
+7106,DAGGETT 2,CISO,at plant Daggett 2; 5 plants (909 MW) and 12 tracts (34 MW load); CISO has 100% of that
+7107,ROSAMOND SOUTH 1,CISO,at plant Rosamond South 1; 37 plants (4287 MW) and 5 tracts (10 MW load); CISO has 100% of that
+7108,LANCASTER AREA BATTERY,CISO,at plant Lancaster Area Battery; 43 plants (1062 MW) and 18 tracts (49 MW load); CISO has 93% of that
+7109,SOLAR OASIS LLC,CISO,at plant Solar Oasis Llc; 33 plants (133 MW) and 72 tracts (242 MW load); CISO has 99% of that
+7110,HIGH DESERT POWER PLANT,CISO,at plant High Desert Power Plant; 16 plants (1403 MW) and 11 tracts (39 MW load); CISO has 100% of that
+7111,STRAUSS WIND FARM,CISO,at plant Strauss Wind Farm; 2 plants (121 MW) and 17 tracts (48 MW load); CISO has 100% of that
+7112,VICTOR DRY FARM RANCH A,CISO,at plant Victor Dry Farm Ranch A; 20 plants (62 MW) and 17 tracts (59 MW load); CISO has 94% of that
+7113,SAN BERNARDINO CA,CISO,at population center of census tract 06071010011 in San Bernardino County CA; 7 plants (59 MW) and 56 tracts (196 MW load); CISO has 100% of that
+7114,GOLETA ENERGY STORAGE LLC,CISO,"at plant Goleta Energy Storage, Llc; 5 plants (132 MW) and 58 tracts (157 MW load); CISO has 100% of that"
+7115,LOS ANGELES CA,CISO,at population center of census tract 06037920030 in Los Angeles County CA; 5 plants (153 MW) and 58 tracts (198 MW load); CISO has 96% of that
+7116,LONE VALLEY SOLAR PARK I LLC,CISO,at plant Lone Valley Solar Park I Llc; 4 plants (40 MW) and 13 tracts (18 MW load); CISO has 100% of that
+7117,SATICOY,CISO,at plant Saticoy; 11 plants (326 MW) and 74 tracts (235 MW load); CISO has 100% of that
+7118,VENTURA CA,CISO,at population center of census tract 06111006400 in Ventura County CA; 3 plants (8 MW) and 80 tracts (256 MW load); CISO has 100% of that
+7119,SEPV9 POWER PLANT,CISO,at plant Sepv9 Power Plant; 5 plants (58 MW) and 9 tracts (22 MW load); CISO has 100% of that
+7120,LA PAZ AZ,CISO,at population center of census tract 04012940200 in La Paz County AZ; 0 plants (0 MW) and 5 tracts (14 MW load); CISO has 100% of that
+7121,ORMOND BEACH,CISO,at plant Ormond Beach; 7 plants (1568 MW) and 34 tracts (97 MW load); CISO has 100% of that
+7122,GLENARM,CISO,at plant Glenarm; 7 plants (240 MW) and 179 tracts (499 MW load); CISO has 87% of that
+7123,SAN BERNARDINO CA 2,CISO,at population center of census tract 06071010429 in San Bernardino County CA; 0 plants (0 MW) and 10 tracts (25 MW load); CISO has 100% of that
+7124,SAN BERNARDINO CA 3,CISO,at population center of census tract 06071002207 in San Bernardino County CA; 22 plants (331 MW) and 101 tracts (363 MW load); CISO has 100% of that
+7125,LOS ANGELES CA 2,CISO,at population center of census tract 06037405201 in Los Angeles County CA; 2 plants (7 MW) and 136 tracts (444 MW load); CISO has 100% of that
+7126,MOUNTAINVIEW GENERATING STATION,CISO,at plant Mountainview Generating Station; 17 plants (1323 MW) and 127 tracts (400 MW load); CISO has 100% of that
+7127,SAN BERNARDINO CA 4,CISO,at population center of census tract 06071000305 in San Bernardino County CA; 11 plants (94 MW) and 143 tracts (487 MW load); CISO has 100% of that
+7128,BIG BEAR,CISO,at plant Big Bear; 10 plants (165 MW) and 144 tracts (400 MW load); CISO has 83% of that
+7129,WALNUT CREEK ENERGY PARK,CISO,at plant Walnut Creek Energy Park; 9 plants (604 MW) and 91 tracts (280 MW load); CISO has 100% of that
+7130,RIVERSIDE CA,CISO,at population center of census tract 06065042213 in Riverside County CA; 16 plants (386 MW) and 93 tracts (297 MW load); CISO has 99% of that
+7131,RIVERSIDE CA 2,CISO,at population center of census tract 06065041003 in Riverside County CA; 13 plants (314 MW) and 119 tracts (428 MW load); CISO has 100% of that
+7132,DESERT PEAK ENERGY STORAGE I,CISO,at plant Desert Peak Energy Storage I; 29 plants (2009 MW) and 14 tracts (43 MW load); CISO has 100% of that
+7133,BEAUMONT BESS,CISO,at plant Beaumont Bess; 4 plants (171 MW) and 31 tracts (109 MW load); CISO has 100% of that
+7134,LOS ANGELES CA 3,CISO,at population center of census tract 06037540501 in Los Angeles County CA; 7 plants (162 MW) and 213 tracts (665 MW load); CISO has 100% of that
+7135,LOS ANGELES CA 4,CISO,at population center of census tract 06037555300 in Los Angeles County CA; 18 plants (88 MW) and 149 tracts (489 MW load); CISO has 100% of that
+7136,SCATTERGOOD,CISO,at plant Scattergood; 9 plants (1546 MW) and 125 tracts (377 MW load); CISO has 56% of that
+7137,ORANGE CA,CISO,at population center of census tract 06059087401 in Orange County CA; 12 plants (450 MW) and 190 tracts (713 MW load); CISO has 100% of that
+7138,RIVERSIDE CA 3,CISO,at population center of census tract 06065941100 in Riverside County CA; 8 plants (57 MW) and 59 tracts (128 MW load); CISO has 100% of that
+7139,WILMINGTON HYDROGEN PLANT,CISO,at plant Wilmington Hydrogen Plant; 34 plants (1605 MW) and 166 tracts (463 MW load); CISO has 67% of that
+7140,AES ALAMITOS ENERGY CENTER,CISO,at plant Aes Alamitos Energy Center; 11 plants (3604 MW) and 109 tracts (330 MW load); CISO has 59% of that
+7141,RIVERSIDE CA 4,CISO,at population center of census tract 06065043405 in Riverside County CA; 8 plants (60 MW) and 42 tracts (132 MW load); CISO has 100% of that
+7142,MENIFEE POWER BANK,CISO,at plant Menifee Power Bank; 7 plants (716 MW) and 70 tracts (282 MW load); CISO has 100% of that
+7143,OBERON SOLAR PROJECT,CISO,at plant Oberon Solar Project; 15 plants (3334 MW) and 1 tract (1 MW load); CISO has 100% of that
+7144,HECATE ENERGY JOHANNA FACILITY,CISO,at plant Hecate Energy Johanna Facility; 11 plants (160 MW) and 150 tracts (609 MW load); CISO has 100% of that
+7145,COACHELLA,CISO,at plant Coachella; 4 plants (380 MW) and 51 tracts (149 MW load); CISO has 61% of that
+7146,LA PAZ AZ 2,CISO,at population center of census tract 04012020504 in La Paz County AZ; 0 plants (0 MW) and 4 tracts (6 MW load); CISO has 100% of that
+7147,BLYTHE SOLAR III LLC HYBRID,CISO,"at plant Blythe Solar Iii, Llc Hybrid; 21 plants (3917 MW) and 8 tracts (15 MW load); CISO has 100% of that"
+7148,AES HUNTINGTON BEACH ENERGY PROJ,CISO,at plant Aes Huntington Beach Energy Project; 8 plants (902 MW) and 76 tracts (231 MW load); CISO has 100% of that
+7149,ATLAS VII,CISO,at plant Atlas Vii; 3 plants (482 MW) and 2 tracts (3 MW load); CISO has 93% of that
+7150,ORANGE CA 2,CISO,at population center of census tract 06059032013 in Orange County CA; 4 plants (4 MW) and 121 tracts (430 MW load); CISO has 100% of that
+7151,RIVERSIDE CA 5,CISO,at population center of census tract 06065043254 in Riverside County CA; 6 plants (159 MW) and 61 tracts (225 MW load); CISO has 100% of that
+7152,CARLSBAD ENERGY CENTER,CISO,at plant Carlsbad Energy Center; 12 plants (609 MW) and 100 tracts (338 MW load); CISO has 100% of that
+7153,PALOMAR ENERGY,CISO,at plant Palomar Energy; 16 plants (900 MW) and 87 tracts (288 MW load); CISO has 100% of that
+7154,SEVILLE 1,CISO,at plant Seville 1; 8 plants (261 MW) and 3 tracts (7 MW load); CISO has 80% of that
+7155,MCFARLAND B SOLAR AND STORAGE,CISO,at plant Mcfarland B Solar And Storage; 8 plants (1651 MW) and 1 tract (1 MW load); CISO has 89% of that
+7156,SAN DIEGO CA,CISO,at population center of census tract 06073008349 in San Diego County CA; 16 plants (305 MW) and 116 tracts (373 MW load); CISO has 100% of that
+7157,EL CAJON ENERGY CENTER,CISO,at plant El Cajon Energy Center; 11 plants (146 MW) and 115 tracts (363 MW load); CISO has 100% of that
+7158,OCOTILLO EXPRESS LLC,CISO,at plant Ocotillo Express Llc; 6 plants (489 MW) and 1 tract (2 MW load); CISO has 100% of that
+7159,BIG ROCK SOLAR FARM,CISO,at plant Big Rock Solar Farm; 9 plants (640 MW) and 2 tracts (5 MW load); CISO has 97% of that
+7160,SAN DIEGO CA 2,CISO,at population center of census tract 06073004400 in San Diego County CA; 16 plants (275 MW) and 242 tracts (676 MW load); CISO has 100% of that
+7161,WISTARIA RANCH SOLAR,CISO,at plant Wistaria Ranch Solar; 11 plants (1368 MW) and 10 tracts (28 MW load); CISO has 89% of that
+7162,OTAY MESA GENERATING PROJECT,CISO,at plant Otay Mesa Generating Project; 12 plants (1412 MW) and 62 tracts (233 MW load); CISO has 100% of that
+8001,WELLS,DOPD,at plant Wells; 2 plants (858 MW) and 6 tracts (25 MW load); DOPD has 90% of that
+9001,MACHO SPRINGS,EPE,at plant Macho Springs; 5 plants (144 MW) and 2 tracts (5 MW load); EPE has 81% of that
+9002,BUENA VISTA ENERGY CENTER,EPE,at plant Buena Vista Energy Center; 4 plants (189 MW) and 3 tracts (14 MW load); EPE has 100% of that
+9003,NEWMAN,EPE,at plant Newman; 2 plants (916 MW) and 27 tracts (108 MW load); EPE has 100% of that
+9004,EL PASO TX,EPE,at population center of census tract 48141001111 in El Paso County TX; 3 plants (16 MW) and 57 tracts (200 MW load); EPE has 100% of that
+9005,RIO GRANDE,EPE,at plant Rio Grande; 3 plants (510 MW) and 21 tracts (91 MW load); EPE has 100% of that
+9006,EL PASO TX 2,EPE,at population center of census tract 48141010354 in El Paso County TX; 4 plants (420 MW) and 83 tracts (398 MW load); EPE has 100% of that
+9007,FELINA,EPE,at plant Felina; 2 plants (163 MW) and 13 tracts (44 MW load); EPE has 100% of that
+10001,WANAPUM,GCPD,at plant Wanapum; 3 plants (1583 MW) and 4 tracts (21 MW load); GCPD has 76% of that
+11001,GRIFFITH ENERGY LLC,GRIF,at plant Griffith Energy Llc; 5 plants (726 MW) and 3 tracts (18 MW load); GRIF has 77% of that
+12001,BROADVIEW ENERGY JN LLC,GRIS,"at plant Broadview Energy Jn, Llc; 3 plants (545 MW) and 0 tracts (0 MW load); GRIS has 60% of that"
+13001,GLACIER MT,GWA,at population center of census tract 30035940200 in Glacier County MT; 0 plants (0 MW) and 3 tracts (16 MW load); GWA has 99% of that
+13002,NATURENER GLACIER WIND ENERGY 1,GWA,at plant Naturener Glacier Wind Energy 1; 2 plants (210 MW) and 5 tracts (21 MW load); GWA has 98% of that
+14001,MIDWAY SOLAR FARM 1,IID,at plant Midway Solar Farm 1; 26 plants (966 MW) and 4 tracts (8 MW load); IID has 83% of that
+14002,VIKINGS ENERGY FARM,IID,at plant Vikings Energy Farm; 10 plants (405 MW) and 2 tracts (5 MW load); IID has 93% of that
+14003,EL CENTRO HYBRID,IID,at plant El Centro Hybrid; 8 plants (407 MW) and 20 tracts (73 MW load); IID has 100% of that
+14004,PILOT KNOB,IID,at plant Pilot Knob; 3 plants (26 MW) and 1 tract (2 MW load); IID has 78% of that
+15001,HELLS CANYON,IPCO,at plant Hells Canyon; 3 plants (456 MW) and 3 tracts (12 MW load); IPCO has 100% of that
+15002,ELKHORN VALLEY WIND FARM,IPCO,at plant Elkhorn Valley Wind Farm; 1 plant (101 MW) and 9 tracts (47 MW load); IPCO has 74% of that
+15003,BROWNLEE,IPCO,at plant Brownlee; 2 plants (918 MW) and 2 tracts (6 MW load); IPCO has 100% of that
+15004,VALLEY ID,IPCO,at population center of census tract 16085970302 in Valley County ID; 2 plants (19 MW) and 6 tracts (27 MW load); IPCO has 100% of that
+15005,BAKER CITY SOLAR,IPCO,at plant Baker City Solar; 2 plants (18 MW) and 5 tracts (24 MW load); IPCO has 100% of that
+15006,WILLOW SPRING WINDFARM (BURNT RI,IPCO,at plant Willow Spring Windfarm (Burnt River); 6 plants (53 MW) and 0 tracts (0 MW load); IPCO has 100% of that
+15007,MALHEUR OR,IPCO,at population center of census tract 41045970300 in Malheur County OR; 7 plants (36 MW) and 9 tracts (78 MW load); IPCO has 100% of that
+15008,VALE AIR SOLAR CENTER LLC,IPCO,"at plant Vale Air Solar Center, Llc; 7 plants (52 MW) and 3 tracts (20 MW load); IPCO has 100% of that"
+15009,LANGLEY GULCH POWER PLANT,IPCO,at plant Langley Gulch Power Plant; 3 plants (324 MW) and 7 tracts (52 MW load); IPCO has 97% of that
+15010,CANYON ID,IPCO,at population center of census tract 16027021008 in Canyon County ID; 2 plants (9 MW) and 57 tracts (401 MW load); IPCO has 100% of that
+15011,ADA ID,IPCO,at population center of census tract 16001001002 in Ada County ID; 6 plants (119 MW) and 69 tracts (403 MW load); IPCO has 100% of that
+15012,ADA ID 2,IPCO,at population center of census tract 16001010339 in Ada County ID; 6 plants (295 MW) and 60 tracts (416 MW load); IPCO has 100% of that
+15013,BLAINE ID,IPCO,at population center of census tract 16013960201 in Blaine County ID; 2 plants (11 MW) and 10 tracts (49 MW load); IPCO has 100% of that
+15014,HEMMINGWAY BESS,IPCO,at plant Hemmingway Bess; 4 plants (167 MW) and 2 tracts (11 MW load); IPCO has 100% of that
+15015,EVANDER ANDREWS POWER COMPLEX,IPCO,at plant Evander Andrews Power Complex; 9 plants (872 MW) and 6 tracts (43 MW load); IPCO has 96% of that
+15016,RYEGRASS WINDFARM,IPCO,at plant Ryegrass Windfarm; 9 plants (202 MW) and 1 tract (5 MW load); IPCO has 100% of that
+15017,BANNOCK ID,IPCO,at population center of census tract 16005001400 in Bannock County ID; 2 plants (18 MW) and 24 tracts (146 MW load); IPCO has 100% of that
+15018,OREGON TRAIL WIND PARK,IPCO,at plant Oregon Trail Wind Park; 29 plants (538 MW) and 4 tracts (26 MW load); IPCO has 100% of that
+15019,AMERICAN FALLS,IPCO,at plant American Falls; 6 plants (218 MW) and 2 tracts (13 MW load); IPCO has 81% of that
+15020,MINIDOKA ID,IPCO,at population center of census tract 16067970500 in Minidoka County ID; 2 plants (38 MW) and 10 tracts (73 MW load); IPCO has 66% of that
+15021,TWIN FALLS ID,IPCO,at population center of census tract 16083000900 in Twin Falls County ID; 17 plants (113 MW) and 23 tracts (193 MW load); IPCO has 100% of that
+15022,MILNER HYDRO,IPCO,at plant Milner Hydro; 10 plants (138 MW) and 2 tracts (9 MW load); IPCO has 100% of that
+15023,FRANKLIN BATTERY STORAGE,IPCO,at plant Franklin Battery Storage; 3 plants (280 MW) and 0 tracts (0 MW load); IPCO has 100% of that
+15024,ELKO NV,IPCO,at population center of census tract 32007951700 in Elko County NV; 0 plants (0 MW) and 1 tract (3 MW load); IPCO has 100% of that
+16001,INTERMOUNTAIN POWER PROJECT,LDWP,at plant Intermountain Power Project; 1 plant (940 MW) and 2 tracts (10 MW load); LDWP has 99% of that
+16002,CONTROL GORGE,LDWP,at plant Control Gorge; 10 plants (146 MW) and 5 tracts (11 MW load); LDWP has 74% of that
+16003,ELAND SOLAR & STORAGE CENTER PHA,LDWP,"at plant Eland Solar & Storage Center, Phase 1 Hy; 18 plants (1967 MW) and 4 tracts (12 MW load); LDWP has 89% of that"
+16004,CASTAIC,LDWP,at plant Castaic; 5 plants (1794 MW) and 6 tracts (15 MW load); LDWP has 94% of that
+16005,VALLEY (CA),LDWP,at plant Valley (Ca); 7 plants (579 MW) and 116 tracts (309 MW load); LDWP has 100% of that
+16006,LOS ANGELES CA 5,LDWP,at population center of census tract 06037134710 in Los Angeles County CA; 15 plants (33 MW) and 166 tracts (445 MW load); LDWP has 86% of that
+16007,LOS ANGELES CA 6,LDWP,at population center of census tract 06037123601 in Los Angeles County CA; 3 plants (3 MW) and 125 tracts (327 MW load); LDWP has 100% of that
+16008,LAKE ONE,LDWP,at plant Lake One; 7 plants (500 MW) and 104 tracts (290 MW load); LDWP has 100% of that
+16009,LOS ANGELES CA 7,LDWP,at population center of census tract 06037267800 in Los Angeles County CA; 6 plants (60 MW) and 182 tracts (450 MW load); LDWP has 60% of that
+16010,LOS ANGELES CA 8,LDWP,at population center of census tract 06037221602 in Los Angeles County CA; 2 plants (6 MW) and 347 tracts (820 MW load); LDWP has 63% of that
+17001,TUSCARORA GEOTHERMAL POWER PLANT,NEVP,at plant Tuscarora Geothermal Power Plant; 1 plant (21 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17002,NGP BLUE MOUNTAIN I LLC,NEVP,at plant Ngp Blue Mountain I Llc; 1 plant (30 MW) and 5 tracts (25 MW load); NEVP has 100% of that
+17003,NORTH VALMY,NEVP,at plant North Valmy; 1 plant (522 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17004,ELKO NV 2,NEVP,at population center of census tract 32007951300 in Elko County NV; 0 plants (0 MW) and 13 tracts (68 MW load); NEVP has 96% of that
+17005,TS POWER PLANT,NEVP,at plant Ts Power Plant; 2 plants (444 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17006,BATTLE MOUNTAIN SOLAR PROJECT,NEVP,at plant Battle Mountain Solar Project; 1 plant (126 MW) and 2 tracts (8 MW load); NEVP has 100% of that
+17007,DODGE FLAT,NEVP,at plant Dodge Flat; 1 plant (250 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17008,STAR PEAK GEOTHERMAL PLANT,NEVP,at plant Star Peak Geothermal Plant; 1 plant (22 MW) and 1 tract (10 MW load); NEVP has 100% of that
+17009,NORTH VALLEY,NEVP,at plant North Valley; 2 plants (32 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17010,JERSEY VALLEY GEOTHERMAL POWER P,NEVP,at plant Jersey Valley Geothermal Power Plant; 1 plant (16 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17011,FISH SPRINGS,NEVP,at plant Fish Springs; 2 plants (128 MW) and 1 tract (2 MW load); NEVP has 96% of that
+17012,EUREKA NV,NEVP,at population center of census tract 32011000100 in Eureka County NV; 0 plants (0 MW) and 1 tract (3 MW load); NEVP has 100% of that
+17013,BRADY,NEVP,at plant Brady; 2 plants (40 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17014,TUNGSTEN MOUNTAIN,NEVP,at plant Tungsten Mountain; 1 plant (54 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17015,WASHOE NV,NEVP,at population center of census tract 32031002616 in Washoe County NV; 0 plants (0 MW) and 13 tracts (85 MW load); NEVP has 100% of that
+17016,MCGINNESS HILLS 3,NEVP,at plant Mcginness Hills 3; 2 plants (145 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17017,PATUA ACQUISITION PROJECT LLC,NEVP,"at plant Patua Acquisition Project, Llc; 3 plants (46 MW) and 7 tracts (37 MW load); NEVP has 100% of that"
+17018,WASHOE NV 2,NEVP,at population center of census tract 32031003508 in Washoe County NV; 0 plants (0 MW) and 34 tracts (205 MW load); NEVP has 100% of that
+17019,TRACY,NEVP,at plant Tracy; 7 plants (1163 MW) and 1 tract (3 MW load); NEVP has 100% of that
+17020,STILLWATER FACILITY,NEVP,at plant Stillwater Facility; 3 plants (103 MW) and 1 tract (2 MW load); NEVP has 100% of that
+17021,WASHOE NV 3,NEVP,at population center of census tract 32031000104 in Washoe County NV; 1 plant (4 MW) and 62 tracts (300 MW load); NEVP has 100% of that
+17022,CHURCHILL NV,NEVP,at population center of census tract 32001950600 in Churchill County NV; 1 plant (20 MW) and 6 tracts (35 MW load); NEVP has 100% of that
+17023,STEAMBOAT III,NEVP,at plant Steamboat Iii; 6 plants (117 MW) and 20 tracts (111 MW load); NEVP has 100% of that
+17024,LYON NV,NEVP,at population center of census tract 32019960304 in Lyon County NV; 3 plants (7 MW) and 5 tracts (30 MW load); NEVP has 100% of that
+17025,WHITE PINE NV,NEVP,at population center of census tract 32033970200 in White Pine County NV; 0 plants (0 MW) and 3 tracts (13 MW load); NEVP has 84% of that
+17026,PLACER CA 2,NEVP,at population center of census tract 06061020106 in Placer County CA; 1 plant (12 MW) and 21 tracts (36 MW load); NEVP has 88% of that
+17027,CARSON CITY NV,NEVP,at population center of census tract 32510000602 in Carson City County NV; 0 plants (0 MW) and 19 tracts (109 MW load); NEVP has 100% of that
+17028,FORT CHURCHILL,NEVP,at plant Fort Churchill; 3 plants (252 MW) and 5 tracts (17 MW load); NEVP has 100% of that
+17029,SPRING VALLEY WIND PROJECT,NEVP,at plant Spring Valley Wind Project; 1 plant (150 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17030,DOUGLAS NV,NEVP,at population center of census tract 32005001000 in Douglas County NV; 0 plants (0 MW) and 11 tracts (46 MW load); NEVP has 89% of that
+17031,DON A CAMPBELL 2 GEOTHERMAL,NEVP,at plant Don A Campbell 2 Geothermal; 2 plants (27 MW) and 1 tract (2 MW load); NEVP has 100% of that
+17032,NYE NV,NEVP,at population center of census tract 32023960100 in Nye County NV; 0 plants (0 MW) and 1 tract (3 MW load); NEVP has 100% of that
+17033,LUNING ENERGY,NEVP,at plant Luning Energy; 1 plant (50 MW) and 1 tract (5 MW load); NEVP has 100% of that
+17034,CRESCENT DUNES SOLAR ENERGY,NEVP,at plant Crescent Dunes Solar Energy; 1 plant (125 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17035,NYE NV 2,NEVP,at population center of census tract 32023960200 in Nye County NV; 0 plants (0 MW) and 2 tracts (4 MW load); NEVP has 76% of that
+17036,ESCAPE SOLAR PLANT,NEVP,at plant Escape Solar Plant; 2 plants (288 MW) and 7 tracts (33 MW load); NEVP has 97% of that
+17037,EAGLE SHADOW MOUNTAIN SOLAR FARM,NEVP,at plant Eagle Shadow Mountain Solar Farm; 2 plants (520 MW) and 3 tracts (10 MW load); NEVP has 100% of that
+17038,GEMINI SOLAR HYBRID,NEVP,at plant Gemini Solar Hybrid; 3 plants (1595 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17039,SILVERHAWK,NEVP,at plant Silverhawk; 12 plants (4146 MW) and 0 tracts (0 MW load); NEVP has 100% of that
+17040,CLARK NV,NEVP,at population center of census tract 32003003228 in Clark County NV; 0 plants (0 MW) and 36 tracts (245 MW load); NEVP has 100% of that
+17041,LAS VEGAS GENERATING STATION,NEVP,at plant Las Vegas Generating Station; 5 plants (298 MW) and 73 tracts (467 MW load); NEVP has 100% of that
+17042,CLARK NV 2,NEVP,at population center of census tract 32003003418 in Clark County NV; 0 plants (0 MW) and 69 tracts (423 MW load); NEVP has 100% of that
+17043,NYE NV 3,NEVP,at population center of census tract 32023960407 in Nye County NV; 1 plant (14 MW) and 11 tracts (66 MW load); NEVP has 100% of that
+17044,CLARK NV 3,NEVP,at population center of census tract 32003004925 in Clark County NV; 5 plants (364 MW) and 47 tracts (300 MW load); NEVP has 100% of that
+17045,CLARK NV 4,NEVP,at population center of census tract 32003002303 in Clark County NV; 3 plants (14 MW) and 72 tracts (369 MW load); NEVP has 100% of that
+17046,CLARK NV 5,NEVP,at population center of census tract 32003005825 in Clark County NV; 0 plants (0 MW) and 59 tracts (363 MW load); NEVP has 100% of that
+17047,CLARK (NVE),NEVP,at plant Clark (Nve); 3 plants (1256 MW) and 66 tracts (402 MW load); NEVP has 100% of that
+17048,YELLOW PINE II,NEVP,at plant Yellow Pine Ii; 2 plants (384 MW) and 1 tract (3 MW load); NEVP has 100% of that
+17049,CLARK NV 6,NEVP,at population center of census tract 32003002978 in Clark County NV; 2 plants (3 MW) and 32 tracts (277 MW load); NEVP has 100% of that
+17050,CLARK NV 7,NEVP,at population center of census tract 32003002845 in Clark County NV; 2 plants (2 MW) and 62 tracts (390 MW load); NEVP has 100% of that
+17051,SEARCHLIGHT SOLAR,NEVP,at plant Searchlight Solar; 1 plant (18 MW) and 1 tract (2 MW load); NEVP has 88% of that
+18001,HILL MT,NWMT,at population center of census tract 30041040500 in Hill County MT; 0 plants (0 MW) and 7 tracts (29 MW load); NWMT has 100% of that
+18002,PHILLIPS MT,NWMT,at population center of census tract 30071060200 in Phillips County MT; 0 plants (0 MW) and 4 tracts (14 MW load); NWMT has 100% of that
+18003,CHOUTEAU MT,NWMT,at population center of census tract 30015010300 in Chouteau County MT; 0 plants (0 MW) and 1 tract (6 MW load); NWMT has 100% of that
+18004,GREENFIELD WIND - MT,NWMT,at plant Greenfield Wind - Mt; 3 plants (48 MW) and 3 tracts (10 MW load); NWMT has 100% of that
+18005,SELIS KSANKA QLISPE,NWMT,at plant Selis Ksanka Qlispe; 1 plant (228 MW) and 7 tracts (40 MW load); NWMT has 93% of that
+18006,THOMPSON FALLS,NWMT,at plant Thompson Falls; 1 plant (87 MW) and 1 tract (7 MW load); NWMT has 100% of that
+18007,MCCONE MT,NWMT,at population center of census tract 30055954000 in McCone County MT; 0 plants (0 MW) and 1 tract (3 MW load); NWMT has 100% of that
+18008,RAINBOW (MT),NWMT,at plant Rainbow (Mt); 6 plants (276 MW) and 24 tracts (125 MW load); NWMT has 100% of that
+18009,CASCADE MT,NWMT,at population center of census tract 30013010700 in Cascade County MT; 1 plant (10 MW) and 2 tracts (10 MW load); NWMT has 100% of that
+18010,SANDERS MT,NWMT,at population center of census tract 30089000100 in Sanders County MT; 0 plants (0 MW) and 4 tracts (16 MW load); NWMT has 100% of that
+18011,SOUTH PEAK WIND,NWMT,at plant South Peak Wind; 2 plants (120 MW) and 1 tract (3 MW load); NWMT has 100% of that
+18012,LEWIS AND CLARK MT,NWMT,at population center of census tract 30049000100 in Lewis and Clark County MT; 0 plants (0 MW) and 2 tracts (6 MW load); NWMT has 100% of that
+18013,FERGUS MT,NWMT,at population center of census tract 30027030202 in Fergus County MT; 0 plants (0 MW) and 3 tracts (18 MW load); NWMT has 100% of that
+18014,HOLTER,NWMT,at plant Holter; 1 plant (45 MW) and 0 tracts (0 MW load); NWMT has 100% of that
+18015,MISSOULA MT,NWMT,at population center of census tract 30063000802 in Missoula County MT; 1 plant (6 MW) and 30 tracts (188 MW load); NWMT has 100% of that
+18016,LEWIS AND CLARK MT 2,NWMT,at population center of census tract 30049000400 in Lewis and Clark County MT; 4 plants (80 MW) and 18 tracts (121 MW load); NWMT has 71% of that
+18017,JUDITH GAP WIND ENERGY CENTER,NWMT,at plant Judith Gap Wind Energy Center; 1 plant (135 MW) and 1 tract (3 MW load); NWMT has 100% of that
+18018,RAVALLI MT,NWMT,at population center of census tract 30081000204 in Ravalli County MT; 0 plants (0 MW) and 6 tracts (32 MW load); NWMT has 100% of that
+18019,TWO DOT WIND FARM,NWMT,at plant Two Dot Wind Farm; 1 plant (10 MW) and 0 tracts (0 MW load); NWMT has 100% of that
+18020,GORDON BUTTE WIND LLC,NWMT,at plant Gordon Butte Wind Llc; 1 plant (18 MW) and 1 tract (3 MW load); NWMT has 100% of that
+18021,CUSTER MT,NWMT,at population center of census tract 30017961600 in Custer County MT; 0 plants (0 MW) and 7 tracts (20 MW load); NWMT has 100% of that
+18022,MUSSELSHELL MT,NWMT,at population center of census tract 30065000100 in Musselshell County MT; 1 plant (3 MW) and 3 tracts (8 MW load); NWMT has 100% of that
+18023,MUSSELSHELL WIND PROJECT,NWMT,at plant Musselshell Wind Project; 2 plants (20 MW) and 1 tract (1 MW load); NWMT has 100% of that
+18024,RAVALLI MT 2,NWMT,at population center of census tract 30081000602 in Ravalli County MT; 0 plants (0 MW) and 8 tracts (39 MW load); NWMT has 100% of that
+18025,BROADWATER POWER PROJECT,NWMT,at plant Broadwater Power Project; 2 plants (14 MW) and 3 tracts (16 MW load); NWMT has 100% of that
+18026,DAVE GATES GENERATING STATION,NWMT,at plant Dave Gates Generating Station; 2 plants (134 MW) and 5 tracts (26 MW load); NWMT has 100% of that
+18027,BEAVER CREEK WIND FACILITY,NWMT,at plant Beaver Creek Wind Facility; 4 plants (355 MW) and 2 tracts (12 MW load); NWMT has 100% of that
+18028,BASIN CREEK PLANT,NWMT,at plant Basin Creek Plant; 1 plant (54 MW) and 10 tracts (60 MW load); NWMT has 100% of that
+18029,COLSTRIP,NWMT,at plant Colstrip; 2 plants (1518 MW) and 5 tracts (16 MW load); NWMT has 100% of that
+18030,YELLOWSTONE MT,NWMT,at population center of census tract 30111000600 in Yellowstone County MT; 4 plants (135 MW) and 33 tracts (231 MW load); NWMT has 100% of that
+18031,HARDIN GENERATOR PROJECT,NWMT,at plant Hardin Generator Project; 2 plants (110 MW) and 3 tracts (13 MW load); NWMT has 100% of that
+18032,GALLATIN MT,NWMT,at population center of census tract 30031000506 in Gallatin County MT; 0 plants (0 MW) and 23 tracts (172 MW load); NWMT has 100% of that
+18033,YELLOWSTONE COUNTY GENERATING ST,NWMT,at plant Yellowstone County Generating Station; 1 plant (166 MW) and 5 tracts (35 MW load); NWMT has 100% of that
+18034,PARK MT,NWMT,at population center of census tract 30067000400 in Park County MT; 0 plants (0 MW) and 5 tracts (27 MW load); NWMT has 100% of that
+18035,MADISON DAM,NWMT,at plant Madison Dam; 1 plant (16 MW) and 5 tracts (19 MW load); NWMT has 100% of that
+18036,APEX SOLAR,NWMT,at plant Apex Solar; 1 plant (80 MW) and 3 tracts (15 MW load); NWMT has 100% of that
+18037,MYSTIC,NWMT,at plant Mystic; 1 plant (12 MW) and 3 tracts (10 MW load); NWMT has 82% of that
+18038,SALMON DIESEL,NWMT,at plant Salmon Diesel; 1 plant (5 MW) and 3 tracts (13 MW load); NWMT has 71% of that
+18039,SHERIDAN WY,NWMT,at population center of census tract 56033000200 in Sheridan County WY; 0 plants (0 MW) and 7 tracts (106 MW load); NWMT has 77% of that
+18040,LAKE (WY),NWMT,at plant Lake (Wy); 2 plants (5 MW) and 2 tracts (3 MW load); NWMT has 100% of that
+19001,PRYOR MOUNTAIN WIND,PACE,at plant Pryor Mountain Wind; 3 plants (243 MW) and 2 tracts (5 MW load); PACE has 98% of that
+19002,BIRCH CREEK POWER,PACE,at plant Birch Creek Power; 2 plants (5 MW) and 2 tracts (6 MW load); PACE has 100% of that
+19003,MADISON ID,PACE,at population center of census tract 16065950301 in Madison County ID; 1 plant (5 MW) and 17 tracts (137 MW load); PACE has 100% of that
+19004,GOSHEN PHASE II,PACE,at plant Goshen Phase Ii; 4 plants (366 MW) and 2 tracts (22 MW load); PACE has 85% of that
+19005,BONNEVILLE ID,PACE,at population center of census tract 16019971402 in Bonneville County ID; 7 plants (212 MW) and 27 tracts (223 MW load); PACE has 100% of that
+19006,BINGHAM ID,PACE,at population center of census tract 16011950502 in Bingham County ID; 0 plants (0 MW) and 6 tracts (48 MW load); PACE has 72% of that
+19007,CEDAR SPRINGS WIND IV,PACE,at plant Cedar Springs Wind Iv; 5 plants (904 MW) and 0 tracts (0 MW load); PACE has 57% of that
+19008,CEDAR SPRINGS II,PACE,at plant Cedar Springs Ii; 2 plants (400 MW) and 2 tracts (28 MW load); PACE has 100% of that
+19009,NATRONA WY,PACE,at population center of census tract 56025000300 in Natrona County WY; 1 plant (17 MW) and 20 tracts (274 MW load); PACE has 100% of that
+19010,DAVE JOHNSTON,PACE,at plant Dave Johnston; 3 plants (1025 MW) and 2 tracts (20 MW load); PACE has 100% of that
+19011,GRACE,PACE,at plant Grace; 4 plants (51 MW) and 3 tracts (20 MW load); PACE has 100% of that
+19012,ONEIDA,PACE,at plant Oneida; 2 plants (30 MW) and 4 tracts (34 MW load); PACE has 100% of that
+19013,TB FLATS,PACE,at plant Tb Flats; 2 plants (633 MW) and 0 tracts (0 MW load); PACE has 100% of that
+19014,EKOLA FLATS,PACE,at plant Ekola Flats; 2 plants (397 MW) and 1 tract (5 MW load); PACE has 100% of that
+19015,BOSWELL WIND,PACE,at plant Boswell Wind; 1 plant (330 MW) and 0 tracts (0 MW load); PACE has 100% of that
+19016,SHUTE CREEK FACILITY,PACE,at plant Shute Creek Facility; 2 plants (112 MW) and 0 tracts (0 MW load); PACE has 90% of that
+19017,CARBON WY,PACE,at population center of census tract 56007967800 in Carbon County WY; 1 plant (4 MW) and 3 tracts (34 MW load); PACE has 100% of that
+19018,SAGE SOLAR I-III,PACE,at plant Sage Solar I-Iii; 1 plant (58 MW) and 1 tract (3 MW load); PACE has 100% of that
+19019,NAUGHTON,PACE,at plant Naughton; 1 plant (604 MW) and 2 tracts (16 MW load); PACE has 100% of that
+19020,CACHE UT,PACE,at population center of census tract 49005000800 in Cache County UT; 4 plants (26 MW) and 26 tracts (159 MW load); PACE has 100% of that
+19021,JIM BRIDGER,PACE,at plant Jim Bridger; 1 plant (2119 MW) and 1 tract (5 MW load); PACE has 100% of that
+19022,ROCKET SOLAR LLC,PACE,"at plant Rocket Solar, Llc; 1 plant (80 MW) and 1 tract (4 MW load); PACE has 100% of that"
+19023,SWEETWATER SOLAR,PACE,at plant Sweetwater Solar; 3 plants (153 MW) and 2 tracts (21 MW load); PACE has 100% of that
+19024,SWEETWATER WY,PACE,at population center of census tract 56037970902 in Sweetwater County WY; 1 plant (12 MW) and 10 tracts (119 MW load); PACE has 100% of that
+19025,ROCK CREEK WIND,PACE,at plant Rock Creek Wind; 4 plants (882 MW) and 0 tracts (0 MW load); PACE has 100% of that
+19026,BOX ELDER UT,PACE,at population center of census tract 49003960701 in Box Elder County UT; 1 plant (2 MW) and 9 tracts (47 MW load); PACE has 100% of that
+19027,CARBON WY 2,PACE,at population center of census tract 56007968000 in Carbon County WY; 0 plants (0 MW) and 1 tract (11 MW load); PACE has 100% of that
+19028,ALBANY WY,PACE,at population center of census tract 56001963600 in Albany County WY; 0 plants (0 MW) and 11 tracts (127 MW load); PACE has 53% of that
+19029,TRANSALTA WYOMING WIND,PACE,at plant Transalta Wyoming Wind; 3 plants (285 MW) and 0 tracts (0 MW load); PACE has 100% of that
+19030,UINTA WY,PACE,at population center of census tract 56041975202 in Uinta County WY; 0 plants (0 MW) and 2 tracts (22 MW load); PACE has 100% of that
+19031,UINTA WY 2,PACE,at population center of census tract 56041975302 in Uinta County WY; 0 plants (0 MW) and 4 tracts (48 MW load); PACE has 100% of that
+19032,WEBER UT,PACE,at population center of census tract 49057201100 in Weber County UT; 3 plants (10 MW) and 56 tracts (311 MW load); PACE has 99% of that
+19033,DAVIS UT,PACE,at population center of census tract 49011125801 in Davis County UT; 3 plants (7 MW) and 53 tracts (350 MW load); PACE has 100% of that
+19034,ELEKTRON SOLAR LLC,PACE,"at plant Elektron Solar, Llc; 2 plants (155 MW) and 0 tracts (0 MW load); PACE has 100% of that"
+19035,GADSBY,PACE,at plant Gadsby; 7 plants (611 MW) and 77 tracts (396 MW load); PACE has 100% of that
+19036,ELKO NV 3,PACE,at population center of census tract 32007951500 in Elko County NV; 0 plants (0 MW) and 2 tracts (9 MW load); PACE has 100% of that
+19037,SUMMIT UT,PACE,at population center of census tract 49043964307 in Summit County UT; 3 plants (12 MW) and 13 tracts (47 MW load); PACE has 100% of that
+19038,SALT LAKE UT,PACE,at population center of census tract 49035113801 in Salt Lake County UT; 4 plants (257 MW) and 75 tracts (475 MW load); PACE has 100% of that
+19039,SALT LAKE UT 2,PACE,at population center of census tract 49035112504 in Salt Lake County UT; 4 plants (43 MW) and 92 tracts (533 MW load); PACE has 100% of that
+19040,TOOELE UT,PACE,at population center of census tract 49045130706 in Tooele County UT; 1 plant (2 MW) and 15 tracts (87 MW load); PACE has 100% of that
+19041,WASATCH UT,PACE,at population center of census tract 49051960100 in Wasatch County UT; 5 plants (38 MW) and 11 tracts (48 MW load); PACE has 94% of that
+19042,UTAH UT,PACE,at population center of census tract 49049010128 in Utah County UT; 0 plants (0 MW) and 60 tracts (402 MW load); PACE has 100% of that
+19043,LAKE SIDE POWER PLANT,PACE,at plant Lake Side Power Plant; 3 plants (1202 MW) and 82 tracts (406 MW load); PACE has 100% of that
+19044,DUCHESNE UT,PACE,at population center of census tract 49013940502 in Duchesne County UT; 1 plant (1 MW) and 5 tracts (31 MW load); PACE has 75% of that
+19045,FARADAY SOLAR,PACE,at plant Faraday Solar; 1 plant (525 MW) and 0 tracts (0 MW load); PACE has 100% of that
+19046,BONANZA,PACE,at plant Bonanza; 1 plant (470 MW) and 0 tracts (0 MW load); PACE has 100% of that
+19047,NEBO POWER STATION,PACE,at plant Nebo Power Station; 7 plants (187 MW) and 37 tracts (184 MW load); PACE has 100% of that
+19048,CURRANT CREEK,PACE,at plant Currant Creek; 2 plants (604 MW) and 2 tracts (15 MW load); PACE has 100% of that
+19049,GRAPHITE SOLAR I,PACE,at plant Graphite Solar I; 2 plants (131 MW) and 5 tracts (25 MW load); PACE has 100% of that
+19050,HUNTINGTON,PACE,at plant Huntington; 2 plants (949 MW) and 1 tract (5 MW load); PACE has 100% of that
+19051,SANPETE UT,PACE,at population center of census tract 49039972401 in Sanpete County UT; 4 plants (5 MW) and 7 tracts (35 MW load); PACE has 100% of that
+19052,HUNTER,PACE,at plant Hunter; 5 plants (1766 MW) and 2 tracts (7 MW load); PACE has 100% of that
+19053,PAVANT SOLAR III,PACE,at plant Pavant Solar Iii; 3 plants (120 MW) and 1 tract (6 MW load); PACE has 100% of that
+19054,SIGURD SOLAR LLC,PACE,at plant Sigurd Solar Llc; 1 plant (80 MW) and 5 tracts (27 MW load); PACE has 100% of that
+19055,COVE FORT,PACE,at plant Cove Fort; 2 plants (28 MW) and 2 tracts (7 MW load); PACE has 100% of that
+19056,ESCALANTE SOLAR III LLC,PACE,"at plant Escalante Solar Iii, Llc; 15 plants (700 MW) and 1 tract (3 MW load); PACE has 56% of that"
+19057,BOULDER,PACE,at plant Boulder; 1 plant (4 MW) and 2 tracts (6 MW load); PACE has 61% of that
+19058,LATIGO WIND PARK,PACE,at plant Latigo Wind Park; 1 plant (62 MW) and 1 tract (4 MW load); PACE has 93% of that
+19059,UTAH RED HILLS RENEWABLE ENERGY ,PACE,at plant Utah Red Hills Renewable Energy Park; 2 plants (83 MW) and 2 tracts (8 MW load); PACE has 100% of that
+19060,LINCOLN NV,PACE,at population center of census tract 32017950100 in Lincoln County NV; 0 plants (0 MW) and 2 tracts (7 MW load); PACE has 54% of that
+19061,THREE PEAKS POWER,PACE,at plant Three Peaks Power; 13 plants (525 MW) and 11 tracts (65 MW load); PACE has 100% of that
+19062,COVE MOUNTAIN SOLAR 2,PACE,at plant Cove Mountain Solar 2; 4 plants (263 MW) and 1 tract (4 MW load); PACE has 100% of that
+19063,RED MESA SOLAR PROJECT,PACE,at plant Red Mesa Solar Project; 1 plant (72 MW) and 2 tracts (11 MW load); PACE has 95% of that
+19064,MILLCREEK POWER GENERATION,PACE,at plant Millcreek Power Generation; 9 plants (144 MW) and 33 tracts (213 MW load); PACE has 100% of that
+19065,KANE UT,PACE,at population center of census tract 49025130200 in Kane County UT; 0 plants (0 MW) and 3 tracts (12 MW load); PACE has 100% of that
+19066,MOHAVE AZ,PACE,at population center of census tract 04015950103 in Mohave County AZ; 0 plants (0 MW) and 3 tracts (11 MW load); PACE has 100% of that
+19067,MOHAVE AZ 2,PACE,at population center of census tract 04015950101 in Mohave County AZ; 0 plants (0 MW) and 1 tract (5 MW load); PACE has 100% of that
+20001,SWIFT 1,PACW,at plant Swift 1; 2 plants (427 MW) and 1 tract (0 MW load); PACW has 100% of that
+20002,WALLA WALLA WA,PACW,at population center of census tract 53071920701 in Walla Walla County WA; 1 plant (2 MW) and 16 tracts (96 MW load); PACW has 98% of that
+20003,MERWIN,PACW,at plant Merwin; 1 plant (151 MW) and 8 tracts (52 MW load); PACW has 100% of that
+20004,UMATILLA OR 2,PACW,at population center of census tract 41059950601 in Umatilla County OR; 2 plants (5 MW) and 7 tracts (42 MW load); PACW has 100% of that
+20005,CLARK WA,PACW,at population center of census tract 53011041110 in Clark County WA; 2 plants (231 MW) and 91 tracts (522 MW load); PACW has 59% of that
+20006,DESCHUTES OR,PACW,at population center of census tract 41017001004 in Deschutes County OR; 2 plants (66 MW) and 16 tracts (114 MW load); PACW has 100% of that
+20007,MILLICAN SOLAR ENERGY LLC,PACW,at plant Millican Solar Energy Llc; 2 plants (110 MW) and 4 tracts (22 MW load); PACW has 100% of that
+20008,DESCHUTES OR 2,PACW,at population center of census tract 41017001501 in Deschutes County OR; 6 plants (40 MW) and 32 tracts (234 MW load); PACW has 100% of that
+20009,COOS OR,PACW,at population center of census tract 41011000701 in Coos County OR; 0 plants (0 MW) and 22 tracts (113 MW load); PACW has 100% of that
+20010,LEMOLO 2,PACW,at plant Lemolo 2; 8 plants (204 MW) and 0 tracts (0 MW load); PACW has 100% of that
+20011,DOUGLAS OR,PACW,at population center of census tract 41019150001 in Douglas County OR; 5 plants (57 MW) and 25 tracts (163 MW load); PACW has 100% of that
+20012,LOST CREEK,PACW,at plant Lost Creek; 7 plants (111 MW) and 3 tracts (17 MW load); PACW has 100% of that
+20013,JOSEPHINE OR,PACW,at population center of census tract 41033360703 in Josephine County OR; 2 plants (5 MW) and 24 tracts (159 MW load); PACW has 100% of that
+20014,JACKSON OR,PACW,at population center of census tract 41029000405 in Jackson County OR; 6 plants (70 MW) and 47 tracts (340 MW load); PACW has 96% of that
+20015,AIRPORT SOLAR,PACW,at plant Airport Solar; 6 plants (78 MW) and 1 tract (9 MW load); PACW has 100% of that
+20016,CURRY OR,PACW,at population center of census tract 41015950301 in Curry County OR; 0 plants (0 MW) and 6 tracts (33 MW load); PACW has 100% of that
+20017,SKYSOL,PACW,at plant Skysol; 5 plants (92 MW) and 6 tracts (13 MW load); PACW has 100% of that
+20018,SISKIYOU CA,PACW,at population center of census tract 06093000702 in Siskiyou County CA; 1 plant (2 MW) and 7 tracts (16 MW load); PACW has 100% of that
+20019,MODOC CA,PACW,at population center of census tract 06049000100 in Modoc County CA; 0 plants (0 MW) and 3 tracts (5 MW load); PACW has 100% of that
+20020,ROSEBURG FOREST PRODUCTS BIOMASS,PACW,at plant Roseburg Forest Products Biomass; 2 plants (14 MW) and 7 tracts (13 MW load); PACW has 97% of that
+21001,PORT WESTWARD UNIT 2,PGE,at plant Port Westward Unit 2; 4 plants (1133 MW) and 3 tracts (16 MW load); PGE has 98% of that
+21002,CLATSOP OR,PGE,at population center of census tract 41007950600 in Clatsop County OR; 0 plants (0 MW) and 11 tracts (68 MW load); PGE has 100% of that
+21003,COYOTE SPRINGS,PGE,at plant Coyote Springs; 3 plants (950 MW) and 2 tracts (15 MW load); PGE has 68% of that
+21004,MULTNOMAH OR,PGE,at population center of census tract 41051005101 in Multnomah County OR; 2 plants (201 MW) and 131 tracts (818 MW load); PGE has 56% of that
+21005,WASHINGTON OR,PGE,at population center of census tract 41067032413 in Washington County OR; 3 plants (80 MW) and 87 tracts (649 MW load); PGE has 100% of that
+21006,MULTNOMAH OR 2,PGE,at population center of census tract 41051009703 in Multnomah County OR; 2 plants (203 MW) and 103 tracts (828 MW load); PGE has 93% of that
+21007,TILLAMOOK OR,PGE,at population center of census tract 41057960402 in Tillamook County OR; 1 plant (1 MW) and 9 tracts (41 MW load); PGE has 98% of that
+21008,WASHINGTON OR 2,PGE,at population center of census tract 41067032005 in Washington County OR; 5 plants (40 MW) and 97 tracts (742 MW load); PGE has 100% of that
+21009,CLACKAMAS OR,PGE,at population center of census tract 41005024200 in Clackamas County OR; 21 plants (207 MW) and 14 tracts (110 MW load); PGE has 100% of that
+21010,YAMHILL OR,PGE,at population center of census tract 41071030702 in Yamhill County OR; 17 plants (42 MW) and 15 tracts (138 MW load); PGE has 100% of that
+21011,WILLIAMS ACRES SOLAR,PGE,at plant Williams Acres Solar; 28 plants (63 MW) and 17 tracts (146 MW load); PGE has 100% of that
+21012,LINCOLN OR,PGE,at population center of census tract 41041950304 in Lincoln County OR; 1 plant (2 MW) and 8 tracts (35 MW load); PGE has 100% of that
+21013,MARION OR,PGE,at population center of census tract 41047000900 in Marion County OR; 12 plants (26 MW) and 66 tracts (595 MW load); PGE has 100% of that
+21014,ROUND BUTTE,PGE,at plant Round Butte; 8 plants (511 MW) and 8 tracts (41 MW load); PGE has 84% of that
+22001,KIT CARSON CO-OP,PNM,at plant Kit Carson Co-Op; 4 plants (28 MW) and 2 tracts (5 MW load); PNM has 100% of that
+22002,BLUFFVIEW,PNM,at plant Bluffview; 2 plants (376 MW) and 25 tracts (92 MW load); PNM has 64% of that
+22003,TAOS MESA ENERGY FACILITY HYBRID,PNM,at plant Taos Mesa Energy Facility Hybrid; 5 plants (44 MW) and 9 tracts (32 MW load); PNM has 100% of that
+22004,SHALLOW BASKET,PNM,at plant Shallow Basket; 4 plants (312 MW) and 1 tract (2 MW load); PNM has 100% of that
+22005,APACHE AZ,PNM,at population center of census tract 04001944202 in Apache County AZ; 0 plants (0 MW) and 5 tracts (29 MW load); PNM has 72% of that
+22006,RIO ARRIBA NM,PNM,at population center of census tract 35039944100 in Rio Arriba County NM; 3 plants (21 MW) and 17 tracts (64 MW load); PNM has 80% of that
+22007,ARROYO SOLAR ENERGY STORAGE HYBR,PNM,at plant Arroyo Solar Energy Storage Hybrid; 1 plant (450 MW) and 2 tracts (4 MW load); PNM has 100% of that
+22008,APACHE AZ 2,PNM,at population center of census tract 04001944000 in Apache County AZ; 0 plants (0 MW) and 7 tracts (27 MW load); PNM has 100% of that
+22009,SANTA FE NM,PNM,at population center of census tract 35049001106 in Santa Fe County NM; 1 plant (10 MW) and 53 tracts (147 MW load); PNM has 100% of that
+22010,SAN MIGUEL NM,PNM,at population center of census tract 35047957200 in San Miguel County NM; 5 plants (32 MW) and 11 tracts (30 MW load); PNM has 100% of that
+22011,MCKINLEY NM,PNM,at population center of census tract 35031945300 in McKinley County NM; 1 plant (8 MW) and 19 tracts (46 MW load); PNM has 100% of that
+22012,APACHE AZ 3,PNM,at population center of census tract 04001945002 in Apache County AZ; 0 plants (0 MW) and 2 tracts (8 MW load); PNM has 63% of that
+22013,ESCALANTE (NM),PNM,at plant Escalante (Nm); 2 plants (202 MW) and 5 tracts (11 MW load); PNM has 100% of that
+22014,SANDOVAL NM,PNM,at population center of census tract 35043010733 in Sandoval County NM; 5 plants (113 MW) and 32 tracts (160 MW load); PNM has 100% of that
+22015,RED MESA WIND LLC,PNM,at plant Red Mesa Wind Llc; 2 plants (110 MW) and 1 tract (4 MW load); PNM has 100% of that
+22016,ATRISCO SOLAR LLC,PNM,at plant Atrisco Solar Llc; 8 plants (924 MW) and 8 tracts (32 MW load); PNM has 100% of that
+22017,BERNALILLO NM,PNM,at population center of census tract 35001003707 in Bernalillo County NM; 5 plants (161 MW) and 103 tracts (394 MW load); PNM has 100% of that
+22018,MCKINLEY NM 2,PNM,at population center of census tract 35031940301 in McKinley County NM; 0 plants (0 MW) and 6 tracts (13 MW load); PNM has 100% of that
+22019,ROUTE 66 ENERGY STORAGE,PNM,at plant Route 66 Energy Storage; 3 plants (104 MW) and 7 tracts (21 MW load); PNM has 100% of that
+22020,BERNALILLO NM 2,PNM,at population center of census tract 35001004501 in Bernalillo County NM; 8 plants (186 MW) and 60 tracts (249 MW load); PNM has 100% of that
+22021,BRITTON SOLAR ENERGY CENTER,PNM,at plant Britton Solar Energy Center; 2 plants (52 MW) and 8 tracts (32 MW load); PNM has 100% of that
+22022,ARAGONNE WIND LLC,PNM,at plant Aragonne Wind Llc; 1 plant (235 MW) and 1 tract (5 MW load); PNM has 100% of that
+22023,LA JOYA NM,PNM,at plant La Joya Nm; 2 plants (604 MW) and 1 tract (0 MW load); PNM has 100% of that
+22024,SKY RANCH SOLAR,PNM,at plant Sky Ranch Solar; 14 plants (604 MW) and 24 tracts (79 MW load); PNM has 100% of that
+22025,NEW MEXICO WIND ENERGY CENTER,PNM,at plant New Mexico Wind Energy Center; 2 plants (256 MW) and 0 tracts (0 MW load); PNM has 100% of that
+22026,HIGH LONESOME MESA LLC,PNM,at plant High Lonesome Mesa Llc; 1 plant (100 MW) and 1 tract (2 MW load); PNM has 100% of that
+22027,CLINES CORNERS WIND FARM LLC,PNM,at plant Clines Corners Wind Farm Llc; 4 plants (1052 MW) and 0 tracts (0 MW load); PNM has 100% of that
+22028,SOCORRO NM,PNM,at population center of census tract 35053978302 in Socorro County NM; 0 plants (0 MW) and 6 tracts (17 MW load); PNM has 100% of that
+22029,LINCOLN NM,PNM,at population center of census tract 35027960603 in Lincoln County NM; 1 plant (3 MW) and 10 tracts (25 MW load); PNM has 100% of that
+22030,GREENLEE AZ,PNM,at population center of census tract 04011960200 in Greenlee County AZ; 0 plants (0 MW) and 3 tracts (14 MW load); PNM has 100% of that
+22031,OTERO NM,PNM,at population center of census tract 35035000200 in Otero County NM; 3 plants (18 MW) and 18 tracts (53 MW load); PNM has 63% of that
+22032,CHINO MINES,PNM,at plant Chino Mines; 2 plants (51 MW) and 10 tracts (29 MW load); PNM has 100% of that
+22033,LUNA ENERGY FACILITY,PNM,at plant Luna Energy Facility; 3 plants (570 MW) and 7 tracts (26 MW load); PNM has 100% of that
+22034,PYRAMID,PNM,at plant Pyramid; 3 plants (249 MW) and 2 tracts (4 MW load); PNM has 100% of that
+22035,AFTON GENERATING STATION,PNM,at plant Afton Generating Station; 5 plants (265 MW) and 46 tracts (173 MW load); PNM has 55% of that
+23001,SIDNEY SOLAR,PSCO,at plant Sidney Solar; 4 plants (239 MW) and 3 tracts (16 MW load); PSCO has 98% of that
+23002,PANORAMA WIND LLC,PSCO,"at plant Panorama Wind, Llc; 4 plants (866 MW) and 0 tracts (0 MW load); PSCO has 83% of that"
+23003,LOGAN WIND ENERGY,PSCO,at plant Logan Wind Energy; 3 plants (463 MW) and 1 tract (1 MW load); PSCO has 100% of that
+23004,RAWHIDE,PSCO,at plant Rawhide; 3 plants (721 MW) and 4 tracts (12 MW load); PSCO has 100% of that
+23005,LARIMER CO,PSCO,at population center of census tract 08069001602 in Larimer County CO; 8 plants (166 MW) and 66 tracts (322 MW load); PSCO has 76% of that
+23006,HAYDEN,PSCO,at plant Hayden; 1 plant (441 MW) and 2 tracts (5 MW load); PSCO has 100% of that
+23007,WELD CO,PSCO,at population center of census tract 08123001201 in Weld County CO; 13 plants (45 MW) and 42 tracts (188 MW load); PSCO has 87% of that
+23008,FORT ST VRAIN,PSCO,at plant Fort St Vrain; 18 plants (1076 MW) and 8 tracts (50 MW load); PSCO has 97% of that
+23009,PAWNEE,PSCO,at plant Pawnee; 10 plants (987 MW) and 9 tracts (36 MW load); PSCO has 97% of that
+23010,JM SHAFER GENERATING STATION,PSCO,at plant Jm Shafer Generating Station; 10 plants (1064 MW) and 26 tracts (104 MW load); PSCO has 92% of that
+23011,ROCKY MOUNTAIN ENERGY CENTER,PSCO,at plant Rocky Mountain Energy Center; 7 plants (905 MW) and 1 tract (7 MW load); PSCO has 81% of that
+23012,BOULDER CO,PSCO,at population center of census tract 08013012501 in Boulder County CO; 16 plants (418 MW) and 73 tracts (327 MW load); PSCO has 98% of that
+23013,CHEROKEE,PSCO,at plant Cherokee; 4 plants (899 MW) and 137 tracts (709 MW load); PSCO has 100% of that
+23014,BLUE SPRUCE ENERGY CENTER,PSCO,at plant Blue Spruce Energy Center; 43 plants (520 MW) and 14 tracts (96 MW load); PSCO has 100% of that
+23015,DENVER CO,PSCO,at population center of census tract 08031000904 in Denver County CO; 3 plants (164 MW) and 182 tracts (777 MW load); PSCO has 100% of that
+23016,ARAPAHOE CO,PSCO,at population center of census tract 08005080700 in Arapahoe County CO; 4 plants (10 MW) and 150 tracts (715 MW load); PSCO has 99% of that
+23017,TITAN SOLAR,PSCO,at plant Titan Solar; 1 plant (50 MW) and 2 tracts (13 MW load); PSCO has 100% of that
+23018,CABIN CREEK,PSCO,at plant Cabin Creek; 3 plants (347 MW) and 7 tracts (22 MW load); PSCO has 99% of that
+23019,EAGLE CO,PSCO,at population center of census tract 08037000402 in Eagle County CO; 1 plant (8 MW) and 12 tracts (50 MW load); PSCO has 100% of that
+23020,DILLON HYDRO PLANT,PSCO,at plant Dillon Hydro Plant; 1 plant (2 MW) and 13 tracts (36 MW load); PSCO has 100% of that
+23021,ARAPAHOE CO 2,PSCO,at population center of census tract 08005005633 in Arapahoe County CO; 2 plants (4 MW) and 111 tracts (488 MW load); PSCO has 99% of that
+23022,DOUGLAS CO,PSCO,at population center of census tract 08035014006 in Douglas County CO; 0 plants (0 MW) and 58 tracts (348 MW load); PSCO has 98% of that
+23023,AMERESCO HCE SOLAR LLC,PSCO,at plant Ameresco Hce Solar Llc; 3 plants (21 MW) and 9 tracts (48 MW load); PSCO has 100% of that
+23024,GARFIELD CO,PSCO,at population center of census tract 08045952100 in Garfield County CO; 10 plants (75 MW) and 6 tracts (34 MW load); PSCO has 80% of that
+23025,LIMON WIND I,PSCO,at plant Limon Wind I; 4 plants (853 MW) and 1 tract (4 MW load); PSCO has 100% of that
+23026,PITKIN COUNTY SOLAR,PSCO,at plant Pitkin County Solar; 2 plants (10 MW) and 8 tracts (28 MW load); PSCO has 71% of that
+23027,RUSH CREEK WIND,PSCO,at plant Rush Creek Wind; 2 plants (734 MW) and 2 tracts (5 MW load); PSCO has 82% of that
+23028,BRONCO PLAINS WIND LLC,PSCO,"at plant Bronco Plains Wind, Llc; 3 plants (604 MW) and 1 tract (3 MW load); PSCO has 82% of that"
+23029,MESA CO,PSCO,at population center of census tract 08077000602 in Mesa County CO; 8 plants (27 MW) and 32 tracts (172 MW load); PSCO has 99% of that
+23030,CHEYENNE RIDGE WIND FARM,PSCO,at plant Cheyenne Ridge Wind Farm; 1 plant (498 MW) and 2 tracts (2 MW load); PSCO has 100% of that
+23031,GOLDEN WEST POWER PARTNERS LLC,PSCO,at plant Golden West Power Partners Llc; 2 plants (285 MW) and 3 tracts (13 MW load); PSCO has 87% of that
+23032,CHAFFEE CO,PSCO,at population center of census tract 08015000300 in Chaffee County CO; 3 plants (6 MW) and 8 tracts (28 MW load); PSCO has 100% of that
+23033,GRAND UT,PSCO,at population center of census tract 49019000200 in Grand County UT; 0 plants (0 MW) and 3 tracts (12 MW load); PSCO has 100% of that
+23034,FREMONT CO,PSCO,at population center of census tract 08043979100 in Fremont County CO; 1 plant (2 MW) and 17 tracts (61 MW load); PSCO has 68% of that
+23035,COMANCHE (CO),PSCO,at plant Comanche (Co); 16 plants (3208 MW) and 57 tracts (189 MW load); PSCO has 65% of that
+23036,LAMAR PLANT,PSCO,at plant Lamar Plant; 2 plants (9 MW) and 6 tracts (15 MW load); PSCO has 63% of that
+23037,PEAK VIEW WIND FARM,PSCO,at plant Peak View Wind Farm; 4 plants (157 MW) and 2 tracts (6 MW load); PSCO has 95% of that
+23038,COLORADO GREEN HOLDINGS LLC,PSCO,at plant Colorado Green Holdings Llc; 6 plants (320 MW) and 2 tracts (4 MW load); PSCO has 76% of that
+23039,HOOPER SOLAR,PSCO,at plant Hooper Solar; 7 plants (148 MW) and 6 tracts (20 MW load); PSCO has 100% of that
+23040,ALAMOSA,PSCO,at plant Alamosa; 7 plants (36 MW) and 8 tracts (29 MW load); PSCO has 98% of that
+23041,SPANISH PEAKS SOLAR,PSCO,at plant Spanish Peaks Solar; 3 plants (179 MW) and 6 tracts (16 MW load); PSCO has 95% of that
+23042,LAS ANIMAS CO,PSCO,at population center of census tract 08071000800 in Las Animas County CO; 0 plants (0 MW) and 1 tract (3 MW load); PSCO has 100% of that
+23043,UNION NM,PSCO,at population center of census tract 35059950200 in Union County NM; 0 plants (0 MW) and 1 tract (4 MW load); PSCO has 100% of that
+24001,FERNDALE GENERATING STATION,PSEI,at plant Ferndale Generating Station; 2 plants (404 MW) and 16 tracts (75 MW load); PSEI has 100% of that
+24002,WHATCOM WA,PSEI,at population center of census tract 53073000501 in Whatcom County WA; 2 plants (285 MW) and 39 tracts (230 MW load); PSEI has 100% of that
+24003,LOWER BAKER,PSEI,at plant Lower Baker; 6 plants (228 MW) and 4 tracts (15 MW load); PSEI has 96% of that
+24004,SAN JUAN WA,PSEI,at population center of census tract 53055960400 in San Juan County WA; 0 plants (0 MW) and 8 tracts (24 MW load); PSEI has 100% of that
+24005,FREDONIA (WA),PSEI,at plant Fredonia (Wa); 3 plants (425 MW) and 39 tracts (174 MW load); PSEI has 100% of that
+24006,ISLAND WA,PSEI,at population center of census tract 53029971100 in Island County WA; 1 plant (8 MW) and 28 tracts (138 MW load); PSEI has 75% of that
+24007,KING WA,PSEI,at population center of census tract 53033005201 in King County WA; 2 plants (17 MW) and 159 tracts (878 MW load); PSEI has 68% of that
+24008,KING WA 2,PSEI,at population center of census tract 53033023100 in King County WA; 0 plants (0 MW) and 96 tracts (641 MW load); PSEI has 81% of that
+24009,SNOQUALMIE,PSEI,at plant Snoqualmie; 9 plants (137 MW) and 12 tracts (73 MW load); PSEI has 78% of that
+24010,KING WA 3,PSEI,at population center of census tract 53033026400 in King County WA; 0 plants (0 MW) and 92 tracts (560 MW load); PSEI has 90% of that
+24011,KING WA 4,PSEI,at population center of census tract 53033029702 in King County WA; 1 plant (5 MW) and 104 tracts (666 MW load); PSEI has 100% of that
+24012,PIERCE WA 2,PSEI,at population center of census tract 53053062600 in Pierce County WA; 0 plants (0 MW) and 102 tracts (627 MW load); PSEI has 95% of that
+24013,PIERCE WA 3,PSEI,at population center of census tract 53053070309 in Pierce County WA; 1 plant (2 MW) and 37 tracts (246 MW load); PSEI has 100% of that
+24014,FREDERICKSON POWER LP,PSEI,at plant Frederickson Power Lp; 5 plants (474 MW) and 53 tracts (355 MW load); PSEI has 61% of that
+24015,CLEARWATER WIND II,PSEI,at plant Clearwater Wind Ii; 4 plants (776 MW) and 1 tract (2 MW load); PSEI has 47% of that
+24016,MINT FARM GENERATING STATION,PSEI,at plant Mint Farm Generating Station; 3 plants (375 MW) and 28 tracts (139 MW load); PSEI has 53% of that
+25001,BOUNDARY,SCL,at plant Boundary; 3 plants (1236 MW) and 1 tract (3 MW load); SCL has 92% of that
+25002,ROSS,SCL,at plant Ross; 3 plants (825 MW) and 0 tracts (0 MW load); SCL has 100% of that
+25003,KITSAP WA,SCL,at population center of census tract 53035091600 in Kitsap County WA; 1 plant (0 MW) and 54 tracts (330 MW load); SCL has 59% of that
+26001,NAVAJO AZ 5,SRP,at population center of census tract 04017940010 in Navajo County AZ; 0 plants (0 MW) and 6 tracts (26 MW load); SRP has 61% of that
+26002,BABBITT RANCH ENERGY CENTER,SRP,at plant Babbitt Ranch Energy Center; 1 plant (163 MW) and 2 tracts (6 MW load); SRP has 97% of that
+26003,CORONADO,SRP,at plant Coronado; 1 plant (762 MW) and 3 tracts (12 MW load); SRP has 100% of that
+26004,GILA AZ,SRP,at population center of census tract 04007000301 in Gila County AZ; 0 plants (0 MW) and 7 tracts (39 MW load); SRP has 81% of that
+26005,ROOSEVELT,SRP,at plant Roosevelt; 1 plant (34 MW) and 1 tract (2 MW load); SRP has 100% of that
+26006,HORSE MESA,SRP,at plant Horse Mesa; 3 plants (221 MW) and 0 tracts (0 MW load); SRP has 100% of that
+26007,AGUA FRIA,SRP,at plant Agua Fria; 2 plants (791 MW) and 120 tracts (817 MW load); SRP has 64% of that
+26008,MARICOPA AZ 7,SRP,at population center of census tract 04013082024 in Maricopa County AZ; 2 plants (261 MW) and 52 tracts (371 MW load); SRP has 73% of that
+26009,MARICOPA AZ 8,SRP,at population center of census tract 04013422630 in Maricopa County AZ; 1 plant (5 MW) and 68 tracts (424 MW load); SRP has 100% of that
+26010,PALO VERDE,SRP,at plant Palo Verde; 17 plants (9023 MW) and 3 tracts (25 MW load); SRP has 69% of that
+26011,GILA AZ 2,SRP,at population center of census tract 04007001200 in Gila County AZ; 0 plants (0 MW) and 9 tracts (44 MW load); SRP has 100% of that
+26012,KYRENE,SRP,at plant Kyrene; 2 plants (417 MW) and 83 tracts (525 MW load); SRP has 55% of that
+26013,SANTAN,SRP,at plant Santan; 1 plant (1286 MW) and 90 tracts (605 MW load); SRP has 98% of that
+26014,SONORAN SOLAR ENERGY,SRP,at plant Sonoran Solar Energy; 2 plants (770 MW) and 4 tracts (34 MW load); SRP has 93% of that
+26015,PINAL AZ 2,SRP,at population center of census tract 04021000224 in Pinal County AZ; 4 plants (128 MW) and 33 tracts (254 MW load); SRP has 95% of that
+26016,GILA RIVER POWER BLOCK 4,SRP,at plant Gila River Power Block 4; 7 plants (2363 MW) and 2 tracts (4 MW load); SRP has 72% of that
+26017,COOLIDGE GENERATION STATION,SRP,at plant Coolidge Generation Station; 11 plants (2596 MW) and 3 tracts (25 MW load); SRP has 81% of that
+26018,DESERT BASIN,SRP,at plant Desert Basin; 3 plants (707 MW) and 16 tracts (96 MW load); SRP has 91% of that
+26019,PINAL AZ 3,SRP,at population center of census tract 04021002004 in Pinal County AZ; 2 plants (200 MW) and 7 tracts (41 MW load); SRP has 100% of that
+27001,MOHAVE AZ 3,TEPC,at population center of census tract 04015950707 in Mohave County AZ; 3 plants (60 MW) and 16 tracts (90 MW load); TEPC has 100% of that
+27002,SPRINGERVILLE,TEPC,at plant Springerville; 1 plant (1632 MW) and 2 tracts (14 MW load); TEPC has 100% of that
+27003,BORDERLANDS WIND LLC,TEPC,"at plant Borderlands Wind, Llc; 1 plant (100 MW) and 2 tracts (4 MW load); TEPC has 100% of that"
+27004,PIMA AZ 2,TEPC,at population center of census tract 04019004643 in Pima County AZ; 2 plants (5 MW) and 18 tracts (107 MW load); TEPC has 97% of that
+27005,NORTH LOOP,TEPC,at plant North Loop; 6 plants (151 MW) and 22 tracts (141 MW load); TEPC has 100% of that
+27006,AMPHITHEATER HIGH SCHOOL SOLAR,TEPC,at plant Amphitheater High School Solar; 7 plants (102 MW) and 79 tracts (417 MW load); TEPC has 100% of that
+27007,PIMA AZ 3,TEPC,at population center of census tract 04019004068 in Pima County AZ; 1 plant (1 MW) and 68 tracts (357 MW load); TEPC has 100% of that
+27008,H WILSON SUNDT GENERATING STATIO,TEPC,at plant H Wilson Sundt Generating Station; 8 plants (533 MW) and 47 tracts (293 MW load); TEPC has 100% of that
+27009,ROADRUNNER RESERVE PHASE 1,TEPC,at plant Roadrunner Reserve Phase 1; 9 plants (391 MW) and 16 tracts (114 MW load); TEPC has 100% of that
+27010,PIMA AZ 4,TEPC,at population center of census tract 04019004323 in Pima County AZ; 2 plants (45 MW) and 20 tracts (105 MW load); TEPC has 100% of that
+27011,PIMA AZ 5,TEPC,at population center of census tract 04019940800 in Pima County AZ; 0 plants (0 MW) and 2 tracts (9 MW load); TEPC has 100% of that
+27012,SR MCNEAL,TEPC,at plant Sr Mcneal; 2 plants (55 MW) and 11 tracts (45 MW load); TEPC has 82% of that
+27013,COCHISE AZ,TEPC,at population center of census tract 04003001802 in Cochise County AZ; 1 plant (18 MW) and 19 tracts (109 MW load); TEPC has 95% of that
+27014,VALENCIA,TEPC,at plant Valencia; 2 plants (62 MW) and 13 tracts (66 MW load); TEPC has 100% of that
+28001,DON PEDRO,TIDC,at plant Don Pedro; 9 plants (428 MW) and 3 tracts (6 MW load); TIDC has 50% of that
+28002,WALNUT ENERGY CENTER,TIDC,at plant Walnut Energy Center; 3 plants (317 MW) and 30 tracts (97 MW load); TIDC has 97% of that
+29001,CLALLAM WA 2,TPWR,at population center of census tract 53009002400 in Clallam County WA; 0 plants (0 MW) and 3 tracts (13 MW load); TPWR has 83% of that
+29002,CUSHMAN 2,TPWR,at plant Cushman 2; 4 plants (164 MW) and 16 tracts (72 MW load); TPWR has 87% of that
+29003,MOSSYROCK,TPWR,at plant Mossyrock; 5 plants (654 MW) and 4 tracts (21 MW load); TPWR has 85% of that
+30001,POWDER RIVER MT,WACM,at population center of census tract 30075000100 in Powder River County MT; 0 plants (0 MW) and 1 tract (3 MW load); WACM has 100% of that
+30002,LAWRENCE SD,WACM,at population center of census tract 46081966304 in Lawrence County SD; 1 plant (4 MW) and 13 tracts (77 MW load); WACM has 100% of that
+30003,CROOK WY,WACM,at population center of census tract 56011950200 in Crook County WY; 0 plants (0 MW) and 2 tracts (25 MW load); WACM has 100% of that
+30004,DRY FORK STATION,WACM,at plant Dry Fork Station; 1 plant (390 MW) and 2 tracts (24 MW load); WACM has 100% of that
+30005,JOHNSON WY,WACM,at population center of census tract 56019955201 in Johnson County WY; 1 plant (10 MW) and 3 tracts (29 MW load); WACM has 100% of that
+30006,WYODAK,WACM,at plant Wyodak; 6 plants (757 MW) and 7 tracts (130 MW load); WACM has 63% of that
+30007,BEN FRENCH,WACM,at plant Ben French; 2 plants (112 MW) and 28 tracts (216 MW load); WACM has 100% of that
+30008,WILD SPRINGS,WACM,at plant Wild Springs; 1 plant (128 MW) and 2 tracts (17 MW load); WACM has 100% of that
+30009,WESTON WY,WACM,at population center of census tract 56045951300 in Weston County WY; 0 plants (0 MW) and 2 tracts (23 MW load); WACM has 100% of that
+30010,HARTZOG,WACM,at plant Hartzog; 2 plants (30 MW) and 1 tract (7 MW load); WACM has 100% of that
+30011,CUSTER SD,WACM,at population center of census tract 46033965100 in Custer County SD; 0 plants (0 MW) and 2 tracts (15 MW load); WACM has 100% of that
+30012,OGLALA LAKOTA SD,WACM,at population center of census tract 46102941100 in Oglala Lakota County SD; 0 plants (0 MW) and 7 tracts (37 MW load); WACM has 100% of that
+30013,FALL RIVER SOLAR LLC,WACM,"at plant Fall River Solar, Llc; 1 plant (80 MW) and 2 tracts (12 MW load); WACM has 100% of that"
+30014,ANTICLINE WIND,WACM,at plant Anticline Wind; 1 plant (124 MW) and 0 tracts (0 MW load); WACM has 100% of that
+30015,FREMONT WY,WACM,at population center of census tract 56013940400 in Fremont County WY; 2 plants (12 MW) and 7 tracts (81 MW load); WACM has 100% of that
+30016,FREMONT WY 2,WACM,at population center of census tract 56013000200 in Fremont County WY; 0 plants (0 MW) and 4 tracts (47 MW load); WACM has 100% of that
+30017,DAWES NE,WACM,at population center of census tract 31045950700 in Dawes County NE; 0 plants (0 MW) and 3 tracts (19 MW load); WACM has 100% of that
+30018,LARAMIE RIVER STATION,WACM,at plant Laramie River Station; 2 plants (1706 MW) and 2 tracts (22 MW load); WACM has 98% of that
+30019,BOX BUTTE NE,WACM,at population center of census tract 31013951300 in Box Butte County NE; 2 plants (9 MW) and 3 tracts (19 MW load); WACM has 100% of that
+30020,GOSHEN WY,WACM,at population center of census tract 56015957800 in Goshen County WY; 0 plants (0 MW) and 5 tracts (45 MW load); WACM has 100% of that
+30021,SCOTTS BLUFF NE,WACM,at population center of census tract 31157953700 in Scotts Bluff County NE; 3 plants (14 MW) and 12 tracts (69 MW load); WACM has 100% of that
+30022,KIMBALL WIND,WACM,at plant Kimball Wind; 2 plants (37 MW) and 2 tracts (7 MW load); WACM has 100% of that
+30023,LARAMIE WY,WACM,at population center of census tract 56021000503 in Laramie County WY; 2 plants (281 MW) and 26 tracts (328 MW load); WACM has 100% of that
+30024,KEITH NE,WACM,at population center of census tract 31101000200 in Keith County NE; 0 plants (0 MW) and 6 tracts (19 MW load); WACM has 100% of that
+30025,ROUNDHOUSE WIND ENERGY PROJECT,WACM,at plant Roundhouse Wind Energy Project; 5 plants (456 MW) and 1 tract (17 MW load); WACM has 85% of that
+30026,COLORADO HIGHLANDS WIND,WACM,at plant Colorado Highlands Wind; 2 plants (98 MW) and 4 tracts (11 MW load); WACM has 100% of that
+30027,NIYOL WIND LLC,WACM,"at plant Niyol Wind, Llc; 9 plants (222 MW) and 6 tracts (23 MW load); WACM has 97% of that"
+30028,ROUTT CO,WACM,at population center of census tract 08107000500 in Routt County CO; 1 plant (1 MW) and 9 tracts (25 MW load); WACM has 64% of that
+30029,CRAIG (CO),WACM,at plant Craig (Co); 3 plants (1434 MW) and 5 tracts (19 MW load); WACM has 89% of that
+30030,UINTAH UT,WACM,at population center of census tract 49047968403 in Uintah County UT; 0 plants (0 MW) and 7 tracts (37 MW load); WACM has 100% of that
+30031,FLATIRON,WACM,at plant Flatiron; 6 plants (201 MW) and 25 tracts (110 MW load); WACM has 100% of that
+30032,BOULDER CO 2,WACM,at population center of census tract 08013013402 in Boulder County CO; 5 plants (24 MW) and 35 tracts (174 MW load); WACM has 86% of that
+30033,TAYLOR DRAW HYDROELECTRIC FACILI,WACM,at plant Taylor Draw Hydroelectric Facility; 2 plants (6 MW) and 1 tract (3 MW load); WACM has 100% of that
+30034,GRAND CO,WACM,at population center of census tract 08049000207 in Grand County CO; 2 plants (2 MW) and 5 tracts (14 MW load); WACM has 66% of that
+30035,YUMA CO,WACM,at population center of census tract 08125963200 in Yuma County CO; 1 plant (3 MW) and 3 tracts (14 MW load); WACM has 100% of that
+30036,GREEN MOUNTAIN,WACM,at plant Green Mountain; 2 plants (30 MW) and 1 tract (4 MW load); WACM has 100% of that
+30037,CAROUSEL WIND FARM LLC,WACM,at plant Carousel Wind Farm Llc; 3 plants (301 MW) and 1 tract (5 MW load); WACM has 51% of that
+30038,MOUNT ELBERT,WACM,at plant Mount Elbert; 2 plants (232 MW) and 6 tracts (16 MW load); WACM has 93% of that
+30039,EL PASO CO,WACM,at population center of census tract 08041003802 in El Paso County CO; 2 plants (34 MW) and 32 tracts (150 MW load); WACM has 100% of that
+30040,EL PASO CO 2,WACM,at population center of census tract 08041000102 in El Paso County CO; 6 plants (263 MW) and 126 tracts (615 MW load); WACM has 89% of that
+30041,GARNET MESA SOLAR,WACM,at plant Garnet Mesa Solar; 2 plants (88 MW) and 11 tracts (43 MW load); WACM has 94% of that
+30042,FRONT RANGE POWER PLANT,WACM,at plant Front Range Power Plant; 7 plants (1196 MW) and 15 tracts (74 MW load); WACM has 68% of that
+30043,SOUTH CANAL HYDRO-3,WACM,at plant South Canal Hydro-3; 5 plants (17 MW) and 9 tracts (37 MW load); WACM has 100% of that
+30044,MORROW POINT,WACM,at plant Morrow Point; 3 plants (295 MW) and 4 tracts (11 MW load); WACM has 100% of that
+30045,OURAY CO,WACM,at population center of census tract 08091967602 in Ouray County CO; 2 plants (11 MW) and 8 tracts (16 MW load); WACM has 100% of that
+30046,ROCKY FORD,WACM,at plant Rocky Ford; 4 plants (18 MW) and 11 tracts (34 MW load); WACM has 55% of that
+30047,DOLORES CANYON SOLAR,WACM,at plant Dolores Canyon Solar; 7 plants (133 MW) and 8 tracts (29 MW load); WACM has 99% of that
+30048,SAN JUAN UT,WACM,at population center of census tract 49037978200 in San Juan County UT; 0 plants (0 MW) and 1 tract (6 MW load); WACM has 100% of that
+30049,LA PLATA CO,WACM,at population center of census tract 08067970703 in La Plata County CO; 4 plants (18 MW) and 13 tracts (66 MW load); WACM has 100% of that
+30050,ARCHULETA CO,WACM,at population center of census tract 08007974202 in Archuleta County CO; 0 plants (0 MW) and 6 tracts (16 MW load); WACM has 100% of that
+30051,COLFAX NM,WACM,at population center of census tract 35007950500 in Colfax County NM; 0 plants (0 MW) and 2 tracts (7 MW load); WACM has 100% of that
+30052,NAVAJO DAM,WACM,at plant Navajo Dam; 1 plant (30 MW) and 3 tracts (7 MW load); WACM has 100% of that
+30053,SAN JUAN NM,WACM,at population center of census tract 35045942803 in San Juan County NM; 0 plants (0 MW) and 5 tracts (17 MW load); WACM has 74% of that
+30054,EL VADO DAM,WACM,at plant El Vado Dam; 1 plant (8 MW) and 2 tracts (8 MW load); WACM has 100% of that
+30055,CIMARRON SOLAR FACILITY,WACM,at plant Cimarron Solar Facility; 2 plants (32 MW) and 2 tracts (6 MW load); WACM has 81% of that
+30056,ELEPHANT BUTTE,WACM,at plant Elephant Butte; 3 plants (31 MW) and 4 tracts (12 MW load); WACM has 65% of that
+31001,GLEN CANYON DAM,WALC,at plant Glen Canyon Dam; 1 plant (1312 MW) and 2 tracts (11 MW load); WALC has 100% of that
+31002,KAYENTA SOLAR PROJECT,WALC,at plant Kayenta Solar Project; 1 plant (55 MW) and 4 tracts (16 MW load); WALC has 97% of that
+31003,COCONINO AZ 3,WALC,at population center of census tract 04005942202 in Coconino County AZ; 0 plants (0 MW) and 3 tracts (14 MW load); WALC has 100% of that
+31004,COCONINO AZ 4,WALC,at population center of census tract 04005945200 in Coconino County AZ; 0 plants (0 MW) and 3 tracts (18 MW load); WALC has 100% of that
+31005,HOOVER DAM (NV),WALC,at plant Hoover Dam (Nv); 2 plants (2079 MW) and 4 tracts (22 MW load); WALC has 100% of that
+31006,MOHAVE COUNTY WIND FARM,WALC,at plant Mohave County Wind Farm; 1 plant (350 MW) and 2 tracts (5 MW load); WALC has 99% of that
+31007,DAVIS DAM,WALC,at plant Davis Dam; 1 plant (255 MW) and 3 tracts (11 MW load); WALC has 99% of that
+31008,CLARK NV 8,WALC,at population center of census tract 32003005704 in Clark County NV; 0 plants (0 MW) and 13 tracts (62 MW load); WALC has 100% of that
+31009,MOHAVE ELECTRIC AT FORT MOHAVE,WALC,at plant Mohave Electric At Fort Mohave; 3 plants (63 MW) and 6 tracts (30 MW load); WALC has 100% of that
+31010,SOUTH POINT ENERGY CENTER,WALC,at plant South Point Energy Center; 1 plant (517 MW) and 5 tracts (13 MW load); WALC has 100% of that
+31011,MOHAVE AZ 4,WALC,at population center of census tract 04015953002 in Mohave County AZ; 0 plants (0 MW) and 20 tracts (89 MW load); WALC has 100% of that
+31012,PARKER DAM,WALC,at plant Parker Dam; 1 plant (120 MW) and 1 tract (1 MW load); WALC has 100% of that
+31013,GRAHAM AZ,WALC,at population center of census tract 04009961400 in Graham County AZ; 0 plants (0 MW) and 8 tracts (50 MW load); WALC has 100% of that
+31014,APACHE STATION,WALC,at plant Apache Station; 6 plants (1030 MW) and 5 tracts (16 MW load); WALC has 89% of that
+31015,COCHISE AZ 2,WALC,at population center of census tract 04003000301 in Cochise County AZ; 0 plants (0 MW) and 4 tracts (18 MW load); WALC has 100% of that
+32001,TIBER DAM HYDROELECTRIC PLANT,WAUW,at plant Tiber Dam Hydroelectric Plant; 1 plant (8 MW) and 1 tract (3 MW load); WAUW has 71% of that
+32002,FORT PECK,WAUW,at plant Fort Peck; 1 plant (198 MW) and 3 tracts (12 MW load); WAUW has 94% of that
+32003,YELLOWTAIL,WAUW,at plant Yellowtail; 1 plant (288 MW) and 2 tracts (6 MW load); WAUW has 98% of that
+32004,PARK WY,WAUW,at population center of census tract 56029965200 in Park County WY; 1 plant (3 MW) and 3 tracts (59 MW load); WAUW has 65% of that
+32005,HEART MOUNTAIN,WAUW,at plant Heart Mountain; 4 plants (30 MW) and 5 tracts (61 MW load); WAUW has 100% of that
+32006,BIG HORN WY,WAUW,at population center of census tract 56003962700 in Big Horn County WY; 0 plants (0 MW) and 2 tracts (20 MW load); WAUW has 100% of that
+32007,WASHAKIE WY,WAUW,at population center of census tract 56043000302 in Washakie County WY; 0 plants (0 MW) and 3 tracts (26 MW load); WAUW has 100% of that
+32008,FREMONT WY 3,WAUW,at population center of census tract 56013000400 in Fremont County WY; 0 plants (0 MW) and 1 tract (6 MW load); WAUW has 100% of that
+32009,BOYSEN,WAUW,at plant Boysen; 1 plant (17 MW) and 2 tracts (16 MW load); WAUW has 100% of that
+32010,FREMONT CANYON,WAUW,at plant Fremont Canyon; 2 plants (108 MW) and 0 tracts (0 MW load); WAUW has 100% of that
+32011,GLENDO,WAUW,at plant Glendo; 1 plant (38 MW) and 2 tracts (16 MW load); WAUW has 100% of that
+32012,SEMINOE,WAUW,at plant Seminoe; 2 plants (88 MW) and 0 tracts (0 MW load); WAUW has 100% of that
+32013,STEEL SOLAR LLC,WAUW,at plant Steel Solar Llc; 3 plants (113 MW) and 5 tracts (32 MW load); WAUW has 55% of that
+32014,FLAMING GORGE,WAUW,at plant Flaming Gorge; 1 plant (152 MW) and 1 tract (1 MW load); WAUW has 99% of that
+33001,NATURENER RIM ROCK ENERGY,WWA,at plant Naturener Rim Rock Energy; 1 plant (189 MW) and 1 tract (2 MW load); WWA has 99% of that
