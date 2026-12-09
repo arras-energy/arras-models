@@ -697,6 +697,30 @@ def solve(ppc):
 # output
 # ---------------------------------------------------------------------------
 
+def write_areas(path, areas, names):
+    """Append the areas to the GLM file at `path` as `pp_area` objects
+
+    GridLAB-D `module pypower` has no area class, so ppedit leaves the areas
+    out of the GLM file and ends it with a comment saying so. This replaces
+    that comment with a `pp_area` runtime class and one object per area,
+    named by its balancing authority code, with its area number and price
+    reference bus (`areas` rows are `[area, price_ref_bus]`, `names` one
+    code per row).
+    """
+    with open(path) as f:
+        lines = f.read().rstrip("\n").split("\n")
+    if "areas row(s) not written" in lines[-1]:
+        lines.pop()
+    while not lines[-1].strip():
+        lines.pop()
+    lines += ["", "//", "// areas (module pypower has no area class; each object is named by its balancing authority)",
+        "//", "class pp_area", "{", "    int32 area;", "    int32 price_ref_bus;", "}"]
+    for (area, ref), name in zip(areas, names):
+        lines += ["object pp_area", "{", f'    name "{name}";', f"    area {area};",
+            f"    price_ref_bus {ref};", "}"]
+    with open(path, "w") as f:
+        f.write("\n".join(lines) + "\n")
+
 def write_csv(path, header, rows):
     with open(path, "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
@@ -722,6 +746,7 @@ def main(argv=None):
     out = args.output
     os.makedirs(out, exist_ok=True)
     case.save(os.path.join(out, "eastern.glm"))
+    write_areas(os.path.join(out, "eastern.glm"), ppc["areas"], ppc["areanames"])
     write_csv(os.path.join(out, "eastern_ba.csv"), ["BUS_I", "NAME", "BA", "NOTE"], aux["ba"])
     write_csv(os.path.join(out, "eastern_geodata.csv"),
         ["BUS_I", "LAT", "LON", "GEOHASH", "NAME", "GEN", "LOAD", "BA", "COUNTY"],

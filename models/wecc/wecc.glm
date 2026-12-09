@@ -108141,4 +108141,209 @@ object pp_geodata
     COUNTY 30101;
 }
 
-// 33 areas row(s) not written (33 with names): module pypower has no area objects (bus area numbers are kept; reading this file rebuilds the rows with default price reference buses and no names)
+//
+// areas (module pypower has no area class; each object is named by its balancing authority)
+//
+class pp_area
+{
+    int32 area;
+    int32 price_ref_bus;
+}
+object pp_area
+{
+    name "AVA";
+    area 1;
+    price_ref_bus 1005;
+}
+object pp_area
+{
+    name "AVRN";
+    area 2;
+    price_ref_bus 2001;
+}
+object pp_area
+{
+    name "AZPS";
+    area 3;
+    price_ref_bus 3001;
+}
+object pp_area
+{
+    name "BANC";
+    area 4;
+    price_ref_bus 4001;
+}
+object pp_area
+{
+    name "BPAT";
+    area 5;
+    price_ref_bus 5010;
+}
+object pp_area
+{
+    name "CHPD";
+    area 6;
+    price_ref_bus 6001;
+}
+object pp_area
+{
+    name "CISO";
+    area 7;
+    price_ref_bus 7107;
+}
+object pp_area
+{
+    name "DOPD";
+    area 8;
+    price_ref_bus 8001;
+}
+object pp_area
+{
+    name "EPE";
+    area 9;
+    price_ref_bus 9003;
+}
+object pp_area
+{
+    name "GCPD";
+    area 10;
+    price_ref_bus 10001;
+}
+object pp_area
+{
+    name "GRIF";
+    area 11;
+    price_ref_bus 11001;
+}
+object pp_area
+{
+    name "GRIS";
+    area 12;
+    price_ref_bus 12001;
+}
+object pp_area
+{
+    name "GWA";
+    area 13;
+    price_ref_bus 13002;
+}
+object pp_area
+{
+    name "IID";
+    area 14;
+    price_ref_bus 14001;
+}
+object pp_area
+{
+    name "IPCO";
+    area 15;
+    price_ref_bus 15003;
+}
+object pp_area
+{
+    name "LDWP";
+    area 16;
+    price_ref_bus 16003;
+}
+object pp_area
+{
+    name "NEVP";
+    area 17;
+    price_ref_bus 17039;
+}
+object pp_area
+{
+    name "NWMT";
+    area 18;
+    price_ref_bus 18029;
+}
+object pp_area
+{
+    name "PACE";
+    area 19;
+    price_ref_bus 19021;
+}
+object pp_area
+{
+    name "PACW";
+    area 20;
+    price_ref_bus 20001;
+}
+object pp_area
+{
+    name "PGE";
+    area 21;
+    price_ref_bus 21001;
+}
+object pp_area
+{
+    name "PNM";
+    area 22;
+    price_ref_bus 22027;
+}
+object pp_area
+{
+    name "PSCO";
+    area 23;
+    price_ref_bus 23035;
+}
+object pp_area
+{
+    name "PSEI";
+    area 24;
+    price_ref_bus 24015;
+}
+object pp_area
+{
+    name "SCL";
+    area 25;
+    price_ref_bus 25001;
+}
+object pp_area
+{
+    name "SRP";
+    area 26;
+    price_ref_bus 26010;
+}
+object pp_area
+{
+    name "TEPC";
+    area 27;
+    price_ref_bus 27002;
+}
+object pp_area
+{
+    name "TIDC";
+    area 28;
+    price_ref_bus 28001;
+}
+object pp_area
+{
+    name "TPWR";
+    area 29;
+    price_ref_bus 29003;
+}
+object pp_area
+{
+    name "WACM";
+    area 30;
+    price_ref_bus 30018;
+}
+object pp_area
+{
+    name "WALC";
+    area 31;
+    price_ref_bus 31005;
+}
+object pp_area
+{
+    name "WAUW";
+    area 32;
+    price_ref_bus 32003;
+}
+object pp_area
+{
+    name "WWA";
+    area 33;
+    price_ref_bus 33001;
+}
