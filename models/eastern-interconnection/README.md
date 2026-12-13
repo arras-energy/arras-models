@@ -9,7 +9,7 @@ WECC 240 example of eudoxys/ppedit (`examples/wecc240`).
 
 | File | Content |
 | ---- | ------- |
-| `eastern.glm` | the model: 1000 buses, 3268 generators with cost curves, 3205 branches, 188 storage units, bus geodata |
+| `eastern.glm` | the model: 1000 buses, 3268 generators with cost curves, 3205 branches, 188 storage units, bus geodata, areas named by BA |
 | `eastern_ba.csv` | `BUS_I,NAME,BA,NOTE`: EIA-930 balancing authority of each bus and why |
 | `eastern_geodata.csv` | `BUS_I,LAT,LON,GEOHASH,NAME,GEN,LOAD,BA,COUNTY`: bus location, installed generation and average load (GW), BA, county FIPS code |
 | `eastern_cost.csv` | `id,model,startup,shutdown,cost`: one polynomial cost (`c2,c1,c0`, $/h with P in MW) per generator; `id` is the bus name and generator type |
@@ -105,8 +105,12 @@ deterministic for a given set of input files.
 8. **Areas.** Each bus takes the BA with the largest share of its
    generation and load. Areas are numbered in alphabetical order of their
    BA codes and bus numbers are the area number times 1000 plus the order
-   of the bus from north to south. GLM has no area objects, so the area
-   names are in `eastern_ba.csv` and the geodata `BA` column only.
+   of the bus from north to south. GLM has no area class, so each area is
+   a `pp_area` object named by its BA code, with its area number and
+   price reference bus. The price reference bus is the area's bus with
+   the most installed non-storage capacity, or else its lowest-numbered
+   bus.
+   The BA of each bus is also in `eastern_ba.csv` and the geodata `BA` column.
 9. **Base case.** A DC OPF dispatches the generators with storage idle.
    Shunt capacitors (24.8 GVAr) and reactors (8.0 GVAr) are added at
    generator buses whose generators cannot hold their voltages within their
@@ -156,8 +160,10 @@ deterministic for a given set of input files.
   have no cost.
 - Canada (Ontario, Québec, the Maritimes, Manitoba, Saskatchewan) and the
   HVDC ties to ERCOT, WECC and Québec are not modeled.
-- GridLAB-D loads the `pp_storage` and `pp_geodata` objects but does not
-  pass them to its solver; ppedit reads them back.
+- GridLAB-D loads the `pp_storage`, `pp_geodata` and `pp_area` objects but
+  does not pass them to its solver. ppedit reads the `pp_storage` and
+  `pp_geodata` objects back; it does not read `pp_area` objects, so it
+  rebuilds the areas from the bus `area` numbers, without names.
 
 ## References
 

@@ -208312,4 +208312,155 @@ object pp_geodata
     COUNTY 28019;
 }
 
-// 24 areas row(s) not written (24 with names): module pypower has no area objects (bus area numbers are kept; reading this file rebuilds the rows with default price reference buses and no names)
+//
+// areas (module pypower has no area class; each object is named by its balancing authority)
+//
+class pp_area
+{
+    int32 area;
+    int32 price_ref_bus;
+}
+object pp_area
+{
+    name "AECI";
+    area 1;
+    price_ref_bus 1009;
+}
+object pp_area
+{
+    name "CPLE";
+    area 2;
+    price_ref_bus 2001;
+}
+object pp_area
+{
+    name "DUK";
+    area 3;
+    price_ref_bus 3011;
+}
+object pp_area
+{
+    name "FMPP";
+    area 4;
+    price_ref_bus 4001;
+}
+object pp_area
+{
+    name "FPC";
+    area 5;
+    price_ref_bus 5011;
+}
+object pp_area
+{
+    name "FPL";
+    area 6;
+    price_ref_bus 6021;
+}
+object pp_area
+{
+    name "GVL";
+    area 7;
+    price_ref_bus 7001;
+}
+object pp_area
+{
+    name "ISNE";
+    area 8;
+    price_ref_bus 8048;
+}
+object pp_area
+{
+    name "JEA";
+    area 9;
+    price_ref_bus 9003;
+}
+object pp_area
+{
+    name "LGEE";
+    area 10;
+    price_ref_bus 10002;
+}
+object pp_area
+{
+    name "MISO";
+    area 11;
+    price_ref_bus 11288;
+}
+object pp_area
+{
+    name "NBSO";
+    area 12;
+    price_ref_bus 12002;
+}
+object pp_area
+{
+    name "NYIS";
+    area 13;
+    price_ref_bus 13010;
+}
+object pp_area
+{
+    name "PJM";
+    area 14;
+    price_ref_bus 14106;
+}
+object pp_area
+{
+    name "SC";
+    area 15;
+    price_ref_bus 15003;
+}
+object pp_area
+{
+    name "SCEG";
+    area 16;
+    price_ref_bus 16002;
+}
+object pp_area
+{
+    name "SEC";
+    area 17;
+    price_ref_bus 17001;
+}
+object pp_area
+{
+    name "SEPA";
+    area 18;
+    price_ref_bus 18001;
+}
+object pp_area
+{
+    name "SOCO";
+    area 19;
+    price_ref_bus 19022;
+}
+object pp_area
+{
+    name "SPA";
+    area 20;
+    price_ref_bus 20003;
+}
+object pp_area
+{
+    name "SWPP";
+    area 21;
+    price_ref_bus 21035;
+}
+object pp_area
+{
+    name "TAL";
+    area 22;
+    price_ref_bus 22001;
+}
+object pp_area
+{
+    name "TEC";
+    area 23;
+    price_ref_bus 23002;
+}
+object pp_area
+{
+    name "TVA";
+    area 24;
+    price_ref_bus 24039;
+}

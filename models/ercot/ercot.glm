@@ -59736,4 +59736,17 @@ object pp_geodata
     COUNTY 48061;
 }
 
-// 1 areas row(s) not written (1 with names): module pypower has no area objects (bus area numbers are kept; reading this file rebuilds the rows with default price reference buses and no names)
+//
+// areas (module pypower has no area class; each object is named by its balancing authority)
+//
+class pp_area
+{
+    int32 area;
+    int32 price_ref_bus;
+}
+object pp_area
+{
+    name "ERCO";
+    area 1;
+    price_ref_bus 1385;
+}

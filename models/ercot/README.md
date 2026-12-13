@@ -11,7 +11,7 @@ eudoxys/ppedit (`examples/wecc240`).
 
 | File | Content |
 | ---- | ------- |
-| `ercot.glm` | the model: 500 buses, 677 generators with cost curves, 993 branches, 138 storage units, bus geodata |
+| `ercot.glm` | the model: 500 buses, 677 generators with cost curves, 993 branches, 138 storage units, bus geodata, area named by BA |
 | `ercot_ba.csv` | `BUS_I,NAME,BA,NOTE`: EIA-930 balancing authority of each bus and why |
 | `ercot_geodata.csv` | `BUS_I,LAT,LON,GEOHASH,NAME,GEN,LOAD,BA,COUNTY`: bus location, installed generation and average load (GW), BA, county FIPS code |
 | `ercot_cost.csv` | `id,model,startup,shutdown,cost`: one polynomial cost (`c2,c1,c0`, $/h with P in MW) per generator; `id` is the bus name and generator type |
@@ -94,7 +94,9 @@ for ERCOT is stated here.
    and `eta_dis` 0.9, self-discharge 0.02 per month and aging 5 $/MWh, and
    start and end half full. ERCOT has no pumped storage.
 8. **Areas.** All buses are in area 1 (ERCO). Bus numbers are 1000 plus the
-   order of the bus from north to south.
+   order of the bus from north to south. GLM has no area class, so the area
+   is a `pp_area` object named `ERCO`, with its area number and price
+   reference bus (the bus with the most installed non-storage capacity).
 9. **Base case.** A DC OPF dispatches the generators with storage idle.
    With the typical ratings it has no solution: the reduced network has
    too few parallel 138 kV paths near Houston and the coast. The ratings
@@ -147,8 +149,10 @@ for ERCOT is stated here.
   link.
 - The DC ties to the Eastern Interconnection and Mexico (about 1.2 GW)
   are not modeled.
-- GridLAB-D loads the `pp_storage` and `pp_geodata` objects but does not
-  pass them to its solver; ppedit reads them back.
+- GridLAB-D loads the `pp_storage`, `pp_geodata` and `pp_area` objects but
+  does not pass them to its solver. ppedit reads the `pp_storage` and
+  `pp_geodata` objects back; it does not read `pp_area` objects, so it
+  rebuilds the areas from the bus `area` numbers, without names.
 
 ## References
 
